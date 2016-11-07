@@ -1,5 +1,3 @@
-#Custom Commands
-
 ##Creation
 
 To create a custom command, essentially do: '//createcmd (type) (name) (message)'. You need the permission ADMINISTRATOR.
