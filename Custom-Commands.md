@@ -1,6 +1,6 @@
 ##Creation
 
-To create a custom command, essentially do: '//createcmd (type) (name) (message)'. You need the permission ADMINISTRATOR.
+To create a custom command, essentially do: '//createcmd (type) (permission) (name) (message)'. You need the permission ADMINISTRATOR.
 Please see the following categories for information about each part.
 
 
@@ -26,6 +26,10 @@ Equals commands are the standard commands. If the type is set to equals, just do
 
 StartsWith commands are a little complex. They require the user to supply at least one additional argument. For example, '//name' will display a syntax warning, and only '//name (arg1) [arg2] [arg3]...' will execute this command. This type is usually used for the {message} placeholder.
 
+
+##Permission
+
+If you don't need permissions, just set this to 11. 11 means MESSAGE_WRITE, and since they automatically have permission to write by creating the command, it won't change anything. For a full list of permissions, please see [this](http://pastebin.com/aMVCLWq0)
 
 ##Name
 
