@@ -45,6 +45,7 @@ This part is very simple, it is what you want the custom command to return. If y
 | Name | Description | Type  |
 | ------------- | ------------- | ----- |
 | {user} | The command executor's username | Both |
+| {userid} | The command executor's ID | Both |
 | {message} | The arguments supplied after the command | StartsWith |
 | A user's ID | Replaces the ID with a mention | Both |
 | A role's ID | Replaces the ID with a role mention¹ | Both |
