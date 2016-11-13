@@ -1,15 +1,17 @@
-##Creation
+##Management
+
+####Creation
 
 To create a custom command, essentially do: '//createcmd (type) (permission) (name) (message)'. You need the permission ADMINISTRATOR.
 Please see the following categories for information about each part.
 
 
-##Deletion
+####Deletion
 
 To delete a custom command, do: '//deletecmd (name)'. You need the permission ADMINISTRATOR.
 
 
-##Update
+####Update
 
 To update a custom command, do: '//updatecmd (name) (message)'. You need the permission ADMINISTRATOR. Notice that you cannot change the type when updating custom commands.
 
