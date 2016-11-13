@@ -43,7 +43,7 @@ The name is straight forward, it is the string that will trigger the command (wi
 
 ##Message
 
-This part is very simple, it is what you want the custom command to return. If you want to use a random message to reply with, use ';' to separate them. For example, '//createcmd equals hi hello;hey;wassup'. For placeholders, please see the placeholders section.
+This part is very simple, it is what you want the custom command to return. If you want to use a random message to reply with, use ';' to separate them. For example, '//createcmd equals 11 hi hello;hey;wassup'. For placeholders, please see the placeholders section.
 
 ##Placeholders
 
