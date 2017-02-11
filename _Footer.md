@@ -1,4 +1,1 @@
-#
-Arraybot was created and is maintained by Arraying#7363. If you have any questions contact him, or join the official guild:
-https://discord.gg/kTEwC
-#
+http://arraybot.xyz || http://guild.arraybot.xyz || http://invite.arraybot.xyz || http://arraying.de
