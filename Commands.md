@@ -20,7 +20,7 @@ Here is the table of content.
     * [Delete](#delete)
     * [Set type](#set-type)
     * [Set syntax](#set-syntax)
-    * [Set permission](#set-perm)
+    * [Set permission](#set-permission)
     * [Set value](#set-value)
 * [Placeholders](#placeholders)
 * [Random](#random)
