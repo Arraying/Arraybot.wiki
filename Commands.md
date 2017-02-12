@@ -139,7 +139,8 @@ There are a number of placeholders you can use in custom commands.
 | --- | --- | --- |
 | {user} | Either | A user mention of the user. |
 | {userid} | Either| The ID of the user. |
-| {username} | Either | The discriminator of the user. |
+| {username} | Either | The username of the user. |
+| {userdiscriminator} | Either | The discriminator of the user. |
 | {input} | Startswith | The input the user inputted. |
 
 #Random
