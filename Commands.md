@@ -91,7 +91,7 @@ Custom command values are essentially what message to send if the type is set to
 | Removerole | The ID of the role you'd like to remove. |
 | Nickname | The nickname you'd like to set. |
 
-There are also some advanced options for adding and removing roles. If you would like to add/remove a role to/from another user, set the value to `<role id>-><user id>`. Please note, that if no user with that ID exists, it will add the role to you.
+There are also some advanced options for adding and removing roles. If you would like to add/remove a role to/from another user, set the value to `<role id>-><user id>`. Please note, that if no user with that ID exists, it will add the role to you. For example, setting it to `280010546084970497->115134128717955080` would give me the role "Users" in my guild.
 
 #Commands command
 
