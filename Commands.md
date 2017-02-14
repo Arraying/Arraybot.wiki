@@ -59,13 +59,13 @@ Set the value to the message you would like to send.
 
 ###Addrole 
 
-This will add a role to the user executing the command.
+This will add a role to the user executing the command, or optionally another user. See [values](#custom-command-values).
 
 Set the value to the ID of the role you would like to add.
 
 ###Removerole
 
-This will remove a role from the user executing the command.
+This will remove a role to the user executing the command, or optionally another user. See [values](#custom-command-values).
 
 Set the value of the ID of the role you would like to remove.
 
@@ -90,6 +90,8 @@ Custom command values are essentially what message to send if the type is set to
 | Addrole | The ID of the role you'd like to add. |
 | Removerole | The ID of the role you'd like to remove. |
 | Nickname | The nickname you'd like to set. |
+
+There are also some advanced options for adding and removing roles. If you would like to add/remove a role to/from another user, set the value to `<role id>-><user id>`. Please note, that if no user with that ID exists, it will add the role to you.
 
 #Commands command
 
