@@ -15,6 +15,7 @@ Here is the table of content.
     * [Nickname](#nickname)
 * [Custom command permissions](#custom-command-permissions)
 * [Custom command values](#custom-command-values)
+    * [Parameters](#parameters)
 * [Commands command](#commands-command)
     * [Create](#create)
     * [Delete](#delete)
@@ -93,6 +94,10 @@ Custom command values are essentially what message to send if the type is set to
 
 There are also some advanced options for adding and removing roles. If you would like to add/remove a role to/from another user, set the value to `<role id>-><user id>`. Please note, that if no user with that ID exists, it will add the role to you. For example, setting it to `280010546084970497->115134128717955080` would give me the role "Users" in my guild.
 
+###Parameters
+
+You can also add two parameters to the value. These will be removed in the actual command message. The `-d` parameter deletes the original command message the user executes. The `-s` executes custom commands silently, which means that all the action messages (for example: "I have given you the role, enjoy it." or "I have removed that role from you, feelsbad.") do not get sent.
+
 #Commands command
 
 Here is the actual command part, AKA, what command you do to execute what.
@@ -144,6 +149,7 @@ There are a number of placeholders you can use in custom commands.
 | {username} | Either | The username of the user. |
 | {userdiscriminator} | Either | The discriminator of the user. |
 | {input} | Startswith | The input the user inputted. |
+| {commandlist} | Either | A list of custom commands the user has permissions for. |
 
 #Random
 
