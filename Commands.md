@@ -96,7 +96,7 @@ There are also some advanced options for adding and removing roles. If you would
 
 ###Parameters
 
-You can also add two parameters to the value. These will be removed in the actual command message. The `-d` parameter deletes the original command message the user executes. The `-s` executes custom commands silently, which means that all the action messages (for example: "I have given you the role, enjoy it." or "I have removed that role from you, feelsbad.") do not get sent.
+You can also add two parameters to the value. These will be removed in the actual command message. The `--delete` parameter deletes the original command message the user executes. The `--silent` executes custom commands silently, which means that all the action messages (for example: "I have given you the role, enjoy it." or "I have removed that role from you, feelsbad.") do not get sent.
 
 #Commands command
 
