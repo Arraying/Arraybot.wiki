@@ -13,6 +13,8 @@ Here is the table of content.
     * [Addrole](#addrole)
     * [Removerole](#removerole)
     * [Nickname](#nickname)
+    * [Ban](#ban)
+    * [Kick](#kick)
 * [Custom command permissions](#custom-command-permissions)
 * [Custom command values](#custom-command-values)
     * [Parameters](#parameters)
@@ -76,6 +78,18 @@ This sets the nickname of the user executing the command.
 
 Set the value to the new nickname.
 
+###Ban
+
+This bans a user by ID.
+
+Set the value to the user who you want to ban's ID.
+
+###Kick
+
+This kicks a user by ID.
+
+Set the value to the user who you want to kick's ID.
+
 #Custom command permissions
 
 Permissions are really simple. You can either use one of the [permissions](http://img.arraying.de/i/jwkzbofbzu.png), or you can use the ID of the role that you would like to allow access of the command to.
@@ -91,6 +105,8 @@ Custom command values are essentially what message to send if the type is set to
 | Addrole | The ID of the role you'd like to add. |
 | Removerole | The ID of the role you'd like to remove. |
 | Nickname | The nickname you'd like to set. |
+| Ban | The ID of the user you'd like to ban. |
+| Kick | The ID of the user you'd like to kick. |
 
 There are also some advanced options for adding and removing roles. If you would like to add/remove a role to/from another user, set the value to `<role id>-><user id>`. Please note, that if no user with that ID exists, it will add the role to you. For example, setting it to `280010546084970497->115134128717955080` would give me the role "Users" in my guild.
 
