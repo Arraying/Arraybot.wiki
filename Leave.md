@@ -28,3 +28,6 @@ Here is a list of placeholders.
 | {userid} | The ID of the user. |
 | {username} | The username of the user. |
 | {userdiscriminator} | The discriminator of the user. |
+| {guildcount} | The total member count of the guild. |
+| {guildid} | The ID of the guild. |
+| {guildname} | The name of the guild. |
