@@ -167,6 +167,7 @@ There are a number of placeholders you can use in custom commands.
 | {guildcount} | Either | The total member count of the guild. |
 | {guildid} | Either | The ID of the guild. |
 | {guildname} | Either | The name of the guild. |
+| {date} | Either | The current time and date. |
 | {input} | Startswith | The input the user inputted. |
 | {commandlist} | Either | A list of custom commands the user has permissions for. |
 
