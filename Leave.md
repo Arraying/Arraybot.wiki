@@ -31,3 +31,4 @@ Here is a list of placeholders.
 | {guildcount} | The total member count of the guild. |
 | {guildid} | The ID of the guild. |
 | {guildname} | The name of the guild. |
+| {date} | The current time and date. |
