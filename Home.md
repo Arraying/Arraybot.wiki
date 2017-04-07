@@ -2,6 +2,9 @@
 
 Welcome to the Arraybot wiki. You're probably here because you're unsure how something works. All commands will be documented here, so all you need to do is read up on them. If you're still unsure or you'd rather have a human help you, you can [join the guild](http://guild.arraybot.xyz). Our staff will be glad to help you.
 
+PLEASE NOTE:
+This wiki is currently not up to date. PLEASE JOIN THE GUILD FOR SUPPORT.
+
 #Usage
 
 The usage of the wiki is fairly straight forward. To the right, you'll see a sidebar, which contains a clickable list of all commands. Simply click the command you'd like to know more about, and it will redirect you. That's it. 
