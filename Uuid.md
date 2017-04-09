@@ -1,12 +1,12 @@
-#Overview
+# Overview
 
 This command displays the UUID of a Minecraft player, with dashes.
 
-#Syntax
+# Syntax
 
 The syntax of the command is `//uuid <name>`.
 
-###Name
+### Name
 
 The name of the player. Doing `//uuid Arraying` would produce the following:
 
