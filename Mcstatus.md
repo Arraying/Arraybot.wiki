@@ -1,6 +1,6 @@
 # Overview
 
-This command will show the status for various Mojangs services. Possible values are green (no issues), yellow (some issues), red (service unavailable). Statues are updated every 5 minutes.
+This command will show the status for various Mojangs services. Possible values are green (no issues), yellow (some issues), red (service unavailable). Statuses are updated every 5 minutes.
 
 # Syntax
 
