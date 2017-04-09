@@ -1,9 +1,9 @@
-#Overview
+# Overview
 
 This command converts RGB values to a hexidecimal value. This is often very useful in web development.
 
 
-#Syntax
+# Syntax
 
 The syntax of this command is `//hex <red> <green> <blue>`.
 
