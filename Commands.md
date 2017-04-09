@@ -1,4 +1,4 @@
-#Overview 
+# Overview 
 
 Custom commands are commands that only exist in your guild, and you can make it display the messages that you want, or do other cool things. This page is a little different due to custom commands being extremely complex.
 
@@ -28,73 +28,73 @@ Here is the table of content.
 * [Placeholders](#placeholders)
 * [Random](#random)
 
-#Introduction
+# Introduction
 
 Custom commands are simple to use once you get the hang of them. Custom commands get triggered by `//<command name>`. There is only one command to manage the custom commands, which gets explained later on. Custom commands have a syntax, a type, a permission and a value. Each of these will get explained in depth.
 
-#Custom command syntaxes
+# Custom command syntaxes
 
 The syntax is how custom commands get executed. As in, do they require any arguments to be executed or not. This may sound confusing now, but it's really straight forward. If you just wantsimple commands, use the equals placeholder.
 
-###Equals
+### Equals
 
 If you just want your custom command to be triggered by `//<command name>` use this syntax.
 
-###Startswith
+### Startswith
 
 This syntax is used if you want user input from the command, in order to use the input placeholder. This requires the command to be triggered alongside with an argument, for example, `//<command name> <argument1> [argument2]` and so on. Everything passed after `//<command name>` is stored in the user input placeholder if this syntax is used. For example: `//<commandname> Hello, world.` would store "Hello, world." in the input placeholder.
 
-#Custom command types
+# Custom command types
 
 This is basically what the command will do. Will it send a message? Will it send a role? All current custom command types are listed here.
 
-###Message
+### Message
 
 The simplest type. This sends a message to the current text channel.
 
 Set the value to the message you would like to send.
 
-###Privatemessage
+### Privatemessage
 
 This placeholder sends a private message to the user executing the command.
 
 Set the value to the message you would like to send.
 
-###Addrole 
+### Addrole 
 
 This will add a role to the user executing the command, or optionally another user. See [values](#custom-command-values).
 
 Set the value to the ID of the role you would like to add.
 
-###Removerole
+### Removerole
 
 This will remove a role to the user executing the command, or optionally another user. See [values](#custom-command-values).
 
 Set the value of the ID of the role you would like to remove.
 
-###Nickname
+### Nickname
 
 This sets the nickname of the user executing the command.
 
 Set the value to the new nickname.
 
-###Ban
+### Ban
 
 This bans a user by ID.
 
 Set the value to the user who you want to ban's ID.
 
-###Kick
+### Kick
 
 This kicks a user by ID.
 
 Set the value to the user who you want to kick's ID.
 
-#Custom command permissions
+# Custom command permissions
 
 Permissions are really simple. You can either use one of the [permissions](http://img.arraying.de/i/jwkzbofbzu.png), or you can use the ID of the role that you would like to allow access of the command to.
 
-#Custom command values
+# Custom command values
 
 Custom command values are essentially what message to send if the type is set to message, what role to add if the type is set to addrole, etc. Please look at the following table if you're unsure what to add.
 
@@ -110,51 +110,51 @@ Custom command values are essentially what message to send if the type is set to
 
 There are also some advanced options for adding and removing roles. If you would like to add/remove a role to/from another user, set the value to `<role id>-><user id>`. Please note, that if no user with that ID exists, it will add the role to you. For example, setting it to `280010546084970497->115134128717955080` would give me the role "Users" in my guild.
 
-###Parameters
+### Parameters
 
 You can also add two parameters to the value. These will be removed in the actual command message. The `--delete` parameter deletes the original command message the user executes. The `--silent` executes custom commands silently, which means that all the action messages (for example: "I have given you the role, enjoy it." or "I have removed that role from you, feelsbad.") do not get sent.
 
-#Commands command
+# Commands command
 
 Here is the actual command part, AKA, what command you do to execute what.
 
-###Create
+### Create
 
 In order to create a command, do: `//commands create <name>`. Doing `//commands create test` would produce the following:
 
 ![Example](http://img.arraying.de/i/8pvel828bp.png)
 
-###Delete
+### Delete
 
 In order to delete a command, do: `//commands delete <name>`. Doing `//commands delete test` would produce the following:
 
 ![Example](http://img.arraying.de/i/575nm79jwq.png)
 
-###Set type
+### Set type
 
 In order to set the [type](#custom-command-types) of a command, do: `//commands settype <name> <type>`. Doing `//commands settype test message` would produce the following:
 
 ![Example](http://img.arraying.de/i/wit9ldq71c.png)
 
-###Set syntax
+### Set syntax
 
 In order to set the [syntax](#custom-command-syntaxes) of a command, do `//command setsyntax <name> <syntax>`. Doing `//commands setsyntax test equals` would produce the following:
 
 ![Example](http://img.arraying.de/i/dfewrosh5z.png)
 
-###Set permission
+### Set permission
 
 In order to set the [permission](#custom-command-permissions) of a command, do `//command setperm <name> <permission>`. Doing `//commands setperm test MESSAGE_WRITE` would produce the following:
 
 ![Example](http://img.arraying.de/i/gybw1gsatu.png)
 
-###Set value
+### Set value
 
 In order to set the [value](#custom-command-values) of a command, do `//commands setvalue <name> <value>`. Doing `//commands setvalue test Hello, world.` would produce the following:
 
 ![Example](http://img.arraying.de/i/4u8vre2ta4.png)
 
-#Placeholders
+# Placeholders
 
 There are a number of placeholders you can use in custom commands.
 
@@ -171,6 +171,6 @@ There are a number of placeholders you can use in custom commands.
 | {input} | Startswith | The input the user inputted. |
 | {commandlist} | Either | A list of custom commands the user has permissions for. |
 
-#Random
+# Random
 
 You can have random values, just seperate each value with a semicolon (`;`).
