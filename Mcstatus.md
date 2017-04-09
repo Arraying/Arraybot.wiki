@@ -1,0 +1,11 @@
+# Overview
+
+This command will show the status for various Mojangs services. Possible values are green (no issues), yellow (some issues), red (service unavailable). Statues are updated every 5 minutes.
+
+# Syntax
+
+The syntax for the command is `//mcstatus`.
+
+Doing `//mcstatus` would produce something like the following:
+
+![Example](https://vgy.me/dc9bT7.png)
