@@ -1,8 +1,8 @@
-#Overview
+# Overview
 
 This command sends you the login credentials to the [Arraybot web panel](http://panel.arraybot.xyz).
 
-#Syntax
+# Syntax
 
 The syntax of this command is `//login`.
 
