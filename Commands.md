@@ -25,6 +25,7 @@ Here is the table of content.
     * [Set syntax](#set-syntax)
     * [Set permission](#set-permission)
     * [Set value](#set-value)
+    * [List](#list)
 * [Placeholders](#placeholders)
 * [Random](#random)
 
