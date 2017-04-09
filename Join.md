@@ -1,24 +1,24 @@
-#Overview
+# Overview
 
 This command either displays or sets the join message of the guild.
 
-#Syntax
+# Syntax
 
 The syntax of the command is `//join [message]`.
 
-###No arguments
+### No arguments
 
 This shows the current join message. Doing `//join` would produce the following:
 
 ![Example](http://img.arraying.de/i/6ui9jneuaq.png)
 
-###Message
+### Message
 
 This would update the join message to what you entered. Doing `//join Welcome to the guild, {user}. If you need any help let one of the staff members know.` would produce the following:
 
 ![Example](http://img.arraying.de/i/mczfrm3hxl.png)
 
-#Placeholders
+# Placeholders
 
 Here is a list of placeholders.
 
