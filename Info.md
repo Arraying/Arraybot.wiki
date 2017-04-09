@@ -1,8 +1,8 @@
-#Overview
+# Overview
 
 The info command shows information about the bot, consisting of mainly statistics.
 
-#Syntax
+# Syntax
 
 The syntax of the command is `//info`.
 
