@@ -154,6 +154,12 @@ In order to set the [value](#custom-command-values) of a command, do `//commands
 
 ![Example](http://img.arraying.de/i/4u8vre2ta4.png)
 
+### List
+
+In order to see a list of custom commands in your guild, doing `//commands list` would produce something like the following:
+
+![Example](https://vgy.me/zKfvKe.png)
+
 # Placeholders
 
 There are a number of placeholders you can use in custom commands.
