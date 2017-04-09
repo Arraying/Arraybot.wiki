@@ -1,12 +1,12 @@
-#Overview
+# Overview
 
 This command removes all the roles of the user you specified. The bot will need to be a higher role than the user.
 
-#Syntax
+# Syntax
 
 The syntax of the command is `//strip <@mention>`.
 
-###@Mention
+### @Mention
 
 Please mention the user you'd like to have the roles removed from. Doing `//strip @~~Appa` would produce the following:
 
