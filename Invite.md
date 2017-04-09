@@ -1,8 +1,8 @@
-#Overview
+# Overview
 
 This command provies a list of invite links.
 
-#Syntax
+# Syntax
 
 The syntax of the command is `//invite`.
 
