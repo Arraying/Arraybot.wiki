@@ -181,3 +181,7 @@ There are a number of placeholders you can use in custom commands.
 # Random
 
 You can have random values, just seperate each value with a semicolon (`;`).
+
+# Example
+
+[Who's](http://bit.ly/2pi3xuA) by Alecadabra#0744. This also requires [Copycat](https://github.com/Wiildanimal/Copycat/wiki)
