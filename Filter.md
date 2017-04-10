@@ -32,7 +32,7 @@ This will show a list of the filtered phrases.
 
 ### Toggle
 
-The syntax for the argument is `//toggle toggle`.
+The syntax for the argument is `//filter toggle`.
 
 ![Example](https://vgy.me/JuSgfd.png)
 
