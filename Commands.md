@@ -73,6 +73,12 @@ This will remove a role to the user executing the command, or optionally another
 
 Set the value of the ID of the role you would like to remove.
 
+### Togglerole
+
+This will remove a role if the user already has it or add it if the user doesn't have it. See [values](#custom-command-values).
+
+Set the value of the ID of the role you would like to toggle.
+
 ### Nickname
 
 This sets the nickname of the user executing the command.
@@ -105,6 +111,7 @@ Custom command values are essentially what message to send if the type is set to
 | Privatemessage | The message you'd like to send. |
 | Addrole | The ID of the role you'd like to add. |
 | Removerole | The ID of the role you'd like to remove. |
+| Toggletole | The ID of the role you'd like to toggle. |
 | Nickname | The nickname you'd like to set. |
 | Ban | The ID of the user you'd like to ban. |
 | Kick | The ID of the user you'd like to kick. |
