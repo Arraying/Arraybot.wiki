@@ -6,6 +6,8 @@ This is the main help command. It shows an array of information such as details 
 
 The syntax of the command is `//help <category/command>`.
 
+![Example](https://vgy.me/Dd7ZJl.png)
+
 ### Category
 
 This gets a list of commands in the category. Doing `//help utils` would produce the following:
