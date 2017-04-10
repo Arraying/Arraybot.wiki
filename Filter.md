@@ -40,7 +40,7 @@ The syntax for the argument is `//filter toggle`.
 
 ### Silent
 
-The syntax for the argument is `//toggle silent`.
+The syntax for the argument is `//filter silent`.
 
 ![Example](https://vgy.me/iqarv2.png)
 
@@ -48,24 +48,24 @@ The syntax for the argument is `//toggle silent`.
 
 ### Add
 
-The syntax for the argument is `//toggle add <phrase>`.
+The syntax for the argument is `//filter add <phrase>`.
 
 _There is currently no screenshot for this command._
 
 ### Remove
 
-The syntax for the argument is `//toggle remove <phrase>`.
+The syntax for the argument is `//filter remove <phrase>`.
 
 ![Example](https://vgy.me/Lj5UUv.png)
 
 ### Message
 
-The syntax for the argument is `//toggle message <message>`.
+The syntax for the argument is `//filter message <message>`.
 
 ![Example](https://vgy.me/VTJCCi.png)
 
 ### List
 
-The syntax for the argument is `//toggle list`.
+The syntax for the argument is `//filter list`.
 
 ![Example](https://vgy.me/qnosJT.png)
