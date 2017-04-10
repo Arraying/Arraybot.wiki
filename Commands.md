@@ -12,6 +12,7 @@ Here is the table of content.
     * [Privatemessage](#privatemessage)
     * [Addrole](#addrole)
     * [Removerole](#removerole)
+    * [Togglerole](#togglerole)
     * [Nickname](#nickname)
     * [Ban](#ban)
     * [Kick](#kick)
@@ -111,7 +112,7 @@ Custom command values are essentially what message to send if the type is set to
 | Privatemessage | The message you'd like to send. |
 | Addrole | The ID of the role you'd like to add. |
 | Removerole | The ID of the role you'd like to remove. |
-| Toggletole | The ID of the role you'd like to toggle. |
+| Togglerole | The ID of the role you'd like to toggle. |
 | Nickname | The nickname you'd like to set. |
 | Ban | The ID of the user you'd like to ban. |
 | Kick | The ID of the user you'd like to kick. |
