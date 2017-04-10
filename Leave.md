@@ -1,24 +1,24 @@
-#Overview
+# Overview
 
 This command either displays or sets the leave message.
 
-#Syntax
+# Syntax
 
 The syntax of the command is `//leave [message]`.
 
-###No arguments
+### No arguments
 
 This shows the leave message. Doing `//leave` would produce the following:
 
 ![Example](http://img.arraying.de/i/735yoeotuq.png)
 
-###Message
+### Message
 
 This would update the leave message to what you have entered. Doing `//leave How sad, {user} has left us.` would produce the following:
 
 ![Example](http://img.arraying.de/i/5y67gchxmq.png)
 
-#Placeholders
+# Placeholders
 
 Here is a list of placeholders.
 
