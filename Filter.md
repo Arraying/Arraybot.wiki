@@ -22,7 +22,7 @@ This will remove a phrase from the filter list.
 
 ### Message
 
-This will set the message to respond when a message is deleted for containing a filtered phrase.
+This will set the message that responds when a message is deleted for containing a filtered phrase.
 
 ### List
 
