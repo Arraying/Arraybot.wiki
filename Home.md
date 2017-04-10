@@ -13,4 +13,4 @@ The usage of the wiki is fairly straight forward. To the right, you'll see a sid
 
 Do you think this wiki is confusing? Or do you just want to improve it? Or do you want to document a new command? Just contact me (Arraybot developer) in the support guild, and we'll figure something out.
 
-Current Arraybot Wiki maintainers: Arraying#7363, DumplingsWithToads#7460
+Current Arraybot Wiki maintainers: Arraying#7363, DumplingsWithToads#7460, Alecadabra#0744
