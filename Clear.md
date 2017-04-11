@@ -28,7 +28,9 @@ This will clear messages from a certain member **within** the count value. Doing
 
 ### --userid
 
-This is the same as the `--user` parameter but using the user id instead of mentioning them. You can get the user id by using the [id](https://github.com/Wiildanimal/Arraybot/wiki/Id) command.
+This is the same as the `--user` parameter but using the user id instead of mentioning them. You can get the user id by using the [id](https://github.com/Wiildanimal/Arraybot/wiki/Id) command. Doing `//clear 20 --userid 00000000000` would produce the following:
+
+![Example](https://vgy.me/m563uR.png)
 
 ### --bots
 
