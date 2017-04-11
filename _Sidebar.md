@@ -1,4 +1,4 @@
-* Utils
+* **Utils**
     * [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban)
     * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
     * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
@@ -15,7 +15,7 @@
     * [Rgb](https://github.com/Wiildanimal/Arraybot/wiki/Rgb)
     * [Strip](https://github.com/Wiildanimal/Arraybot/wiki/Strip)
     * [Uptime](https://github.com/Wiildanimal/Arraybot/wiki/Uptime)
-* Fun
+* **Fun**
     * [8ball](https://github.com/Wiildanimal/Arraybot/wiki/8ball)
     * [Cat](https://github.com/Wiildanimal/Arraybot/wiki/Cat)
     * [Netflix](https://github.com/Wiildanimal/Arraybot/wiki/Netflix)
@@ -24,7 +24,7 @@
     * [Skin](https://github.com/Wiildanimal/Arraybot/wiki/Skin)
     * [Urban](https://github.com/Wiildanimal/Arraybot/wiki/Urban)
     * [Uuid](https://github.com/Wiildanimal/Arraybot/wiki/Uuid)
-* Customisation
+* **Customisation**
     * [Announcer](https://github.com/Wiildanimal/Arraybot/wiki/Announcer)
     * [Autorole](https://github.com/Wiildanimal/Arraybot/wiki/Autorole)
     * [Channel](https://github.com/Wiildanimal/Arraybot/wiki/Channel)
