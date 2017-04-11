@@ -32,6 +32,6 @@ This is the same as the `--user` parameter but using the user id instead of ment
 
 ### --bots
 
-This will clear messages from only bots **within** the count value. Doing `//clear 20 --bots` would produce the following:
+This will clear messages from only bots **within** the count value. This parameter doesn't require a value. Doing `//clear 20 --bots` would produce the following:
 
 ![Example](https://vgy.me/jStGxF.png)
