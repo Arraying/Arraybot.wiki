@@ -12,4 +12,26 @@ This is the number of messages you would like to clear (includes the command). I
 
 ![Example](http://img.arraying.de/i/i85tb7isix.png)
 
-Please note that the command does not show since it got cleared away.
+# Parameters
+
+If you want to clear messages from only certain members or bots. You can use parameters. The format for using parameters are `//clear <countvalue> [--parameter] [paramvalue]`. Some parameters don't require a value and you can use multiple parameters in a command.
+
+<> - Required.
+
+[] - Optional .
+
+### --user
+
+This will clear messages from a certain member **within** the count value. Doing `//clear 20 --user @mention` would produce the following:
+
+![Example](https://vgy.me/CURJL2.png)
+
+### --userid
+
+This is the same as the `--user` parameter but using the user id instead of mentioning them. You can get the user id by using the [id](https://github.com/Wiildanimal/Arraybot/wiki/Id) command.
+
+### --bots
+
+This will clear messages from only bots **within** the count value. Doing `//clear 20 --bots` would produce the following:
+
+![Example](https://vgy.me/jStGxF.png)
