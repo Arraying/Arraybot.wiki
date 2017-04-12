@@ -1,12 +1,10 @@
 * **Utils**
-    * [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban)
     * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
     * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
     * [Hex](https://github.com/Wiildanimal/Arraybot/wiki/Hex)
     * [Id](https://github.com/Wiildanimal/Arraybot/wiki/Id)
     * [Info](https://github.com/Wiildanimal/Arraybot/wiki/Info)
     * [Invite](https://github.com/Wiildanimal/Arraybot/wiki/Invite)
-    * [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick)
     * [Login](https://github.com/Wiildanimal/Arraybot/wiki/Login)
     * [Mcstatus](https://github.com/Wiildanimal/Arraybot/wiki/Mcstatus)
     * [Patreon](https://github.com/Wiildanimal/Arraybot/wiki/Patreon)
@@ -15,6 +13,12 @@
     * [Rgb](https://github.com/Wiildanimal/Arraybot/wiki/Rgb)
     * [Strip](https://github.com/Wiildanimal/Arraybot/wiki/Strip)
     * [Uptime](https://github.com/Wiildanimal/Arraybot/wiki/Uptime)
+* **Moderation**
+    * [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban)
+    * History
+    * [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick)
+    * Lookup
+    * Softban
 * **Fun**
     * [8ball](https://github.com/Wiildanimal/Arraybot/wiki/8ball)
     * [Cat](https://github.com/Wiildanimal/Arraybot/wiki/Cat)
