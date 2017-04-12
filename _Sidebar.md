@@ -18,7 +18,7 @@
     * [History](https://github.com/Wiildanimal/Arraybot/wiki/History)
     * [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick)
     * [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup)
-    * Softban
+    * [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban)
 * **Fun**
     * [8ball](https://github.com/Wiildanimal/Arraybot/wiki/8ball)
     * [Cat](https://github.com/Wiildanimal/Arraybot/wiki/Cat)
