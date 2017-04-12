@@ -8,15 +8,15 @@ The syntax of the command is `//kick <@mention> [reason]`.
 
 ### @Mention
 
-This is the member whom to kick. You need to supply this member. Doing `//kick @~~Appa` would produce the following:
+This is the member whom to kick. You need to supply this member. Doing `//kick @IMDb` would produce the following:
 
-![Example](http://img.arraying.de/i/uw8tb80utw.png)
+![Example](http://image.prntscr.com/image/76e647d3c9e441828a7e2f509f055fdd.png)
 
 ### Reason
 
-You can also specify a reason for kicking people. Doing `//kick @~~Appa You smell.` would produce the following:
+You can also specify a reason for kicking people. Doing `//kick @IMDb Smelly` would produce the following:
 
-![Example](http://img.arraying.de/i/lmx4hf30fp.png) 
+![Example](http://image.prntscr.com/image/a185d7b95bd8498b87db3877f0a7fb35.png) 
 
 ## Punishment ID
 
