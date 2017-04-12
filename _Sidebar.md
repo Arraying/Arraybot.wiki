@@ -15,7 +15,7 @@
     * [Uptime](https://github.com/Wiildanimal/Arraybot/wiki/Uptime)
 * **Moderation**
     * [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban)
-    * History
+    * [History](https://github.com/Wiildanimal/Arraybot/wiki/History)
     * [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick)
     * Lookup
     * Softban
