@@ -37,3 +37,9 @@
     * [Join](https://github.com/Wiildanimal/Arraybot/wiki/Join)
     * [Leave](https://github.com/Wiildanimal/Arraybot/wiki/Leave)
     * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
+* **Developer Only**
+    * Blacklist
+    * Cleanup
+    * Eval
+    * Message
+    * Shards
