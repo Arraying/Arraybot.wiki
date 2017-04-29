@@ -1,6 +1,6 @@
 # Overview
 
-This command clears the amount of messages you inputted.
+This command clears the amount of messages you inputted. Usually followed by a 'Nobody saw that'.
 
 # Syntax
 
