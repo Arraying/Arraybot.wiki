@@ -6,6 +6,6 @@ Arraybot has a cat addiction. Often, it is caught browsing the internet for cat 
 
 The syntax of the command is `//cat`.
 
-Doing `//cat` would produce:
+Doing `//cat` would produce something like this:
 
 ![Example](http://img.arraying.de/i/cxki94o990.png)
