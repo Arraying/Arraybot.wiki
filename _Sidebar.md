@@ -1,3 +1,8 @@
+## [Home](https://github.com/Wiildanimal/Arraybot/wiki)
+### [FAQ](https://github.com/Wiildanimal/Arraybot/wiki/FAQ)
+
+# Command List
+
 * **Utils**
     * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
     * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
