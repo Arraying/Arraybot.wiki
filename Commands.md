@@ -164,6 +164,8 @@ In order to set the [value](#custom-command-values) of a command, do `//commands
 
 ![Example](http://img.arraying.de/i/4u8vre2ta4.png)
 
+Note: Be careful not to include semicolons (;) in the value unless you want a randomized message. See '[Random](#random)' for more info.
+
 ### List
 
 In order to see a list of custom commands in your guild, doing `//commands list` would produce something like the following:
@@ -189,10 +191,10 @@ There are a number of placeholders you can use in custom commands.
 
 # Random
 
-You can have random values, just seperate each value with a semicolon (`;`).
+You can have random values, just separate each value with a semicolon (`;`). Eg. A value of `1;2;3;4;5` would output a random number from 1 to 5.
 
 # Example
 
 ### Who's
 
-[Who's](http://bit.ly/2pi3xuA) by Alecadabra#0744. This also requires [Copycat](https://github.com/Wiildanimal/Copycat/wiki)
+[Who's](http://bit.ly/2pi3xuA) by Alecadabra#0744. This also requires [Copycat](https://github.com/Wiildanimal/Copycat/wiki).
