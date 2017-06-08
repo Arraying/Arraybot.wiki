@@ -1,5 +1,6 @@
 ## [Home](https://github.com/Wiildanimal/Arraybot/wiki)
 ### [FAQ](https://github.com/Wiildanimal/Arraybot/wiki/FAQ)
+### [Help Guild](http://guild.arraybot.xyz/)
 
 # Command List
 
