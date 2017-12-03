@@ -1,3 +1,5 @@
+### THIS WIKI IS CURRENTLY OUTDATED. FOR INFO PLEASE JOIN [THIS](http://guild.arraybot.xyz)!!!
+
 # Arraybot
 
 Welcome to the Arraybot wiki. You're probably here because you're unsure how something works. All commands will be documented here, so all you need to do is read up on them. If you're still unsure or you'd rather have a human help you, you can [join the guild](http://guild.arraybot.xyz). Our staff will be glad to help you.
