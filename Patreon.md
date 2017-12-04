@@ -1,6 +1,6 @@
 # Overview
 
-This command shows the Patreon link, as well as all the people who pledge.
+This command shows detailed information about Arraybot's Patreon premium service.
 
 # Syntax
 
@@ -8,4 +8,4 @@ The syntax of the commands is `//patreon`.
 
 Doing `//patreon` would produce the following:
 
-![Image](http://img.arraying.de/i/ih4ruail0x.png)
+![Image](https://i.imgur.com/oYQtHGA.png)
