@@ -6,6 +6,7 @@
 
 * **Utils**
     * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
+    * [Convert](https://github.com/Arraying/Arraybot/wiki/Convert)
     * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
     * [Hex](https://github.com/Wiildanimal/Arraybot/wiki/Hex)
     * [Id](https://github.com/Wiildanimal/Arraybot/wiki/Id)
