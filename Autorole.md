@@ -1,19 +1,39 @@
 # Overview
 
-This command manages auto role giving. If autorole is enabled, a user will receive the specified role on join. Depending on the amount of arguments given, it either toggles autorole or sets the role used for autorole.
+This command manages automatic role giving. If autorole is enabled, a user will receive the specified role as they join the guild. Depending on the amount of arguments given.
 
 # Syntax
 
-The syntax of the command is `autorole [role id]`.
+The syntax of the command is `autorole [toggle|show|set]`.
 
-### No arguments
+Providing no arguments (Just `//autorole`) displays info about the command, as shown:
 
-This will toggle the autorole. If autorole is on, it will turn it off. If it is off, it will turn it on. Doing `//autorole` would produce the following:
+![Example](https://i.imgur.com/AH4PzQk.png)
 
-![Example](http://img.arraying.de/i/xxzqp7e7du.png)
+### Toggle
 
-### Role Id
+This toggles the autorole on or off. `//autorole toggle` could produce either of the following:
 
-This will set the role used for autorole. Please note, the role has to be a valid role ID. To get the ID of a role, you can do `//id <role name>`. Doing `//autorole 280010546084970497` would do:
+![Example](https://i.imgur.com/LiLYrjk.png)
 
-![Example](http://img.arraying.de/i/6ju38k7kqu.png)
+![Example](https://i.imgur.com/nOH3UM1.png)
+
+### Show
+
+This shows the role currently assigned for autorole. Using `//autorole show` would produce:
+
+![Example](https://i.imgur.com/kUj5akX.png)
+
+If no role is assigned, or:
+
+![Example](https://i.imgur.com/iKIfxqz.png)
+
+If an autorole is assigned.
+
+### Set
+
+This sets the role used for autorole. For this you will need the Role ID, which can be found using [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id). Using `//autorole set [role id]` would produce something like the following:
+
+![Example](https://i.imgur.com/6wxR508.png)
+
+Remember to make sure autorole is toggled on.
