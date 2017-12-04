@@ -8,9 +8,11 @@ The syntax of the command is `//clear <number of messages>`.
 
 ### Number of messages
 
-This is the number of messages you would like to clear (includes the command). Its value has to be between two (2) and fifty (50). Doing `//clear 5` would produce the following:
+This is the number of messages you would like to clear. Its value has to be between two (2) and fifty (50). The message used to execute the command is included in the number, so `//clear 5` would actually clear 6 messages, as shown:
 
-![Example](http://img.arraying.de/i/i85tb7isix.png)
+![Example](https://i.imgur.com/D4CkL1M.png)
+
+![Example](https://i.imgur.com/1Osl7aH.png)
 
 # Parameters
 
@@ -24,16 +26,22 @@ If you want to clear messages from only certain members or bots. You can use par
 
 This will clear messages from a certain member **within** the count value. Doing `//clear 20 --user @mention` would produce the following:
 
-![Example](https://vgy.me/CURJL2.png)
+![Example](https://i.imgur.com/vmYKMmL.png)
+
+![Example](https://i.imgur.com/7pUyuRY.png)
 
 ### --userid
 
-This is the same as the `--user` parameter but using the user id instead of mentioning them. You can get the user id by using the [id](https://github.com/Wiildanimal/Arraybot/wiki/Id) command. Doing `//clear 20 --userid 00000000000` would produce the following:
+This is the same as the `--user` parameter but using the user id instead of mentioning them. You can get the user id by using the [id](https://github.com/Wiildanimal/Arraybot/wiki/Id) command. Doing `//clear 4 --userid 175851085456474113` would produce the following:
 
-![Example](https://vgy.me/m563uR.png)
+![Example](https://i.imgur.com/Uko9IOF.png)
+
+![Example](https://i.imgur.com/kyUI9b7.png)
 
 ### --bots
 
-This will clear messages from only bots **within** the count value. This parameter doesn't require a value. Doing `//clear 20 --bots` would produce the following:
+This will clear messages from only bots **within** the count value. This parameter doesn't require a value. Doing `//clear 5 --bots` would produce the following:
 
-![Example](https://vgy.me/jStGxF.png)
+![Example](https://i.imgur.com/eox0XYL.png)
+
+![Example](https://i.imgur.com/5Y7OOP3.png)
