@@ -9,7 +9,7 @@
     * [Convert](https://github.com/Arraying/Arraybot/wiki/Convert)
     * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
     * [Hex](https://github.com/Wiildanimal/Arraybot/wiki/Hex)
-    * [Id](https://github.com/Wiildanimal/Arraybot/wiki/Id)
+    * [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id)
     * [Stats](https://github.com/Wiildanimal/Arraybot/wiki/Stats)
     * [Invite](https://github.com/Wiildanimal/Arraybot/wiki/Invite)
     * [Login](https://github.com/Wiildanimal/Arraybot/wiki/Login)
