@@ -1,3 +1,5 @@
+### Many parts of this page are outdated due to v5.0.0 and awaiting updated info ###
+
 # Overview 
 
 Custom commands are commands that only exist in your guild, and you can make it display the messages that you want, or do other cool things. This page is a little different due to custom commands being extremely complex.
@@ -37,7 +39,7 @@ Custom commands are simple to use once you get the hang of them. Custom commands
 
 # Custom command syntaxes
 
-The syntax is how custom commands get executed. As in, do they require any arguments to be executed or not. This may sound confusing now, but it's really straight forward. If you just wantsimple commands, use the equals placeholder.
+The syntax is how custom commands get executed. As in, do they require any arguments to be executed or not. This may sound confusing now, but it's really straight forward. If you just want simple commands, use the equals placeholder.
 
 ### Equals
 
