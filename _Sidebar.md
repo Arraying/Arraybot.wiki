@@ -4,21 +4,22 @@
 
 # Command List
 
-* **Utils**
+* **Utilities**
     * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
     * [Convert](https://github.com/Arraying/Arraybot/wiki/Convert)
-    * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
     * [Hex](https://github.com/Wiildanimal/Arraybot/wiki/Hex)
     * [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id)
-    * [Stats](https://github.com/Wiildanimal/Arraybot/wiki/Stats)
-    * [Invite](https://github.com/Wiildanimal/Arraybot/wiki/Invite)
     * [Login](https://github.com/Wiildanimal/Arraybot/wiki/Login)
     * [Mcstatus](https://github.com/Wiildanimal/Arraybot/wiki/Mcstatus)
-    * [Patreon](https://github.com/Wiildanimal/Arraybot/wiki/Patreon)
-    * [Ping](https://github.com/Wiildanimal/Arraybot/wiki/Ping)
     * [Report](https://github.com/Wiildanimal/Arraybot/wiki/Report)
     * [Rgb](https://github.com/Wiildanimal/Arraybot/wiki/Rgb)
     * [Strip](https://github.com/Wiildanimal/Arraybot/wiki/Strip)
+* **Info**
+    * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
+    * [Stats](https://github.com/Wiildanimal/Arraybot/wiki/Stats)
+    * [Invite](https://github.com/Wiildanimal/Arraybot/wiki/Invite)
+    * [Premium](https://github.com/Wiildanimal/Arraybot/wiki/Premium)
+    * [Ping](https://github.com/Wiildanimal/Arraybot/wiki/Ping)
     * [Uptime](https://github.com/Wiildanimal/Arraybot/wiki/Uptime)
 * **Moderation**
     * [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban)
