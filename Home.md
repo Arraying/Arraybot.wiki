@@ -1,4 +1,4 @@
-## v5.0.0 has recently been implemented and as consequence this wiki is outdated, [join the support server for info](http://guild.arraybot.xyz)
+## **Arraybot v5.0.0 has recently been implemented and as consequence this wiki is outdated, [join the support server for info](http://guild.arraybot.xyz)**
 
 #### Documentation for v5.0.0 is currently being worked on by Alecadabra and will take a while to be fully added
 
