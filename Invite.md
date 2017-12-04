@@ -1,6 +1,6 @@
 # Overview
 
-This command provies a list of invite links.
+This command provides a list of invite links, including a link to invite Arraybot to your guild and a link to join the bot's support guild.
 
 # Syntax
 
@@ -8,4 +8,4 @@ The syntax of the command is `//invite`.
 
 Doing `//invite` would produce the following:
 
-![Example](http://img.arraying.de/i/plfsm4ibv0.png)
+![Example](https://i.imgur.com/mnS0jBp.png)
