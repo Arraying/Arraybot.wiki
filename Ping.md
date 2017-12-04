@@ -8,4 +8,4 @@ The syntax for the command is `//ping`.
 
 Doing `//ping` would produce something like the following:
 
-![Example](https://vgy.me/fPRptS.png)
+![Example](https://i.imgur.com/yzbUGcm.png)
