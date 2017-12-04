@@ -37,11 +37,8 @@
 * **Customisation**
     * [Announcer](https://github.com/Wiildanimal/Arraybot/wiki/Announcer)
     * [Autorole](https://github.com/Wiildanimal/Arraybot/wiki/Autorole)
-    * [Channel](https://github.com/Wiildanimal/Arraybot/wiki/Channel)
     * [Commands](https://github.com/Wiildanimal/Arraybot/wiki/Commands)
     * [Filter](https://github.com/Wiildanimal/Arraybot/wiki/Filter)
-    * [Join](https://github.com/Wiildanimal/Arraybot/wiki/Join)
-    * [Leave](https://github.com/Wiildanimal/Arraybot/wiki/Leave)
     * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
 * **Developer Only**
     * Blacklist
