@@ -10,7 +10,7 @@
     * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
     * [Hex](https://github.com/Wiildanimal/Arraybot/wiki/Hex)
     * [Id](https://github.com/Wiildanimal/Arraybot/wiki/Id)
-    * [Info](https://github.com/Wiildanimal/Arraybot/wiki/Info)
+    * [Stats](https://github.com/Wiildanimal/Arraybot/wiki/Stats)
     * [Invite](https://github.com/Wiildanimal/Arraybot/wiki/Invite)
     * [Login](https://github.com/Wiildanimal/Arraybot/wiki/Login)
     * [Mcstatus](https://github.com/Wiildanimal/Arraybot/wiki/Mcstatus)
