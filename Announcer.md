@@ -1,45 +1,35 @@
 # Overview
 
-The announcer command is used to toggle [join](https://github.com/Wiildanimal/Arraybot/wiki/Join), [leave](https://github.com/Wiildanimal/Arraybot/wiki/Leave), [Mcstatus](https://github.com/Wiildanimal/Arraybot/wiki/Mcstatus) and modlog messages.
+The announcer command is used to manage Join and Leave messages.
 
 # Syntax
 
-The syntax of the command is `//announcer`.
+The syntax of the command is `//announcer [join|leave] [toggle|channel|message]`.
 
-### No Arguments
+Using no syntax (Just `//announcer`) shows information about the command:
 
-Doing just `//announcer` would produce the following:
+![Example](https://i.imgur.com/fw3bVUm.png)
 
-![Example](http://i.imgur.com/fUbbqBA.png)
+## Join
 
-### Join
+This manages a message sent when a new user joins the guild. Doing `//announcer join toggle` would toggle the message on or off.
 
-This enables or disables join messages.
+#### Channel Management #####
 
-Doing `//announcer join` would produce the following:
+You can use `//announcer join channel` to view the currently set message announcement channel or use `//announcer join channel <channel ID>` to set this channel.
 
-![Example](https://vgy.me/be1lVv.png)
+#### Message Management ####
 
-### Leave
+You can use `//announcer join message` to view the currently set announcement message or use `//announcer join message <new message>` to set this message.
 
-This enables or disables leave messages.
+## Leave
 
-Doing `//announcer leave` would produce the following:
+This manages a message sent when a user leaves the guild. Doing `//announcer leave toggle` would toggle the message on or off.
 
-![Example](https://vgy.me/6K0r1m.png)
+#### Channel Management #####
 
-### Mcstatus
+You can use `//announcer leave channel` to view the currently set message announcement channel or use `//announcer leave channel <channel ID>` to set this channel.
 
-This enables or disables Minecraft status logs.
+#### Message Management ####
 
-Doing `//announcer status` would produce the following:
-
-![Example](https://vgy.me/BdKXHK.png)
-
-### Modlog
-
-This enables or disables moderation logs from the use of [ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), [kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick) or [softban](https://github.com/Wiildanimal/Arraybot/wiki/softban).
-
-Doing `//announcer modlog` would produce the following:
-
-![Example](http://i.imgur.com/6MfbkU9.png)
+You can use `//announcer leave message` to view the currently set announcement message or use `//announcer leave message <new message>` to set this message.
