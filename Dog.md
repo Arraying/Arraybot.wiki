@@ -1,6 +1,6 @@
 # Overview
 
-Shows you a random image of a dog.
+Shows you a random image or video of a dog.
 
 # Syntax
 
