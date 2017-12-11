@@ -6,6 +6,8 @@ History is used to find a list of punishment Ids for a specific user. These IDs 
 
 The syntax of the command is `//history <id> [page]`.
 
-![Example](http://image.prntscr.com/image/a59a21bf4ff44aecb742c8b2281e852b.png)
+For example:
 
-The id of a user can be found with the [Id](https://github.com/Wiildanimal/Arraybot/wiki/Id) command.
+![Example](https://i.imgur.com/N2uDvDj.png)
+
+The id of a user can be found with the [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id) command.
