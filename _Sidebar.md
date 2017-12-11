@@ -27,7 +27,6 @@
     * [Cat](https://github.com/Wiildanimal/Arraybot/wiki/Cat)
     * [Skin](https://github.com/Wiildanimal/Arraybot/wiki/Skin)
     * [Urban](https://github.com/Wiildanimal/Arraybot/wiki/Urban)
-    * [Uuid](https://github.com/Wiildanimal/Arraybot/wiki/Uuid)
 * **Customisation**
     * [Announcer](https://github.com/Wiildanimal/Arraybot/wiki/Announcer)
     * [Autorole](https://github.com/Wiildanimal/Arraybot/wiki/Autorole)
