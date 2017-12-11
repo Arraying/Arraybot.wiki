@@ -8,7 +8,6 @@
     * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
     * [Convert](https://github.com/Arraying/Arraybot/wiki/Convert)
     * [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id)
-    * [Report](https://github.com/Wiildanimal/Arraybot/wiki/Report)
     * [Rgb](https://github.com/Wiildanimal/Arraybot/wiki/Rgb)
     * [Strip](https://github.com/Wiildanimal/Arraybot/wiki/Strip)
     * [Commands](https://github.com/Wiildanimal/Arraybot/wiki/Commands)
