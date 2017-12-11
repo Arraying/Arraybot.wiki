@@ -11,6 +11,7 @@
     * [Report](https://github.com/Wiildanimal/Arraybot/wiki/Report)
     * [Rgb](https://github.com/Wiildanimal/Arraybot/wiki/Rgb)
     * [Strip](https://github.com/Wiildanimal/Arraybot/wiki/Strip)
+    * [Commands](https://github.com/Wiildanimal/Arraybot/wiki/Commands)
 * **Info**
     * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
     * [Stats](https://github.com/Wiildanimal/Arraybot/wiki/Stats)
