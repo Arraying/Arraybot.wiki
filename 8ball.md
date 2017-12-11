@@ -11,4 +11,4 @@ The syntax of the command is `//8ball <question>`.
 
 The 8ball commands requires one argument which can be as many words as you want: the question. Doing `//8ball Am I cool?` would produce the following:
 
-![Example](http://img.arraying.de/i/fy37hxkfdy.png)
+![Example](https://i.imgur.com/Ac0g8e2.png)
