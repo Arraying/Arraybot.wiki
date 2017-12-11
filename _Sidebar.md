@@ -8,7 +8,6 @@
     * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
     * [Convert](https://github.com/Arraying/Arraybot/wiki/Convert)
     * [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id)
-    * [Mcstatus](https://github.com/Wiildanimal/Arraybot/wiki/Mcstatus)
     * [Report](https://github.com/Wiildanimal/Arraybot/wiki/Report)
     * [Rgb](https://github.com/Wiildanimal/Arraybot/wiki/Rgb)
     * [Strip](https://github.com/Wiildanimal/Arraybot/wiki/Strip)
@@ -37,7 +36,7 @@
 * **Customisation**
     * [Announcer](https://github.com/Wiildanimal/Arraybot/wiki/Announcer)
     * [Autorole](https://github.com/Wiildanimal/Arraybot/wiki/Autorole)
-    * [Commands](https://github.com/Wiildanimal/Arraybot/wiki/Commands)
+    * [Custom](https://github.com/Wiildanimal/Arraybot/wiki/Custom)
     * [Filter](https://github.com/Wiildanimal/Arraybot/wiki/Filter)
     * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
 * **Developer Only**
