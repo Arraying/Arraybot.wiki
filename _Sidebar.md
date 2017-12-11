@@ -3,7 +3,9 @@
 ### [FAQ](https://github.com/Wiildanimal/Arraybot/wiki/FAQ)
 ### [Help Guild](http://guild.arraybot.xyz/)
 
-# Command List
+***
+
+## Command List
 
 ### **Utilities**
  * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
@@ -35,3 +37,8 @@
  * [Custom](https://github.com/Wiildanimal/Arraybot/wiki/Custom)
  * [Filter](https://github.com/Wiildanimal/Arraybot/wiki/Filter)
  * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
+
+***
+### [Invite Arraybot](http://invite.arraybot.xyz/)
+
+### [Support Server](http://guild.arraybot.xyz/)
