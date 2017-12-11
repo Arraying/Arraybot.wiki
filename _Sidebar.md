@@ -1,7 +1,10 @@
 ## [Home](https://github.com/Wiildanimal/Arraybot/wiki)
 
 ### [FAQ](https://github.com/Wiildanimal/Arraybot/wiki/FAQ)
-### [Help Guild](http://guild.arraybot.xyz/)
+
+### [Invite Arraybot](http://invite.arraybot.xyz/)
+
+### [Support Server](http://guild.arraybot.xyz/)
 
 ***
 
@@ -37,10 +40,3 @@
  * [Custom](https://github.com/Wiildanimal/Arraybot/wiki/Custom)
  * [Filter](https://github.com/Wiildanimal/Arraybot/wiki/Filter)
  * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
-
-***
-# Other Links
-
-### [Invite Arraybot](http://invite.arraybot.xyz/)
-
-### [Support Server](http://guild.arraybot.xyz/)
