@@ -39,6 +39,8 @@
  * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
 
 ***
+# Other Links
+
 ### [Invite Arraybot](http://invite.arraybot.xyz/)
 
 ### [Support Server](http://guild.arraybot.xyz/)
