@@ -25,7 +25,6 @@
 * **Fun**
     * [8ball](https://github.com/Wiildanimal/Arraybot/wiki/8ball)
     * [Cat](https://github.com/Wiildanimal/Arraybot/wiki/Cat)
-    * [Netflix](https://github.com/Wiildanimal/Arraybot/wiki/Netflix)
     * [Random](https://github.com/Wiildanimal/Arraybot/wiki/Random)
     * [Say](https://github.com/Wiildanimal/Arraybot/wiki/Say)
     * [Skin](https://github.com/Wiildanimal/Arraybot/wiki/Skin)
