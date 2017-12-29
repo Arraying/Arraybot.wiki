@@ -1,12 +1,14 @@
 # Overview
 
-This command will delete certain phrases.
+This command is used to manage Arraybot's chat filter system.
 
-# Arguments
+# Syntax
+
+The syntax of the command is `//filter [toggle|message|add|remove|...]`
 
 ### Toggle
 
-This will enable or disable filtering.
+This simply enables or disables the filtering.
 
 ### Silent
 
