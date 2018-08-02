@@ -1,12 +1,18 @@
 # Overview 
 
-History is used to find a list of punishment Ids for a specific user. These IDs can then be individually looked up using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
+History is used to find a list of punishment IDs for a specific user. These IDs can then be individually looked up using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
 
-# Syntax
+| Command Info | History |
+| --- | --- |
+| **Syntax** | `//history <user ID>` |
+| **Aliases** | None |
+| **Permission** | Kick Members |
 
-The syntax of the command is `//history <id> [page]`.
+<sup>[Don't Understand this table?]()</sup>
 
-For example:
+# Usage
+
+Use the command with the ID of a target user.
 
 ![Example](https://i.imgur.com/N2uDvDj.png)
 
