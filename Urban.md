@@ -2,13 +2,15 @@
 
 This command gets a definition from the urban dictionary.
 
-# Permissions
+| Command Info | Urban |
+| --- | --- |
+| **Syntax** | `//urban` |
+| **Aliases** | `//urbandictionary`, `//ud` |
+| **Permission** | Send Messages |
 
-The command requires the 'Send Messages' permissions.
+<sup>[Don't Understand this table?]()</sup>
 
-# Syntax
-
-The syntax of the command is `//urban <definition>`. The command has the aliases `//urbandictionary and //ud`.
+# Usage
 
 ### Definition
 
