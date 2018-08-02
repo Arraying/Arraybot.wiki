@@ -2,9 +2,15 @@
 
 This command shows detailed information about Arraybot's Patreon premium service.
 
-# Syntax
+| Command Info | Premium |
+| --- | --- |
+| **Syntax** | `//premium` |
+| **Aliases** | `//patreon` |
+| **Permission** | Send Messages |
 
-The syntax of the commands is `//premium`. The command can also be executed with `//patreon`
+<sup>[Don't Understand this table?]()</sup>
+
+# Usage
 
 Doing `//premium` would produce the following:
 
