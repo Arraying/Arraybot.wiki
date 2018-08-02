@@ -2,9 +2,17 @@
 
 This is the main help command. It displays useful information about the bot.
 
-# Syntax
+| Command Info | Help |
+| --- | --- |
+| **Syntax** | `//help` |
+| **Aliases** | `//helpme`, `//h` |
+| **Permission** | Send Messages |
 
-The syntax of the command is `//help`.
+<sup>[Don't Understand this table?]()</sup>
+
+# Usage
+
+Doing `//help` would produce:
 
 ![Example](https://i.imgur.com/F3FZZ8S.png)
 
