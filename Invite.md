@@ -2,9 +2,15 @@
 
 This command provides a list of invite links, including a link to invite Arraybot to your guild and a link to join the bot's support guild.
 
-# Syntax
+| Command Info | Invite |
+| --- | --- |
+| **Syntax** | `//invite` |
+| **Aliases** | `//link` |
+| **Permission** | Send Messages |
 
-The syntax of the command is `//invite`.
+<sup>[Don't Understand this table?]()</sup>
+
+# Usage
 
 Doing `//invite` would produce the following:
 
