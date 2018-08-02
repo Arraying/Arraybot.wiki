@@ -21,7 +21,6 @@
  * [Invite](https://github.com/Wiildanimal/Arraybot/wiki/Invite)
  * [Premium](https://github.com/Wiildanimal/Arraybot/wiki/Premium)
  * [Ping](https://github.com/Wiildanimal/Arraybot/wiki/Ping)
- * [Uptime](https://github.com/Wiildanimal/Arraybot/wiki/Uptime)
 ### **Moderation**
  * [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban)
  * [History](https://github.com/Wiildanimal/Arraybot/wiki/History)
