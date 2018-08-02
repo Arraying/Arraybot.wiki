@@ -5,7 +5,7 @@ This command will show the delay between the bot and Discord in milliseconds bec
 | Command Info | Ping |
 | --- | --- |
 | **Syntax** | `//ping` |
-| **Aliases** | `//purge`, `//pwn` |
+| **Aliases** | None |
 | **Permission** | Send Messages |
 
 <sup>[Don't Understand this table?]()</sup>
