@@ -2,9 +2,15 @@
 
 Shows you a random image or video of a dog.
 
-# Syntax
+| Command Info | Dog |
+| --- | --- |
+| **Syntax** | `//dog` |
+| **Aliases** | `//woof` |
+| **Permission** | Send Messages |
 
-The syntax of the command is `//dog`.
+<sup>[Don't Understand this table?]()</sup>
+
+# Usage
 
 Doing `//dog` would produce something like this:
 
