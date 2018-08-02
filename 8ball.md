@@ -2,10 +2,15 @@
 
 This command asks the magic 8-Ball a question (works best with yes/no questions) and the bot will forward the magic 8-Ball's answer to you. Great to see whether you're cool or not, actually.
 
+| Command Info | 8ball |
+| --- | --- |
+| **Syntax** | `//8ball <question>` |
+| **Aliases** | `//8ball`, `//magiceightball`, `//magic8ball` |
+| **Permission** | Send Messages |
 
-# Syntax
+<sup>[Don't Understand this table?]()</sup>
 
-The syntax of the command is `//8ball <question>`.
+# Usage
 
 ### Question
 
