@@ -44,3 +44,4 @@
  * [Custom](https://github.com/Wiildanimal/Arraybot/wiki/Custom)
  * [Filter](https://github.com/Wiildanimal/Arraybot/wiki/Filter)
  * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
+ * [Announcements](https://github.com/Wiildanimal/Arraybot/wiki/Announcements)
