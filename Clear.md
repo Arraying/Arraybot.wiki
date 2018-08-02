@@ -2,23 +2,24 @@
 
 This command clears the amount of messages you inputted. Usually followed by a 'Nobody saw that'.
 
-# Permissions
+| Command Info | Clear |
+| --- | --- |
+| **Syntax** | `//clear` |
+| **Aliases** | `//purge`, `//pwn` |
+| **Permission** | Manage Messages |
 
-The command requires the 'Manage Messages' permissions.
+<sup>[Don't Understand this table?]()</sup>
 
-# Syntax
 
-The syntax of the command is `//clear <number of messages>`. The command has the aliases `//purge and //pwn`.
+# Usage
 
-### Number of messages
-
-This is the number of messages you would like to clear. Its value has to be between two (2) and fifty (50). The message used to execute the command is included in the number, so `//clear 5` would actually clear 6 messages, as shown:
+The command requires a number of messages to clear. This can be any number between two (2) and fifty (50). The message used to execute the command is included in the number, so `//clear 5` would actually clear 6 messages, as shown:
 
 ![Example](https://i.imgur.com/D4CkL1M.png)
 
 ![Example](https://i.imgur.com/1Osl7aH.png)
 
-# Parameters
+## Parameters
 
 If you want to clear messages from only certain members or bots. You can use parameters. The format for using parameters are `//clear <countvalue> [--parameter] [paramvalue]`. Some parameters don't require a value and you can use multiple parameters in a command.
 
