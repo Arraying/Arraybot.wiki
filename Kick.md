@@ -2,13 +2,19 @@
 
 With this command, you can kick users. You can also optionally specify a reason.
 
-# Syntax
+| Command Info | Kick |
+| --- | --- |
+| **Syntax** | `//kick <user> [reason]` |
+| **Aliases** | None |
+| **Permission** | Kick Members |
 
-The syntax of the command is `//kick <@mention> [reason]`.
+<sup>[Don't Understand this table?]()</sup>
 
-### @Mention
+# Usage
 
-This is the member whom to kick. You need to supply this member. Doing `//kick @IMDb` would produce the following:
+### User
+
+This is the member whom to kick. This command supports a Discord mention (@User#0000) to select the user. Doing `//kick @IMDb` would produce the following:
 
 ![Example](http://image.prntscr.com/image/76e647d3c9e441828a7e2f509f055fdd.png)
 
