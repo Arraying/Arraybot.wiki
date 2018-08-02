@@ -2,12 +2,16 @@
 
 This command shows the ID of all the entities with the given name.
 
-# Syntax
+| Command Info | ID |
+| --- | --- |
+| **Syntax** | `//id <entity name>` |
+| **Aliases** | None |
+| **Permission** | Send Messages |
 
-The syntax of the command is `//id <entity name>`.## 
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/FAQ/#table)</sup>
 
-### Entity Name
+# Usage
 
-This is the name of the entity. The entity can be a user, a role or a channel. The ID the long number shown after the name. Doing `//id Alecadabra` would produce the following: 
+The command requires an enitity name. The entity can be a user, a role or a channel. The ID the long number shown after the name. Doing `//id Alecadabra` would produce the following: 
 
 ![Example](https://i.imgur.com/thuvKxb.png)
