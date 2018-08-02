@@ -1,9 +1,18 @@
 # Overview
 
 This command will give information on a punishment Id.
-# Syntax
 
-The syntax for the command is `//lookup <punishment id>`.
+| Command Info | Lookup |
+| --- | --- |
+| **Syntax** | `//lookup <punishment ID>` |
+| **Aliases** | None |
+| **Permission** | Kick Members |
+
+<sup>[Don't Understand this table?]()</sup>
+
+# Usage
+
+The command requires a Punishment ID to lookup.
 
 ![Example](https://i.imgur.com/Q1oUNmC.png)
 
