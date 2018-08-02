@@ -4,8 +4,8 @@ This command provides information about Arraybot's commands as well as functiona
 
 | Command Info | Commands |
 | --- | --- |
-| **Syntax** | `//commands <list|info|enable|disable> [page number|command name]` |
-| **Aliases** | '//commandlist`, `//c` |
+| **Syntax** | `//commands <list\|info\|enable\|disable> [page number\|command name]` |
+| **Aliases** | `//commandlist`, `//c` |
 | **Permission** | Send Messages |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/FAQ/#table)</sup>
