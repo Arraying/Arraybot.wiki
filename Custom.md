@@ -1,4 +1,4 @@
-### Many parts of this page are outdated due to v5.0.0 and awaiting updated info ###
+## This page is outdated as of Arraybot v5. Please [join the support server](http://guild.arraybot.xyz/) for help with custom commands ##
 
 # Overview 
 
