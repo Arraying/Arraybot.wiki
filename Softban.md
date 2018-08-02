@@ -12,7 +12,7 @@ Softban kicks a user, clears all of their messages from the past 24 hours and th
 
 # Usage
 
-The command supports a Discord mention (@User#0000)to select the user to punish. A Reason can also be provided
+The command supports a Discord mention (@User#0000) to select the user to punish. A Reason can also be provided
 
 ![Example](http://image.prntscr.com/image/70576c664d39476da78e5d3889dcd3b0.png)
 
