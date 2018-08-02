@@ -2,9 +2,13 @@
 
 This command clears the amount of messages you inputted. Usually followed by a 'Nobody saw that'.
 
+# Permissions
+
+The command requires the 'Manage Messages' permissions.
+
 # Syntax
 
-The syntax of the command is `//clear <number of messages>`.
+The syntax of the command is `//clear <number of messages>`. The command has the aliases `//purge and //pwn`.
 
 ### Number of messages
 
