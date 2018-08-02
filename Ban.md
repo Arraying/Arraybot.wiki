@@ -2,13 +2,19 @@
 
 This command is used to ban people from the guild. You can also optionally specify a reason.
 
-# Syntax
+| Command Info | Ban |
+| --- | --- |
+| **Syntax** | `//ban <user> [reason]` |
+| **Aliases** | None |
+| **Permission** | Manage Server |
 
-The syntax of the command is `//ban <@mention> [reason]`.
+<sup>[Don't Understand this table?]()</sup>
 
-### @Mention
+# Usage
 
-This is the member whom to ban. You need to supply this member. Doing `//ban @User` would produce the following:
+### User
+
+This is the member whom to ban. This command supports a Discord mention (@User#0000). Doing `//ban @User` would produce the following:
 
 ![Example](https://i.imgur.com/vNrTgJ0.png)
 
