@@ -2,11 +2,17 @@
 
 This command provides information about Arraybot's commands as well as functionality to enable or disable any of these commands.
 
-# Syntax
+| Command Info | Commands |
+| --- | --- |
+| **Syntax** | `//commands <list|info|enable|disable> [page number|command name]` |
+| **Aliases** | '//commandlist`, `//c` |
+| **Permission** | Send Messages |
 
-The syntax of the command is `//command [list|info|enable|disable]`
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/FAQ/#table)</sup>
 
-The command can also be triggered with it's aliases; `//commandlist` and `//c`.
+# Usage 
+
+## No Arguments
 
 Providing no arguments (Just `//commands`) displays info about the command.
 
