@@ -1,6 +1,6 @@
 # Overview
 
-This command gets a definition from the urban dictionary.
+This command gets a definition from the [Urban Dictionary](https://www.urbandictionary.com/).
 
 | Command Info | Urban |
 | --- | --- |
