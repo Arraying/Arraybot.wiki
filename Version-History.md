@@ -1,0 +1,101 @@
+# Past Updates
+
+Here is an archive of Arraybot's versions since v5.0.0. You can also find these updates in the `#updates` channel of the [support server](http://guild.arraybot.xyz/).
+
+## Arraybot 5.5.3
+28/07/2018
+- Added ability to specify command aliases in command enabling/disabling.
+- Added announcement channel permission checking.
+- Potentially fixed NPE for filter bypasses.
+- Potentially fixed error disabling announcements.
+- Minor improvements to code and code format.
+***
+## Arraybot 5.5.2
+26/07/2018
+- Added argument placeholder for startswith custom commands ({argument_1}, {argument_2}, etc).
+***
+## Arraybot 5.5.1
+26/07/2018
+- Removed debug statements.
+- Updated JDA.
+***
+## Arraybot 5.5.0
+22/07/2018
+- Added announcements. These will send in a channel X every Y minutes. Get started with //announcements.
+- Added functionality to get custom variable keys in script custom commands (storage.getKeys())
+- Removed the //skin command (broken, too tedious to move).
+- Removed the currency conversion from //convert (broken, new API is paid).
+- Fixed Urban Dictionary API issue with //urban, this should work again.
+- Fixed //cat, moved to new API.
+- Fixed an annoying RestAction failure on startup.
+- Changed //dog, now sends as image rather than link, like //cat.
+- Revamped Redis handling.
+- Updated JDA.
+***
+## Arraybot 5.4.1
+21/07/2018
+- Reworked script custom commands, minor checks and failsafes.
+- Added proper exception handling.
+- Fixed a failsafe not doing its job.
+- Monitoring a patch for another failed failsafe.
+- Updated Prime.
+***
+## Arraybot 5.4.0
+17/07/2018
+- Moved to Prime for script management.
+- Added support for GitHub gists (value: https://gist.github.com/username/gist/raw).
+- Added support for script "imports", act like C++ preprocessors. Usage: #include <url>.
+- Added standard library (WIP). Usage: #include libraryName, notice how this is not a URL.
+- Added time support inside script custom commands.
+- Cleaned up internals, preparing to clean even more code.
+- Looking into solving minor issues and expanding functionality.
+- Translations are FINALLY ready. I reckon it will take a few days for all of them to roll out, but I'll be sending out tools to the translators.
+- Updated Kotys.
+- Updated JDA.
+***
+## Arraybot 5.3.0
+04/07/2018
+- Cleaned up entire repository and project in general.
+- Fixed mobile issues with --toid.
+- Added functionality to delete a message in script CCs.
+- We have updated our privacy policy, active 25th May.
+- Updated all dependencies, including JDA.
+***
+## Arraybot 5.2.0
+03/03/2018
+- Revamped script custom commands, existing ones WILL be broken. Please DM me if you would like me to fix this.
+- Fixed a lot of bugs. The store ran out of bug spray. 
+- Updated JDA.
+***
+## Arraybot 5.1.4
+04/02/2018
+- Emergency patch
+- JDA rollback
+- Version 5.2 is coming soon
+***
+## Arraybot 5.1.3
+19/12/2017
+- Fixed permissions
+- Overhauled clear command
+- Clear command "--channel" parameter available
+- Bug fixes
+- Updated JDA
+***
+## Arraybot 5.1.2
+09/12/2017
+- Added permission to command info of built in commands.
+- Made the permission display the Discord permission rather than enum constant name.
+- Enhanced the lookup command.
+- Tweaked internals.
+***
+## Arraybot 5.1.1
+07/12/2017
+- The internal database handler has beek tweaked.
+- A make-do script ratelimiter has been implemented.
+- Some Zeus issues have been fixed.
+- Temporary mutes have been fixed.
+- Random custom command options are now back. However, for them to work, you need "--random" in the value. For example: "optionA;optionB--random"
+- Many bugs have been fixed, and a lot of duct tape has been applied.
+***
+## Arraybot 5.0.0
+04/12/2017
