@@ -2,10 +2,16 @@
 
 The info command shows information about the bot, consisting of mainly statistics.
 
-# Syntax
+| Command Info | Stats |
+| --- | --- |
+| **Syntax** | `//stats` |
+| **Aliases** | `//statistics`, `//info`, `//information` |
+| **Permission** | Send Messages |
 
-The syntax of the command is `//stats`. The command can also be executed with `//info`.
+<sup>[Don't Understand this table?]()</sup>
+
+# Usage
 
 Doing `//stats` would produce something like the following:
 
-![Example](https://i.imgur.com/oxieTcS.png)
+![Example](https://i.imgur.com/4VnBeFu.png)
