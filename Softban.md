@@ -1,10 +1,18 @@
 # Overview 
 
-Softban kicks a user and clears all of their messages from the past 24 hours.
+Softban kicks a user, clears all of their messages from the past 24 hours and then unbans them.
 
-# Syntax
+| Command Info | Softban |
+| --- | --- |
+| **Syntax** | `//softban <user> [reason]` |
+| **Aliases** | None |
+| **Permission** | Kick Members |
 
-The syntax of the command is `//softban <@mention> [reason]`.
+<sup>[Don't Understand this table?]()</sup>
+
+# Usage
+
+The command supports a Discord mention (@User#0000)to select the user to punish. A Reason can also be provided
 
 ![Example](http://image.prntscr.com/image/70576c664d39476da78e5d3889dcd3b0.png)
 
