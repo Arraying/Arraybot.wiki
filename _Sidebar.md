@@ -31,7 +31,6 @@
  * [8ball](https://github.com/Wiildanimal/Arraybot/wiki/8ball)
  * [Cat](https://github.com/Wiildanimal/Arraybot/wiki/Cat)
  * [Dog](https://github.com/Wiildanimal/Arraybot/wiki/Dog)
- * [Skin](https://github.com/Wiildanimal/Arraybot/wiki/Skin)
  * [Urban](https://github.com/Wiildanimal/Arraybot/wiki/Urban)
 ### **Customisation**
  * [Announcer](https://github.com/Wiildanimal/Arraybot/wiki/Announcer)
