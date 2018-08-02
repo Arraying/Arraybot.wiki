@@ -8,4 +8,4 @@ The syntax of the command is `//cat`.
 
 Doing `//cat` would produce something like this:
 
-![Example](http://img.arraying.de/i/cxki94o990.png)
+![Example](https://i.imgur.com/9VXHxgR.png)
