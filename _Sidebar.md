@@ -8,6 +8,12 @@
 
 ***
 
+## Current Version
+
+### **[5.5.3](https://github.com/Arraying/Arraybot/wiki/Version-History)**
+
+***
+
 ## Command List
 
 ### **Utilities**
