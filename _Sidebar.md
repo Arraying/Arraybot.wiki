@@ -33,6 +33,8 @@
  * [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick)
  * [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup)
  * [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban)
+ * [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute)
+ * [MuteSettings](https://github.com/Wiildanimal/Arraybot/wiki/mutesettings)
 ### **Fun**
  * [8ball](https://github.com/Wiildanimal/Arraybot/wiki/8ball)
  * [Cat](https://github.com/Wiildanimal/Arraybot/wiki/Cat)
