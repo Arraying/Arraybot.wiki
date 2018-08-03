@@ -10,8 +10,9 @@ There is also a list of frequently asked questions [here](https://github.com/Wii
 
 # Usage
 
-The usage of the wiki is fairly straight forward. To the right, you'll see a sidebar, which contains a clickable list of all commands. Simply click the command you'd like to know more about, and it will redirect you. That's it. 
+The usage of the wiki is fairly straight forward. Each command has it's own page with info on the commands usage, these pages are accessible from the sidebar on the right.
 
+For more help on using this wiki, see the [Page Layout](https://github.com/Arraying/Arraybot/wiki/pagelayout) page.
 
 # Contribution
 
