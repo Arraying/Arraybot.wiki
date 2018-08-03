@@ -6,7 +6,7 @@ Softban kicks a user, clears all of their messages from the past 24 hours and th
 | --- | --- |
 | **Syntax** | `//softban <user> [reason]` |
 | **Aliases** | None |
-| **Permission** | Kick Members |
+| **Permission** | Ban Members |
 
 <sup>[Don't Understand this table?]()</sup>
 
