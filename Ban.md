@@ -6,7 +6,7 @@ This command is used to ban people from the guild. You can also optionally speci
 | --- | --- |
 | **Syntax** | `//ban <user> [reason]` |
 | **Aliases** | None |
-| **Permission** | Manage Server |
+| **Permission** | Ban Members |
 
 <sup>[Don't Understand this table?]()</sup>
 
