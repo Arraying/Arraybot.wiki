@@ -12,7 +12,7 @@ This command provides information about Arraybot's commands as well as functiona
 
 # Usage 
 
-## No Arguments
+### No Arguments
 
 Providing no arguments (Just `//commands`) displays info about the command.
 
