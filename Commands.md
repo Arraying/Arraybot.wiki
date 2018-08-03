@@ -18,7 +18,7 @@ Providing no arguments (Just `//commands`) displays info about the command.
 
 ![Example](https://i.imgur.com/TcfoSYm.png)
 
-## List
+### List
 
 This displays a list of all of Arraybot's available commands as well as any created custom commands. `//commands list` will show page one of the list or ``//commands list [page no.]` can be used to choose a specific page.
 
@@ -26,7 +26,7 @@ For example, `//commands list 4` would produce:
 
 ![Example](https://i.imgur.com/aFMfWwQ.png)
 
-## Info
+### Info
 
 This is used to find information about a specific command, including it's Name, Aliases, Category, Permission, Description, Syntax and a Help link to the command's wiki page.
 
@@ -34,7 +34,7 @@ Doing `//commands info help` would produce:
 
 ![Example](https://i.imgur.com/tHlu94M.png)
 
-## Enable / Disable
+### Enable / Disable
 
 This is used to enable or disable the use of a specific command. The usage is `//commands <enable|disable> <command name>`.
 
@@ -46,6 +46,6 @@ And `//commands enable help` would produce:
 
 ![Example](https://i.imgur.com/G26LShU.png)
 
-## Custom
+### Custom
 
 Custom is used to create fully customized commands specific to your server, you can find out more about them [here](https://github.com/Arraying/Arraybot/wiki/Custom)
