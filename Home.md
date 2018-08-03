@@ -1,6 +1,4 @@
-## **Arraybot v5.0.0 has recently been implemented and as consequence this wiki is outdated, [join the support server for info](http://guild.arraybot.xyz)**
-
-#### Documentation for v5.0.0 is currently being worked on by Alecadabra and will take a while to be fully added
+## This wiki is outdated in multiple places as of Arraybot v5.
 
 # Arraybot
 
@@ -12,7 +10,7 @@ There is also a list of frequently asked questions [here](https://github.com/Wii
 
 The usage of the wiki is fairly straight forward. Each command has it's own page with info on the commands usage, these pages are accessible from the sidebar on the right.
 
-For more help on using this wiki, see the [Page Layout](https://github.com/Arraying/Arraybot/wiki/pagelayout) page.
+For more help on using this wiki, see the [Wiki Help](https://github.com/Arraying/Arraybot/wiki/Wiki-Help) page.
 
 # Contribution
 
