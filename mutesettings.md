@@ -38,3 +38,7 @@ Eg. `//mutesettings permission BAN_MEMBERS` would produce:
 ![Example](https://i.imgur.com/EY70TpY.png)
 
 If you are getting a "The permission provided it invalid." message here, please join the [support server](http://guild.arraybot.xyz/) for help.
+
+Providing no arguments here (`//mutesettings permission`) displays the currently set permission.
+
+![Example](https://i.imgur.com/x4YGCz8.png)
