@@ -1,0 +1,40 @@
+# Overview
+
+This command is used to customize the [Mute](https://github.com/Arraying/Arraybot/wiki/mute) command. It can be used to change the role that Mute assigns, as well as the permissions required for a user to use Mute.
+
+| Command Info | MuteSettings |
+| --- | --- |
+| **Syntax** | `//mutesettings <role\|permission> [new role\|new permission]` |
+| **Aliases** |  `//ms` |
+| **Permission** | Manage Server |
+
+<sup>[Don't Understand this table?]()</sup>
+
+# Usage
+
+### No Arguments
+
+Providing no arguments (`//mutesettings`) will show an info screen about the usage of the command.
+
+![Example](https://i.imgur.com/gqiVVhq.png)
+
+### Role
+
+This is used to set the role that Mute gives it's target user. For this role to be effective, it must be above the role of the target user in Server Settings > Roles, and must have Text Permissions > Send Messages and Voice Permissions > Speak disabled. The command uses a Role ID to set the role. Role ID's can be found using the [ID](https://github.com/Arraying/Arraybot/wiki/id) command. For example, `//mutesettings role 249076345437552640` would produce: 
+
+![Example](https://i.imgur.com/NlJTLZ4.png)
+
+Providing no arguments here (`//mutesettings role`) displays the currently set role.
+
+![Example](https://i.imgur.com/TB6Ck5G.png)
+
+
+### Permission
+
+This is used to set the server permissions that a user must have to be able to use Mute. The permission must be provided in a specific format, you can view a list of all the permissions in this format in [this Discord developer portal page](https://discordapp.com/developers/docs/topics/permissions#permissions-bitwise-permission-flags).
+
+Eg. `//mutesettings permission BAN_MEMBERS` would produce:
+
+![Example](https://i.imgur.com/EY70TpY.png)
+
+If you are getting a "The permission provided it invalid." message here, please join the [support server](http://guild.arraybot.xyz/) for help.
