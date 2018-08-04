@@ -16,4 +16,4 @@ Use the command with the ID of a target user.
 
 ![Example](https://i.imgur.com/N2uDvDj.png)
 
-The id of a user can be found with the [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id) command.
+User IDs can be found with the [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id) command.
