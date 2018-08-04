@@ -8,7 +8,7 @@ This command shows detailed information about Arraybot's Patreon premium service
 | **Aliases** | `//patreon` |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
