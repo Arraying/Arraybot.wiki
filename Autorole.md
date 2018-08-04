@@ -2,9 +2,17 @@
 
 This command manages automatic role giving. If autorole is enabled, a user will receive the specified role as they join the guild. Depending on the amount of arguments given.
 
-# Syntax
+| Command Info | Autorole |
+| --- | --- |
+| **Syntax** | `//autorole <toggle\|show\|set> [role ID]` |
+| **Aliases** | `//ar` |
+| **Permission** | Manage Server |
 
-The syntax of the command is `autorole [toggle|show|set]`.
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
+
+# Usage
+
+### No Arguments
 
 Providing no arguments (Just `//autorole`) displays info about the command, as shown:
 
