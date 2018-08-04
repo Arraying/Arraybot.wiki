@@ -8,7 +8,7 @@ Shows you a random image or video of a dog.
 | **Aliases** | `//woof` |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
