@@ -10,7 +10,7 @@ Using no syntax (Just `//announcer`) shows information about the command:
 
 ![Example](https://i.imgur.com/fw3bVUm.png)
 
-## Join
+### Join
 
 This manages a message sent when a new user joins the guild. Doing `//announcer join toggle` would toggle the message on or off.
 
@@ -22,7 +22,7 @@ You can use `//announcer join channel` to view the currently set message announc
 
 You can use `//announcer join message` to view the currently set announcement message or use `//announcer join message <new message>` to set this message.
 
-## Leave
+### Leave
 
 This manages a message sent when a user leaves the guild. Doing `//announcer leave toggle` would toggle the message on or off.
 
