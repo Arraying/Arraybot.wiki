@@ -1,6 +1,6 @@
 # Overview
 
-This command will give information on a punishment Id.
+This command will give information on a punishment ID.
 
 | Command Info | Lookup |
 | --- | --- |
@@ -18,4 +18,4 @@ The command requires a Punishment ID to lookup.
 
 ## Punishment IDs
 
-Punishment IDs are given when a user is banned, soft banned or kicked. When you perform any of these actions you will be given a punishment ID, or you can find a list of all punishment IDs with [History](https://github.com/Wiildanimal/Arraybot/wiki/History).
+Punishment IDs are given when a user performs a moderation command. In the above screenshot, the Punishment ID is '2' (`Case: 2`). Punishment IDs can also be found with [History](https://github.com/Wiildanimal/Arraybot/wiki/History), which lists all IDs or a specific user.
