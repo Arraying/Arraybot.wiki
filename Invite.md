@@ -8,7 +8,7 @@ This command provides a list of invite links, including a link to invite Arraybo
 | **Aliases** | `//link` |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
