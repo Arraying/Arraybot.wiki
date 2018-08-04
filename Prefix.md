@@ -1,19 +1,27 @@
 # Overview
 
-With this command, you can view or set the guild spesific prefix that Arraybot uses to get triggered.
+This command is used to customize Arraybot's prefix (The characters before a command, `//` by default).
 
-# Syntax
+| Command Info | Prefix |
+| --- | --- |
+| **Syntax** | `//prefix [new prefix]` |
+| **Aliases** | `//trigger` |
+| **Permission** | Manage Server |
 
-The syntax of this command is `//prefix [prefix]`.
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
-## No arguments
+# Usage
 
-This would show the current guild prefix. Doing `//prefix` would produce the following: 
+### No Arguments
 
-![Example](http://img.arraying.de/i/gsudhhnhsj.png)
+Providing no arguments (`//prefix`) shows the server's current prefix.
 
-## Prefix
+![Example](https://i.imgur.com/jXD6WOd.png)
 
-This would update the prefix to what you have specified. You can use `{space}` as a placeholder for a space. Doing `//prefix //` would produce the following:
+### Prefix
 
-![Image](http://img.arraying.de/i/8yxxsu0rih.png)
+This changes the prefix to the one provided. You can use `{space}` as a placeholder for a space.
+
+Eg. `//prefix //` would produce the following:
+
+![Image](https://i.imgur.com/IzZjdnp.png)
