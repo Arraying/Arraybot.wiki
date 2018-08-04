@@ -8,7 +8,7 @@ This command clears the amount of messages you inputted. Usually followed by a '
 | **Aliases** | `//purge`, `//pwn` |
 | **Permission** | Manage Messages |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 
 # Usage
