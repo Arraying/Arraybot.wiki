@@ -8,7 +8,7 @@ The info command shows information about the bot, consisting of mainly statistic
 | **Aliases** | `//statistics`, `//info`, `//information` |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
