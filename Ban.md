@@ -8,7 +8,7 @@ This command is used to ban people from the guild. You can also optionally speci
 | **Aliases** | None |
 | **Permission** | Ban Members |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
