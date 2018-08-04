@@ -1,19 +1,21 @@
 # Overview
 
-This command is used to convert between different currencies or between colour formats
+This command is used to convert between colour formats.
+
+| Command Info | Convert |
+| --- | --- |
+| **Syntax** | `//convert <from [to]> [value [value 2]...]` |
+| **Aliases** | None |
+| **Permission** | Send Messages |
+
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
+
 
 # Usage
 
-The syntax for the command is `//convert <from [to]> [value [value 2]...]`. 
-For currencies, doing `//convert USD EUR` would produce something like this:
+The command converts between hexadecimal and RGB colour values.
 
-![Example](https://i.imgur.com/sUSV6HT.png)
-
-Values can also be added to the command; Doing `//convert USD EUR 10` would produce something like this:
-
-![Example](https://i.imgur.com/Ma4tdPU.png)
-
-For colour values (Hexadecimal or RGB), doing `//convert RGB #FFFFFF` would produce:
+Eg. doing `//convert RGB #FFFFFF` would produce:
 
 ![Example](https://i.imgur.com/yQ9FS4h.png)
 
