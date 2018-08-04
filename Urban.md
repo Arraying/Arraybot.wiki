@@ -8,7 +8,7 @@ This command gets a definition from the [Urban Dictionary](https://www.urbandict
 | **Aliases** | `//urbandictionary`, `//ud` |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
