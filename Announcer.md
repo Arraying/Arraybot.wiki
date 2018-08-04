@@ -2,11 +2,17 @@
 
 The announcer command is used to manage Join and Leave messages.
 
-# Syntax
+| Command Info | Announcer |
+| --- | --- |
+| **Syntax** | `//announcer <join\|leave> <toggle\|channel\|message> [new channel\|new message]` |
+| **Aliases** | None |
+| **Permission** | Manage Server |
 
-The syntax of the command is `//announcer [join|leave] [toggle|channel|message]`.
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
-Using no syntax (Just `//announcer`) shows information about the command:
+### No Arguments
+
+Providing no arguments (Just `//announcer`) shows information about the command:
 
 ![Example](https://i.imgur.com/fw3bVUm.png)
 
