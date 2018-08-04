@@ -8,7 +8,7 @@ This command shows the ID of all the entities with the given name.
 | **Aliases** | None |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/FAQ/#table)</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
