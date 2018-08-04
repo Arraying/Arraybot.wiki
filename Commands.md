@@ -8,7 +8,7 @@ This command provides information about Arraybot's commands as well as functiona
 | **Aliases** | `//commandlist`, `//c` |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/FAQ/#table)</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage 
 
