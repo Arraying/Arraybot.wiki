@@ -18,4 +18,4 @@ The command supports a Discord mention (@User#0000) to select the user to punish
 
 ## Punishment ID
 
-Like [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick) and [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), the command will generate a punishment ID, that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup)
+Like [Tempban](https://github.com/Wiildanimal/Arraybot/wiki/tempban), [Kick](https://github.com/Arraying/Arraybot/wiki/Kick), [Mute](https://github.com/Arraying/Arraybot/wiki/mute/) and [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), the command will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
