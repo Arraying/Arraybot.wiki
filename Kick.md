@@ -8,7 +8,7 @@ With this command, you can kick users. You can also optionally specify a reason.
 | **Aliases** | None |
 | **Permission** | Kick Members |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
