@@ -1,0 +1,27 @@
+# Overview
+
+This command is used to temporarily ban a target user for a set amount of time.
+
+| Command Info | Tempban |
+| --- | --- |
+| **Syntax** | `//tempban <user> <duration> [reason]` |
+| **Aliases** | None |
+| **Permission** | Ban Members |
+
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
+
+# Usage
+
+The command requires both the user to punish and a time duration for the ban in seconds. A reason can also be optionally provided.
+
+Eg. `//tempban @User 60` would produce:
+
+![Example](https://i.imgur.com/PupoObL.png)
+
+and then, after 60 seconds:
+
+![Example](https://i.imgur.com/nMFiWLa.png)
+
+## Punishment IDs
+
+Like [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban), [Kick](https://github.com/Arraying/Arraybot/wiki/Kick), [Mute](https://github.com/Arraying/Arraybot/wiki/mute/) and [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), the command will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
