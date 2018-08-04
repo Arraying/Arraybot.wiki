@@ -1,0 +1,30 @@
+# Overview
+
+This command is used to temporarily mute a target user for a set amount of time. To learn more about how Arraybot's Mute works, see the [Mute Page](https://github.com/Arraying/Arraybot/wiki/mute).
+
+| Command Info | Tempmute |
+| --- | --- |
+| **Syntax** | `//tempmute <user> <duration> [reason]` |
+| **Aliases** | None |
+| **Permission** | Kick Members (Default, [can be customized](https://github.com/Arraying/Arraybot/wiki/mutesettings)). |
+
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
+
+# Usage
+
+The command requires both the user to punish and a time duration for the mute. The command supports a Discord Mention (@User#0000) or a user ID to select the user and the duration must be provided in seconds. A reason can also be optionally provided.
+
+Eg. `//tempmute @User 60` would produce:
+
+![Example](https://i.imgur.com/dMzu0zW.png)
+
+and then, after 60 seconds:
+
+![Example](https://i.imgur.com/yreh0ba.png)
+
+## Punishment IDs
+
+Like [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban), [Kick](https://github.com/Arraying/Arraybot/wiki/Kick), [Mute](https://github.com/Arraying/Arraybot/wiki/mute/) and [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), the command will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
+
+
+
