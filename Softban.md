@@ -8,7 +8,7 @@ Softban kicks a user, clears all of their messages from the past 24 hours and th
 | **Aliases** | None |
 | **Permission** | Ban Members |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
