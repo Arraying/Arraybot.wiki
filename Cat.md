@@ -8,7 +8,7 @@ Arraybot has a cat addiction. Often, it is caught browsing the internet for cat 
 | **Aliases** | `//meow`, `//moew` |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
