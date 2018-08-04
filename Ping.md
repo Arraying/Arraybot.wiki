@@ -8,7 +8,7 @@ This command will show the delay between the bot and Discord in milliseconds bec
 | **Aliases** | None |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
