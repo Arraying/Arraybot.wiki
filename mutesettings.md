@@ -8,7 +8,7 @@ This command is used to customize the [Mute](https://github.com/Arraying/Arraybo
 | **Aliases** |  `//ms` |
 | **Permission** | Manage Server |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
