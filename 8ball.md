@@ -8,7 +8,7 @@ This command asks the magic 8-Ball a question (works best with yes/no questions)
 | **Aliases** | `//8ball`, `//magiceightball`, `//magic8ball` |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
