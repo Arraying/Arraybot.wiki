@@ -8,7 +8,7 @@ This command will give information on a punishment Id.
 | **Aliases** | None |
 | **Permission** | Kick Members |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
