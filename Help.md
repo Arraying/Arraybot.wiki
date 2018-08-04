@@ -8,7 +8,7 @@ This is the main help command. It displays useful information about the bot.
 | **Aliases** | `//helpme`, `//h` |
 | **Permission** | Send Messages |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
