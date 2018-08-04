@@ -12,7 +12,7 @@ This command is used to temporarily ban a target user for a set amount of time.
 
 # Usage
 
-The command requires both the user to punish and a time duration for the ban in seconds. A reason can also be optionally provided.
+The command requires both the user to punish and a time duration for the ban. The command supports a Discord Mention (@User#0000) or a user ID to select the user and the duration must be provided in seconds. A reason can also be optionally provided.
 
 Eg. `//tempban @User 60` would produce:
 
