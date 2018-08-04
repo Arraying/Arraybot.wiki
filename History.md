@@ -8,7 +8,7 @@ History is used to find a list of punishment IDs for a specific user. These IDs 
 | **Aliases** | None |
 | **Permission** | Kick Members |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
