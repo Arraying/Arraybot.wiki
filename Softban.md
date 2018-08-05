@@ -19,4 +19,4 @@ The command supports a Discord mention (@User#0000) to select the user to punish
 ## Punishment ID
 
 
-Like other moderation commands, Mute will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
+Like other moderation commands, Softban will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
