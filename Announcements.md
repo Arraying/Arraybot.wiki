@@ -1,11 +1,87 @@
 # Overview
 
-This wiki page is coming soon
+Announcements are custom messages that send in a specific channel one after an other continuously after a custom interval.
 
 | Command Info | Announcements |
 | --- | --- |
-| **Syntax** | `//announcements` |
+| **Syntax** | `//announcements <toggle\|channel\|interval\|add\|delete\|info\|list>` |
 | **Aliases** | `//announcement` |
 | **Permission** | Manage Server |
 
 <sup>[Don't Understand this table?]()</sup>
+
+# Usage
+
+### No Arguments
+
+Providing no arguments (Just `//announcements`) displays info about the command.
+
+![Example](https://i.imgur.com/632sggS.png)
+
+### Toggle
+
+This is used to enable or disable Announcements.
+
+Eg. `//announcements toggle` would produce:
+
+![Example](https://i.imgur.com/GYJtiGn.png)
+
+or
+
+![Example](https://i.imgur.com/U59AX72.png)
+
+### Channel
+
+This is used to set the channel that Announcements are sent to. The command supports a '#channelname' or a channel ID to select the channel.
+
+Eg. `//announcements channel #announcements` or `//announcements channel 475565316819386378` would produce:
+
+![Example](https://i.imgur.com/Swn7W4U.png)
+
+Providing no arguments (Just `//announcements channel`) shows the currently set channel.
+
+![Example](https://i.imgur.com/QdNvLVl.png)
+
+### Interval
+
+This sets the time interval in minutes between announcements.
+
+Eg. `//announcements interval 30` would produce:
+
+![Example](https://i.imgur.com/7sxTsmO.png)
+
+Providing no arguments (Just `//announcements interval`) shows the currently set interval
+
+![Example](https://i.imgur.com/vHIgMJr.png)
+
+### Add
+
+This adds a message to the list of announcements. The message must be provided.
+
+Eg. `//announcements add Test` would produce
+
+![Example](https://i.imgur.com/A7qdXj9.png)
+
+### Delete
+
+This deletes a message from the list of announcements. The Announcement ID of the target message is required, which can be found with [List](https://github.com/Arraying/Arraybot/wiki/Announcements/###List) and [Info](https://github.com/Arraying/Arraybot/wiki/Announcements/###Info).
+
+Eg. `//announcements delete 1` would produce:
+
+![Example](https://i.imgur.com/4ylD98S.png)
+
+### Info
+
+This displays the message of an announcement. You must provide the Announcement ID.
+
+Eg. `//announcements info 3` would produce:
+
+![Example](https://i.imgur.com/TaTzU9H.png)
+
+### List
+
+This displays a list of all Announcement IDs.
+
+Eg. `//announcements list` would produce:
+
+![Example](https://i.imgur.com/qg63WUa.png)
