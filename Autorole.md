@@ -12,6 +12,13 @@ This command manages automatic role giving. If autorole is enabled, a user will 
 
 # Usage
 
+**Sub Command Contents**
+
+* [No Arguments](https://github.com/Arraying/Arraybot/wiki/Autorole#no-arguments)
+* [Toggle](https://github.com/Arraying/Arraybot/wiki/Autorole#toggle)
+* [Show](https://github.com/Arraying/Arraybot/wiki/Autorole#show)
+* [Set](https://github.com/Arraying/Arraybot/wiki/Autorole#set)
+
 ### No Arguments
 
 Providing no arguments (Just `//autorole`) displays info about the command, as shown:
