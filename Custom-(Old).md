@@ -1,4 +1,4 @@
-## This page is outdated as of Arraybot v5. Please [join the support server](http://guild.arraybot.xyz/) for help with custom commands ##
+## This page is outdated as of Arraybot v5. The [new page](https://github.com/Arraying/Arraybot/wiki/Custom) is being worked on.
 
 # Overview 
 
