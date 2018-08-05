@@ -10,7 +10,14 @@ This command provides information about Arraybot's commands as well as functiona
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
-# Usage 
+# Usage
+
+**Sub Command Contents**
+* [No Arguments](https://github.com/Arraying/Arraybot/wiki/Commands#no-arguments)
+* [List](https://github.com/Arraying/Arraybot/wiki/Commands#list)
+* [Info](https://github.com/Arraying/Arraybot/wiki/Commands#info)
+* [Enable/Disable](https://github.com/Arraying/Arraybot/wiki/Commands#enable--disable)
+* [Custom](https://github.com/Arraying/Arraybot/wiki/Commands#custom)
 
 ### No Arguments
 
