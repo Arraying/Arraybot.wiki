@@ -14,4 +14,4 @@ Shows you a random image or video of a dog.
 
 Doing `//dog` would produce something like this:
 
-![Example](https://i.imgur.com/evRZVzA.png)
+![Example](https://i.imgur.com/NMJaIvd.png)
