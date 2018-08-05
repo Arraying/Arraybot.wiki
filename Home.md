@@ -1,5 +1,3 @@
-### This wiki is outdated in multiple places as of Arraybot v5.
-
 ![Example](https://i.imgur.com/U8quDDH.png)
 
 Welcome to the Arraybot wiki. You're probably here because you're unsure how something works. All commands will be documented here, so all you need to do is read up on them. Each command has it's own page with info on the commands usage, these pages are accessible from the sidebar on the right.
