@@ -69,8 +69,8 @@ Eg. `//custom settype example Privatemessage` would produce:
 
 ### Setsyntax
 
-The syntax of a custom command determines if the command accepts arguments. In other words, a command with no arguments is just triggered with `//commandname`, such as the [Cat](https://github.com/Arraying/Arraybot/wiki/Cat), while a command that requires arguments is triggered with `//commandname [arguments]`, such as the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
-The two syntaxes are 'Equals' and 'Startswith'. Equals is the default syntax, and uses no arguments. Startswith uses arguments, the command stores all input after the command name, which can then be placed in the command value with `{input}` or `{argument_n}` (See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more).
+The syntax of a custom command determines if the command accepts arguments. In other words, a command with no arguments is just triggered with `//commandname`, such as the [Cat](https://github.com/Arraying/Arraybot/wiki/Cat) command, while a command that requires arguments is triggered with `//commandname [arguments]`, such as the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
+The two syntaxes are 'Equals' and 'Startswith'. Equals is the default syntax, and uses no arguments. Startswith uses arguments, the command stores all input given after the command name, which can then be placed in the command value with `{input}` or `{argument_n}` (See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more).
 
 To set the syntax of your custom command, provide the name of the command and the desired syntax.
 
@@ -120,9 +120,11 @@ The most basic one is {input}, in the command output, {input} is replaced by the
 
 The second type of argument placeholder is for commands with arguments that contain multiple words. For this we use {argument_n}, where 'n' is the argument number. For example, a Startswith command called 'example' with the value `{argument_3} {argument_2} {argument_1}` would output `1 2 3` when `//example 3 2 1` is executed.
 
+There are many other placeholders available to use with a variety of different functions, detailed in [Placeholders](https://github.com/Arraying/Arraybot/wiki/Custom-Placeholders)
+
 * **Role Actions**
 
-For role assigning commands (Addrole, Removerole and Togglerole types), the command can do more than just assign a role to the user that executes the command. A role action assigns a chosen role to a chosen role, to do this, the value of the command must be set to `<Role ID>-><User ID>`. So, if you wanted to assign role `001` to user `002`, you would set the command value to `001->002`. This of course works with argument placeholders and parameters.
+For role assigning commands (Addrole, Removerole and Togglerole types), the command can do more than just assign a role to the user that executes the command. A role action assigns a chosen role to a chosen user, to do this, the value of the command must be set to `<Role ID>-><User ID>`. So, if you wanted to assign role `001` to user `002`, you would set the command value to `001->002`. This of course works with argument placeholders and parameters.
 
 * **Parameters**
 
