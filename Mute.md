@@ -30,4 +30,4 @@ Eg. `//mute 228537642583588864 Spam` would produce:
 
 ## Punishment ID
 
-Like [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban), [Kick](https://github.com/Arraying/Arraybot/wiki/Kick), [Tempban](https://github.com/Arraying/Arraybot/wiki/tempban) and [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), the command will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
+Like other moderation commands, Mute will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
