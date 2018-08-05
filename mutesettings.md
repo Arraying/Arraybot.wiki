@@ -44,3 +44,11 @@ If you are getting a "The permission provided it invalid." message here, please 
 Providing no arguments here (`//mutesettings permission`) displays the currently set permission.
 
 ![Example](https://i.imgur.com/x4YGCz8.png)
+
+## Further Help
+
+Can't get Mute to work? Here are a few things to check.
+
+* The  mute role is set to a valid role ID. IDs can be found with the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
+* Arraybot has the permission to give roles in your server.
+* Arraybot's highest role (in Server Settings > Roles) is higher than the role he is trying to give with Mute.
