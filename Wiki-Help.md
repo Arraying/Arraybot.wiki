@@ -25,3 +25,7 @@
 ### Sub Command
 
 > Under these headings you will find info about the usage of sub commands. For example, the 'Commands' command has the syntax `//commands <list\|info\|enable\|disable> [page number\|command name]`, and so will have info on the subcommands 'List', 'Info', 'Enable' and 'Disable'. Some pages will also have a heading for 'No Arguments', which is when the command is used without a subcommand (Eg. just `//commands`).
+
+***
+
+> If you have an feedback on this wiki or wish to contribute to it, just join the support server and contact either Arraying#7363 (Arraybot's developer) or Alecadabra#0744 (Main documentor).
