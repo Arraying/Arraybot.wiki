@@ -1,6 +1,6 @@
 # Overview
 
-This command mutes a user by assigning them a role. This role and the permissions required for this command can be customized in [MuteSettings](https://github.com/Arraying/Arraybot/wiki/mutesettings).
+This command mutes a user by assigning them a role. This role and the permissions required for this command can be customized in [MuteSettings](https://github.com/Arraying/Arraybot/wiki/mutesettings). If you are having trouble getting Mute to work, [see here](https://github.com/Arraying/Arraybot/wiki/mutesettings#further-help).
 
 | Command Info | Mute |
 | --- | --- |
