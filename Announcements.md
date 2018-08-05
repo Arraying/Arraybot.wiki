@@ -12,6 +12,17 @@ Announcements are custom messages that send in a specific channel one after an o
 
 # Usage
 
+**Sub Command Contents**
+
+* [No Arguments](https://github.com/Arraying/Arraybot/wiki/Announcements#no-arguments)
+* [Toggle](https://github.com/Arraying/Arraybot/wiki/Announcements#toggle)
+* [Channel](https://github.com/Arraying/Arraybot/wiki/Announcements#channel)
+* [Interval](https://github.com/Arraying/Arraybot/wiki/Announcements#interval)
+* [Add](https://github.com/Arraying/Arraybot/wiki/Announcements#add)
+* [Delete](https://github.com/Arraying/Arraybot/wiki/Announcements#delete)
+* [Info](https://github.com/Arraying/Arraybot/wiki/Announcements#info)
+* [List](https://github.com/Arraying/Arraybot/wiki/Announcements#list)
+
 ### No Arguments
 
 Providing no arguments (Just `//announcements`) displays info about the command.
@@ -64,7 +75,7 @@ Eg. `//announcements add Test` would produce
 
 ### Delete
 
-This deletes a message from the list of announcements. The Announcement ID of the target message is required, which can be found with [List](https://github.com/Arraying/Arraybot/wiki/Announcements/###List) and [Info](https://github.com/Arraying/Arraybot/wiki/Announcements/###Info).
+This deletes a message from the list of announcements. The Announcement ID of the target message is required, which can be found with [List](https://github.com/Arraying/Arraybot/wiki/Announcements/#List) and [Info](https://github.com/Arraying/Arraybot/wiki/Announcements/#Info).
 
 Eg. `//announcements delete 1` would produce:
 
