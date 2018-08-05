@@ -1,6 +1,6 @@
 # Overview
 
-This page is coming soon. Please join the [support server](http://guild.arraybot.xyz/) for help with custom commands.
+Custom commands are an extremely powerful tool that allow you to create your own commands to use with Arraybot.
 
 | Command Info | Custom |
 | --- | --- |
@@ -9,3 +9,137 @@ This page is coming soon. Please join the [support server](http://guild.arraybot
 | **Permission** | Manage Server |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
+
+# Overview
+
+### No Arguments
+
+Providing no arguments (Just `//custom`) displays info about the command with a list of subcommands.
+
+![Example](https://i.imgur.com/3vDBqyu.png)
+
+***
+
+### Create
+
+This creates a new custom command. The name for the command must be provided here.
+
+Eg. `//custom create example` would produce:
+
+![Example](https://i.imgur.com/W8U3bCh.png)
+
+This command would be triggered with `//example`.
+
+***
+
+### Delete
+
+This deletes an existing custom command. The name of the command must be provided.
+
+Eg. `//custom delete example` would produce:
+
+![Example](https://i.imgur.com/bGPolsH.png)
+
+***
+
+### Settype
+
+Settype determines the type of action that a custom command performs. There are a number of different types, detailed below. 'Message' is active by default.
+
+| Type | Description | Command Value[<sup>\[?\]</sup>](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) |
+| --- | --- | --- |
+| Message | Sends a message to current text channel | Message to send |
+| Privatemessage | Private messages the executing user | Message to send |
+| Addrole | Gives a role to the executing user | Role ID |
+| Removerole | Removes a role from the executing user | Role ID |
+| Togglerole | Adds/removes a role from the executing user | Role ID |
+| Script | For complex commands, [documented here](https://github.com/Arraying/Arraybot/wiki/Script-Custom-Commands) | See documentation |
+
+Addrole, Removerole and Togglerole can also use a 'role action' as their ID. See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more.
+
+To set the type of your custom command, provide the name of the command and the desired type.
+
+Eg. `//custom settype example Privatemessage` would produce:
+
+![Example](https://i.imgur.com/MUMDWTA.png)
+
+***
+
+### Setsyntax
+
+The syntax of a custom command determines if the command accepts arguments. In other words, a command with no arguments is just triggered with `//commandname`, such as the [Cat](https://github.com/Arraying/Arraybot/wiki/Cat), while a command that requires arguments is triggered with `//commandname [arguments]`, such as the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
+The two syntaxes are 'Equals' and 'Startswith'. Equals is the default syntax, and uses no arguments. Startswith uses arguments, the command stores all input after the command name, which can then be placed in the command value with `{input}` or `{argument_n}` (See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more).
+
+To set the syntax of your custom command, provide the name of the command and the desired syntax.
+
+Eg. `//custom setsyntax example Startswith` would produce:
+
+![Example](https://i.imgur.com/GQhn8bO.png)
+
+***
+
+### Setperm
+
+This is used to control the users that have access to the custom command. The command can require either a role or a Discord Permission for this.
+
+To set a role, provide either the name of the role or the Role ID.
+
+Eg. `//custom setperm example Admin` would produce:
+
+![Example](https://i.imgur.com/rZ53sdY.png)
+
+To set a permission, provide the Discord Permission, a list can be found [here](https://discordapp.com/developers/docs/topics/permissions#permissions-bitwise-permission-flags).
+
+Eg. `//custom setperm example MANAGE_SERVER` would produce:
+
+![Example](https://i.imgur.com/lXyyg9Y.png)
+
+***
+
+### Setdescription
+
+This sets the description that the command shows in `//commands list`, `//commands info` and `//custom list`.
+
+Eg. `//custom setdescription example Description goes here` would produce:
+
+![Example](https://i.imgur.com/tFV8XXU.png)
+
+***
+
+### Setvalue
+
+The value of a custom command is the heart of the command. If the command is a message type, the value is the message that it will send, if it is a role assigning command, the value is the role ID that the command assigns. But there is more to it than that.
+
+* **Argument Placeholders**
+
+For Startswith[<sup>\[?\]</sup>](https://github.com/Arraying/Arraybot/wiki/Custom#setsyntax) commands, an argument input is stored when the command is executed. To get this input, we use one of the two argument placeholders in the command value.
+
+The most basic one is {input}, in the command output, {input} is replaced by the arguments that are entered when the command is executed. For example, a Startswith command called 'example' with the value `1 + {input} = 2` would output `1 + 1 = 2` when `//example 1` is executed.
+
+The second type of argument placeholder is for commands with arguments that contain multiple words. For this we use {argument_n}, where 'n' is the argument number. For example, a Startswith command called 'example' with the value `{argument_3} {argument_2} {argument_1}` would output `1 2 3` when `//example 3 2 1` is executed.
+
+* **Role Actions**
+
+For role assigning commands (Addrole, Removerole and Togglerole types), the command can do more than just assign a role to the user that executes the command. A role action assigns a chosen role to a chosen role, to do this, the value of the command must be set to `<Role ID>-><User ID>`. So, if you wanted to assign role `001` to user `002`, you would set the command value to `001->002`. This of course works with argument placeholders and parameters.
+
+* **Parameters**
+
+Parameters perform certain functions when placed in the value of the command, and are removed from the output. There are four different parameters that you can use.
+
+First of all, `--silent`. This parameter disables the action messages that are sent when the custom command is executed, such as the "I have toggled the role." or "I've sent you a private message, check your inbox." messages.
+
+The `--delete` parameter deletes the original `//commandname` message used to execute the command once the command is executed.
+
+The `--random` parameter is used for random selection. Separate parts of your command value with semicolons (;) and use the `--random` parameter to have Arraybot randomly select parts of the value to use as the output. For example, a command with the value `1;2;3;4;5;6 --random` would choose a random number between 1 and 6.
+
+Finally, the `--toid` parameter changes all mentions contained in the input arguments to their respective IDs. These can be user mentions (@User#000), role mentions (@Role) or text channel mentions (#Channel).
+
+***
+
+### List
+
+This shows a list of all custom commands. A page number can be provided but providing no arguments (Just `//custom list`) shows page one.
+
+Eg. `//custom list` would produce:
+
+![Example](https://i.imgur.com/ZIi1xQ6.png)
