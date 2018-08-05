@@ -15,26 +15,26 @@
 ## Command List
 
 ### **Utilities**
- * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
- * [Convert](https://github.com/Arraying/Arraybot/wiki/Convert)
  * [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id)
+ * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
  * [Commands](https://github.com/Wiildanimal/Arraybot/wiki/Commands)
+ * [Convert](https://github.com/Arraying/Arraybot/wiki/Convert)
 ### **Info**
  * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
- * [Stats](https://github.com/Wiildanimal/Arraybot/wiki/Stats)
  * [Invite](https://github.com/Wiildanimal/Arraybot/wiki/Invite)
- * [Premium](https://github.com/Wiildanimal/Arraybot/wiki/Premium)
  * [Ping](https://github.com/Wiildanimal/Arraybot/wiki/Ping)
+ * [Premium](https://github.com/Wiildanimal/Arraybot/wiki/Premium)
+ * [Stats](https://github.com/Wiildanimal/Arraybot/wiki/Stats)
 ### **Moderation**
  * [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute)
    * [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute)
    * [Unmute](https://github.com/Wiildanimal/Arraybot/wiki/unmute)
    * [Mutesettings](https://github.com/Wiildanimal/Arraybot/wiki/mutesettings)
  * [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick)
- * [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban)
  * [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban)
    * [Tempban](https://github.com/Wiildanimal/Arraybot/wiki/tempban)
    * [Unban](https://github.com/Wiildanimal/Arraybot/wiki/unban)
+ * [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban)
  * [History](https://github.com/Wiildanimal/Arraybot/wiki/History)
  * [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup)
 ### **Fun**
