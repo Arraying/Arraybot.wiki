@@ -12,7 +12,7 @@
 
 > The table above is for details about the command, this one is for the 'Commands' command.
 
-> 'Syntax' is how you enter the command into Discord, first the `//` is the default prefix for Arraybot, followed by the name of the command. Items in `<>` brackets show the multiple subcommands that can be used with this command, seperated by `|`, for example, `//commands list` would show a list of commands available with Arraybot. Items in `[]` brackets show optional extra information that you can provide, based on the subcommand, for example, `//commands list 3` would show page 3 of the commands list.
+> 'Syntax' is how you enter the command into Discord, first the `//` is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show the required subcommands that the command has, for example, `//commands list` is a subcommand of `//commands`. Items in square brackets ([]) show optional extra information that you can provide, based on the subcommand, for example, `//commands list 3` would show page 3 of the commands list.
 
 > 'Aliases' are alternative syntaxes to use, for example, instead of typing out `//commands`, you can use the alias `//c` for the same result.
 
