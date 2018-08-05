@@ -27,4 +27,4 @@ You can also specify a reason for banning people. Doing `//ban @User Uninteresti
 ## Punishment ID
 
 
-Like other moderation commands, Mute will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
+Like other moderation commands, Ban will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
