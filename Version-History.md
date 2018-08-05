@@ -99,3 +99,4 @@ Here is an archive of Arraybot's versions since v5.0.0. You can also find these 
 ***
 ## Arraybot 5.0.0
 04/12/2017
+- Changed everything
