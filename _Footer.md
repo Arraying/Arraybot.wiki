@@ -1,1 +1,1 @@
-http://arraybot.xyz || http://guild.arraybot.xyz || http://invite.arraybot.xyz || http://arraying.de
+[Arraybot.xyz](http://arraybot.xyz)  •  [Support Server](http://guild.arraybot.xyz)  •  [Invite Arraybot](http://invite.arraybot.xyz)  •  [Wiki Help](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)
