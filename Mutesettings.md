@@ -33,13 +33,19 @@ Providing no arguments here (`//mutesettings role`) displays the currently set r
 
 ### Permission
 
-This is used to set the server permissions that a user must have to be able to use Mute. The permission must be provided in a specific format, you can view a list of all the permissions in this format in [this Discord developer portal page](https://discordapp.com/developers/docs/topics/permissions#permissions-bitwise-permission-flags).
+This is used to control which users have access to the Mute command. This can either be a Discord Permission (Eg. `BAN_MEMBERS`) or a Role in your server. There is a list of all Discord Permissions in [this Discord developer portal page](https://discordapp.com/developers/docs/topics/permissions#permissions-bitwise-permission-flags).
 
 Eg. `//mutesettings permission BAN_MEMBERS` would produce:
 
 ![Example](https://i.imgur.com/EY70TpY.png)
 
 If you are getting a "The permission provided it invalid." message here, please join the [support server](http://guild.arraybot.xyz/) for help.
+
+To set the permission as a role, you can use either a role ID or the name of the role.
+
+Eg. `//mutesettings permission Admin` would produce:
+
+![Example](https://i.imgur.com/jOmmnlb.png)
 
 Providing no arguments here (`//mutesettings permission`) displays the currently set permission.
 
