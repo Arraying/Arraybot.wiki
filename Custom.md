@@ -1,3 +1,5 @@
+## This page is a work in progress
+
 # Overview
 
 Custom commands are an extremely powerful tool that allow you to create your own commands to use with Arraybot.
