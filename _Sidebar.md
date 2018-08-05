@@ -1,7 +1,5 @@
 ## [Home](https://github.com/Wiildanimal/Arraybot/wiki)
 
-### [FAQ](https://github.com/Wiildanimal/Arraybot/wiki/FAQ)
-
 ### [Invite Arraybot](http://invite.arraybot.xyz/)
 
 ### [Support Server](http://guild.arraybot.xyz/)
