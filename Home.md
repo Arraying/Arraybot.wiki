@@ -10,8 +10,6 @@ If you're still unsure or you'd rather have a human help you, you can [join the 
 ***
 
 
-### Contribution
-
 If you have an feedback on this wiki or wish to contribute to it, just join the support server and contact either Arraying#7363 (Arraybot's developer) or Alecadabra#0744 (Main documentor).
 
 Current Arraybot Wiki maintainers: 
