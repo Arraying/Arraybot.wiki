@@ -4,6 +4,8 @@
 
 Custom commands are an extremely powerful tool that allow you to create your own commands to use with Arraybot.
 
+Related pages: [Script Documenation](https://github.com/Arraying/Arraybot/wiki/Script-Custom-Commands), [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders).
+
 | Command Info | Custom |
 | --- | --- |
 | **Syntax** | `//custom <create\|delete\|settype\|setsyntax\|setperm\|setdescription\|setvalue\|list>` |
@@ -12,7 +14,19 @@ Custom commands are an extremely powerful tool that allow you to create your own
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
-# Overview
+# Usage
+
+**Sub Command Contents**
+
+* [No Arguments](https://github.com/Arraying/Arraybot/wiki/Custom#no-arguments)
+* [Create](https://github.com/Arraying/Arraybot/wiki/Custom#create)
+* [Delete](https://github.com/Arraying/Arraybot/wiki/Custom#delete)
+* [Settype](https://github.com/Arraying/Arraybot/wiki/Custom#settype)
+* [Setsyntax](https://github.com/Arraying/Arraybot/wiki/Custom#setsyntax)
+* [Setperm](https://github.com/Arraying/Arraybot/wiki/Custom#setperm)
+* [Setdescription](https://github.com/Arraying/Arraybot/wiki/Custom#setdescription)
+* [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue)
+* [List](https://github.com/Arraying/Arraybot/wiki/Custom#list)
 
 ### No Arguments
 
@@ -55,7 +69,7 @@ Settype determines the type of action that a custom command performs. There are 
 | Addrole | Gives a role to the executing user | Role ID |
 | Removerole | Removes a role from the executing user | Role ID |
 | Togglerole | Adds/removes a role from the executing user | Role ID |
-| Script | For complex commands, [documented here](https://github.com/Arraying/Arraybot/wiki/Script-Custom-Commands) | See documentation |
+| Script | For complex commands, [documented here](https://github.com/Arraying/Arraybot/wiki/Custom-Commands:-Script) | See documentation |
 
 Addrole, Removerole and Togglerole can also use a 'role action' as their ID. See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more.
 
