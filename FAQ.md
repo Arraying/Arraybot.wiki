@@ -1,3 +1,6 @@
+## This page is outdated and no longer being updated. If you are having trouble, read through the command's page or [join the support server](http://guild.arraybot.xyz/).
+
+
 # Frequently Asked Questions
 
 I see you have made it to the frequently asked questions page, where I (Arraying) will be answering some of the most asked questions/statements.
