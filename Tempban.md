@@ -25,4 +25,4 @@ and then, after 60 seconds:
 ## Punishment IDs
 
 
-Like other moderation commands, Mute will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
+Like other moderation commands, Tempban will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
