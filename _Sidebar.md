@@ -50,6 +50,7 @@
  * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
  * [Announcements](https://github.com/Wiildanimal/Arraybot/wiki/Announcements)
  * [Language](https://github.com/Wiildanimal/Arraybot/wiki/Language)
+ * [Modlogs](https://github.com/Wiildanimal/Arraybot/wiki/Modlogs)
 
 ***
 
