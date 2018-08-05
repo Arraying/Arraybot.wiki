@@ -1,6 +1,6 @@
 # Overview
 
-This command is used to temporarily mute a target user for a set amount of time. To learn more about how Arraybot's Mute works, see the [Mute Page](https://github.com/Arraying/Arraybot/wiki/mute).
+This command is used to temporarily mute a target user for a set amount of time. To learn more about how Arraybot's Mute works, see the [Mute Page](https://github.com/Arraying/Arraybot/wiki/mute). If you are having trouble getting Tempmute to work, [see here](https://github.com/Arraying/Arraybot/wiki/mutesettings#further-help).
 
 | Command Info | Tempmute |
 | --- | --- |
@@ -25,6 +25,3 @@ and then, after 60 seconds:
 ## Punishment IDs
 
 Like [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban), [Kick](https://github.com/Arraying/Arraybot/wiki/Kick), [Mute](https://github.com/Arraying/Arraybot/wiki/mute/) and [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), the command will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
-
-
-
