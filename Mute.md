@@ -6,7 +6,7 @@ This command mutes a user by assigning them a role. This role and the permission
 | --- | --- |
 | **Syntax** | `//mute <user> [reason]` |
 | **Aliases** | None |
-| **Permission** | Kick Members (Default, Can be changed) |
+| **Permission** | Kick Members (Default, [Can be changed](https://github.com/Arraying/Arraybot/wiki/mutesettings)) |
 
 <sup>[Don't Understand this table?]()</sup>
 
