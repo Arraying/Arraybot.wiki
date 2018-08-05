@@ -24,4 +24,5 @@ and then, after 60 seconds:
 
 ## Punishment IDs
 
-Like [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban), [Kick](https://github.com/Arraying/Arraybot/wiki/Kick), [Mute](https://github.com/Arraying/Arraybot/wiki/mute/) and [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), the command will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
+
+Like other moderation commands, Tempmute will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
