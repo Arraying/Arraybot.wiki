@@ -1,0 +1,21 @@
+# Overview
+
+This command undoes a previous [Mute](https://github.com/Arraying/Arraybot/wiki/Mute) command by removing the assigned role. To learn more about how Arraybot's Mute works, see the [Mute Page](https://github.com/Arraying/Arraybot/wiki/mute). If you are having trouble getting Unmute to work, [see here](https://github.com/Arraying/Arraybot/wiki/mutesettings#further-help).
+
+| Command Info | Unmute |
+| --- | --- |
+| **Syntax** | `//unmute <user>` |
+| **Aliases** | None |
+| **Permission** | Kick Members (Default, [Can be customized](https://github.com/Arraying/Arraybot/wiki/mutesettings)) |
+
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
+
+# Usage
+
+The command supports a Discord Mention (User#0000) or a user ID to select the target user.
+
+Eg. `//unmute @User` would produce:
+
+![Example](https://i.imgur.com/eEYh6OS.png)
+
+The command provides the Punishment ID of the original Muting of the user.
