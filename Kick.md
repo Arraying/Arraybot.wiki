@@ -27,4 +27,4 @@ You can also specify a reason for kicking people. Doing `//kick @IMDb Smelly` wo
 ## Punishment ID
 
 
-Like other moderation commands, Mute will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
+Like other moderation commands, Kick will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
