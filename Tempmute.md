@@ -6,7 +6,7 @@ This command is used to temporarily mute a target user for a set amount of time.
 | --- | --- |
 | **Syntax** | `//tempmute <user> <duration> [reason]` |
 | **Aliases** | None |
-| **Permission** | Kick Members (Default, [can be customized](https://github.com/Arraying/Arraybot/wiki/mutesettings)). |
+| **Permission** | Kick Members (Default, [Can be customized](https://github.com/Arraying/Arraybot/wiki/mutesettings)). |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
