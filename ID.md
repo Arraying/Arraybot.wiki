@@ -1,6 +1,6 @@
 # Overview
 
-This command shows the ID of all the entities with the given name.
+This command shows the ID of all the entities with the given name. These entities include text and voice channels, Users and Roles.
 
 | Command Info | ID |
 | --- | --- |
