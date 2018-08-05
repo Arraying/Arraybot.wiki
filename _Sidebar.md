@@ -54,4 +54,4 @@
 
 ***
 
-[Wiki help](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)
+[Wiki Help](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)
