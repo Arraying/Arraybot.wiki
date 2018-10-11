@@ -2,6 +2,16 @@
 
 Here is an archive of Arraybot's versions since v5.0.0. You can also find these updates in the `#updates` channel of the [support server](http://guild.arraybot.xyz/).
 
+
+## Arraybot 5.5.4
+01/09/2018
+- Added functionality to see custom command data (`//custom info <name>`).
+- Fixed critical script custom command bug,
+- Fixed announcements interval bug
+- Fixed announcements Redis bug.
+- Updated Prime.
+- Updated JDA.
+***
 ## Arraybot 5.5.3
 28/07/2018
 - Added ability to specify command aliases in command enabling/disabling.
