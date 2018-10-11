@@ -21,6 +21,7 @@ Related pages: [Script Documenation](https://github.com/Arraying/Arraybot/wiki/S
 * [No Arguments](https://github.com/Arraying/Arraybot/wiki/Custom#no-arguments)
 * [Create](https://github.com/Arraying/Arraybot/wiki/Custom#create)
 * [Delete](https://github.com/Arraying/Arraybot/wiki/Custom#delete)
+* [Info](https://github.com/Arraying/Arraybot/wiki/Custom#info)
 * [Settype](https://github.com/Arraying/Arraybot/wiki/Custom#settype)
 * [Setsyntax](https://github.com/Arraying/Arraybot/wiki/Custom#setsyntax)
 * [Setperm](https://github.com/Arraying/Arraybot/wiki/Custom#setperm)
@@ -59,6 +60,18 @@ This deletes an existing custom command. The name of the command must be provide
 Eg. `//custom delete example` would produce:
 
 ![Example](https://i.imgur.com/bGPolsH.png)
+
+***
+
+### Info
+
+**Syntax:** `//custom info <commandname>`
+
+This shows information on a custom command, detailing it's Name, Type, Syntax, Permission, Description and Value.
+
+Eg. `//custom info who's` would produce:
+
+![Example](https://i.imgur.com/hJFoFXU.png)
 
 ***
 
@@ -144,7 +157,7 @@ The value of a custom command is the heart of the command. If the command is a m
 
 For Startswith[<sup>\[?\]</sup>](https://github.com/Arraying/Arraybot/wiki/Custom#setsyntax) commands, an argument input is stored when the command is executed. To get this input, we use one of the two argument placeholders in the command value.
 
-The most basic one is {input}, in the command output, {input} is replaced by the arguments that are entered when the command is executed. For example, a Startswith command called 'example' with the value `1 + {input} = 2` would output `1 + 1 = 2` when `//example 1` is executed.
+The most basic one is {input}. In the command output, {input} is replaced by the arguments that are entered when the command is executed. For example, a Startswith command called 'example' with the value `1 + {input} = 2` would output `1 + 1 = 2` when `//example 1` is executed.
 
 The second type of argument placeholder is for commands with arguments that contain multiple words. For this we use {argument_n}, where 'n' is the argument number. For example, a Startswith command called 'example' with the value `{argument_3} {argument_2} {argument_1}` would output `1 2 3` when `//example 3 2 1` is executed.
 
@@ -177,3 +190,9 @@ This shows a list of all custom commands. A page number can be provided but prov
 Eg. `//custom list` would produce:
 
 ![Example](https://i.imgur.com/ZIi1xQ6.png)
+
+***
+
+For an example of a fun custom command in action, check out '//who's', a command made by the guy who wrote this wiki. Ever wondered if you're cool? Just ask Arraybot `//who's cool` and get the answer you never expected!* [Get the command here](https://docs.google.com/document/d/1cxlL6qRs51Zlpv2jDS5V9-ynoO5hu0MVmPdgSrynE-Q/edit?usp=sharing).
+
+<sub>*The guy who wrote this wiki is not accountable for any actions made using this extremely powerful tool. If Arraybot becomes sentient due to the extreme genius of this command immediately unplug your PC and evacuate the area.</sub>
