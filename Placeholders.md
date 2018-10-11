@@ -25,6 +25,6 @@ Placeholder | Description | Example
 {message_id} | ID of executing message | 
 {message_time} | Time/Date of executing message | 
 {input} | Arguments given in executing message | 
-{argument_n} | Replace `n` with `1` for the first argument given in executing message | 
+{argument_n} | Replace `n` with `1` for the first argument given in executing message, `2` for second argument etc. | 
 
 https://github.com/Arraying/Arraybot/blob/master/src/main/java/de/arraying/arraybot/util/UPlaceholder.java
