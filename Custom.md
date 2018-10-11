@@ -38,6 +38,8 @@ Providing no arguments (Just `//custom`) displays info about the command with a 
 
 ### Create
 
+**Syntax:** `//custom create <command name>`
+
 This creates a new custom command. The name for the command must be provided here.
 
 Eg. `//custom create example` would produce:
@@ -50,6 +52,8 @@ This command would be triggered with `//example`.
 
 ### Delete
 
+**Syntax:** `//custom delete <command name>`
+
 This deletes an existing custom command. The name of the command must be provided.
 
 Eg. `//custom delete example` would produce:
@@ -59,6 +63,8 @@ Eg. `//custom delete example` would produce:
 ***
 
 ### Settype
+
+**Syntax:** `//custom settype <command name> <message\|privatemessage\|addrole\|removerole\|togglerole\|script>`
 
 Settype determines the type of action that a custom command performs. There are a number of different types, detailed below. 'Message' is active by default.
 
@@ -83,6 +89,8 @@ Eg. `//custom settype example Privatemessage` would produce:
 
 ### Setsyntax
 
+**Syntax:** `//custom setsyntax <command name> <equals\|startswith>`
+
 The syntax of a custom command determines if the command accepts arguments. In other words, a command with no arguments is just triggered with `//commandname`, such as the [Cat](https://github.com/Arraying/Arraybot/wiki/Cat) command, while a command that requires arguments is triggered with `//commandname [arguments]`, such as the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
 The two syntaxes are 'Equals' and 'Startswith'. Equals is the default syntax, and uses no arguments. Startswith uses arguments, the command stores all input given after the command name, which can then be placed in the command value with `{input}` or `{argument_n}` (See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more).
 
@@ -95,6 +103,8 @@ Eg. `//custom setsyntax example Startswith` would produce:
 ***
 
 ### Setperm
+
+**Syntax:** `//custom setperm <command name> <Discord Role\|Discord Permission>`
 
 This is used to control the users that have access to the custom command. The command can require either a role or a Discord Permission for this.
 
@@ -114,6 +124,8 @@ Eg. `//custom setperm example MANAGE_SERVER` would produce:
 
 ### Setdescription
 
+**Syntax:** `//custom setdescription <command name> <description>`
+
 This sets the description that the command shows in `//commands list`, `//commands info` and `//custom list`.
 
 Eg. `//custom setdescription example Description goes here` would produce:
@@ -123,6 +135,8 @@ Eg. `//custom setdescription example Description goes here` would produce:
 ***
 
 ### Setvalue
+
+**Syntax:** `//custom setvalue <command name> <value>`
 
 The value of a custom command is the heart of the command. If the command is a message type, the value is the message that it will send, if it is a role assigning command, the value is the role ID that the command assigns. But there is more to it than that.
 
@@ -155,6 +169,8 @@ Finally, the `--toid` parameter changes all mentions contained in the input argu
 ***
 
 ### List
+
+**Syntax:** `//custom list [page no.]`
 
 This shows a list of all custom commands. A page number can be provided but providing no arguments (Just `//custom list`) shows page one.
 
