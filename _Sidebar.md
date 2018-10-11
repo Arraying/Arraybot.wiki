@@ -8,7 +8,7 @@
 
 ## Current Version
 
-### **[5.5.3](https://github.com/Arraying/Arraybot/wiki/Version-History)**
+### **[5.5.4](https://github.com/Arraying/Arraybot/wiki/Version-History)**
 
 ***
 
