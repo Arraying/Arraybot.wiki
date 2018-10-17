@@ -1,3 +1,5 @@
+# This page is outdated
+
 # Overview
 
 This command is used to manage Arraybot's chat filter system.
