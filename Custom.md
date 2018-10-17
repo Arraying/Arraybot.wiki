@@ -161,7 +161,7 @@ The most basic one is {input}. In the command output, {input} is replaced by the
 
 The second type of argument placeholder is for commands with arguments that contain multiple words. For this we use {argument_n}, where 'n' is the argument number. For example, a Startswith command called 'example' with the value `{argument_3} {argument_2} {argument_1}` would output `1 2 3` when `//example 3 2 1` is executed.
 
-There are many other placeholders available to use with a variety of different functions, detailed in [Placeholders](https://github.com/Arraying/Arraybot/wiki/Custom-Placeholders)
+There are many other placeholders available to use with a variety of different functions, detailed in [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders)
 
 * **Role Actions**
 
