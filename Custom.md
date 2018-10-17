@@ -8,7 +8,7 @@ Related pages: [Script Documenation](https://github.com/Arraying/Arraybot/wiki/S
 
 | Command Info | Custom |
 | --- | --- |
-| **Syntax** | `//custom <create\|delete\|settype\|setsyntax\|setperm\|setdescription\|setvalue\|list>` |
+| **Syntax** | `//custom <create\|delete\|info\|settype\|setsyntax\|...>` |
 | **Aliases** | `//customcommand`, `//customcommands`, `//cc` |
 | **Permission** | Manage Server |
 
