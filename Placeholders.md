@@ -1,30 +1,39 @@
 # This page is a work in progress
 
-Placeholder | Description | Example
+Code | Command
+--- | ---
+E | Equals syntax custom commands
+S | Startswith syntax custom commands
+F | Filter activation messages
+A | Announcer join/leave messages
+P | Prefixes
+
+Placeholder | Description | Compatability | Example
 --- | --- | ---
-{user} | Mention of executing user | 
-{user_id} | User ID of executing user | 
-{user_avatar} | URL of executing user's profile picture | 
-{user_name} | Name of executing user | 
-{user_discriminator} | Discriminator (@User#**0000**) of executing user | 
-{user_nickname} | Nickname of executing user in current server| 
-{guild_id} | ID of current server | 
-{guild_icon} | URL of current server's icon picture | 
-{guild_members} | The number of users in current server | 
-{guild_name} | Name of the current server | 
-{guild_owner} | Mention of current server's owner | 
-{guild_owner_name} | Name of current server's owner | 
-{guild_owner_discriminator} | Discriminator (@User#**0000**) of current server's owner | 
-{guild_owner_nickname} | Nickname of current server's owner | 
-{guild_region} | Region of current server | 
-{date} | Current Date and Time | 
-{channel} | Mention of current channel | 
-{channel_name} | Name of current channel | 
-{channel_topic} | Channel's topic/description | 
-{channel_nsfw} | Channel's NSFW status (True/False) | 
-{message_id} | ID of executing message | 
-{message_time} | Time/Date of executing message | 
-{input} | Arguments given in executing message | 
-{argument_n} | Replace `n` with `1` for the first argument given in executing message, `2` for second argument etc. | 
+{user} | Mention of executing user | ESFA | 
+{user_id} | User ID of executing user | ESFA | 
+{user_avatar} | URL of executing user's profile picture | ESFA | 
+{user_name} | Name of executing user | ESFA | 
+{user_discriminator} | Discriminator (@User#**0000**) of executing user | ESFA | 
+{user_nickname} | Nickname of executing user in current server| ESFA | 
+{guild_id} | ID of current server | ESFA | 
+{guild_icon} | URL of current server's icon picture | ESFA | 
+{guild_members} | The number of users in current server | ESFA | 
+{guild_name} | Name of the current server | ESFA | 
+{guild_owner} | Mention of current server's owner | ESFA | 
+{guild_owner_name} | Name of current server's owner | ESFA | 
+{guild_owner_discriminator} | Discriminator (@User#**0000**) of current server's owner | ESFA | 
+{guild_owner_nickname} | Nickname of current server's owner | ESFA | 
+{guild_region} | Region of current server | ESFA | 
+{date} | Current Date and Time | ESFA | 
+{channel} | Mention of current channel | ESF | 
+{channel_name} | Name of current channel | ESF | 
+{channel_topic} | Channel's topic/description | ESF | 
+{channel_nsfw} | Channel's NSFW status (True/False) | ESF | 
+{message_id} | ID of executing message | ESF | 
+{message_time} | Time/Date of executing message | ESF | 
+{input} | Arguments given in executing message | S | 
+{argument_n} | Replace `n` with `1` for the first argument given in executing message, `2` for second argument etc. | S |
+{space} | A space (` `) | P |  
 
 https://github.com/Arraying/Arraybot/blob/master/src/main/java/de/arraying/arraybot/util/UPlaceholder.java
