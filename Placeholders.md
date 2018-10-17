@@ -9,7 +9,7 @@ A | Announcer join/leave messages
 P | Prefixes
 
 Placeholder | Description | Compatability | Example
---- | --- | ---
+--- | --- | --- | ---
 {user} | Mention of executing user | ESFA | 
 {user_id} | User ID of executing user | ESFA | 
 {user_avatar} | URL of executing user's profile picture | ESFA | 
