@@ -10,12 +10,12 @@ P | Prefixes
 
 Placeholder | Description | Compatability | Example
 --- | --- | --- | ---
-{user} | Mention of executing user | ESFA | 
-{user_id} | User ID of executing user | ESFA | 
-{user_avatar} | URL of executing user's profile picture | ESFA | 
-{user_name} | Name of executing user | ESFA | 
-{user_discriminator} | Discriminator (@User#**0000**) of executing user | ESFA | 
-{user_nickname} | Nickname of executing user in current server| ESFA | 
+{user} | Mention of user | ESFA | 
+{user_id} | User ID of user | ESFA | 
+{user_avatar} | URL of user's profile picture | ESFA | 
+{user_name} | Name of user | ESFA | 
+{user_discriminator} | Discriminator (@User#**0000**) of user | ESFA | 
+{user_nickname} | Nickname of user in current server| ESFA | 
 {guild_id} | ID of current server | ESFA | 
 {guild_icon} | URL of current server's icon picture | ESFA | 
 {guild_members} | The number of users in current server | ESFA | 
