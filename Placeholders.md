@@ -2,11 +2,11 @@
 
 Code | Command
 --- | ---
-E | Equals syntax custom commands
-S | Startswith syntax custom commands
-F | Filter activation messages
-A | Announcer join/leave messages
-P | Prefixes
+E | Equals syntax [custom commands](https://github.com/Arraying/Arraybot/wiki/Custom)
+S | Startswith syntax [custom commands](https://github.com/Arraying/Arraybot/wiki/Custom)
+F | [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messages
+A | [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) join/leave messages
+P | [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix)
 
 Placeholder | Description | Works With | Example
 --- | --- | --- | ---
