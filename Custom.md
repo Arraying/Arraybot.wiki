@@ -139,7 +139,7 @@ Eg. `//custom setperm example MANAGE_SERVER` would produce:
 
 **Syntax:** `//custom setdescription <command name> <description>`
 
-This sets the description that the command shows in `//commands list`, `//commands info` and `//custom list`.
+This sets the description that the command shows in `//commands list`, `//commands info`, `//custom info` and `//custom list`.
 
 Eg. `//custom setdescription example Description goes here` would produce:
 
