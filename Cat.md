@@ -14,4 +14,4 @@ Arraybot has a cat addiction. Often, it is caught browsing the internet for cat 
 
 Doing `//cat` would produce something like this:
 
-![Example](https://i.imgur.com/9VXHxgR.png)
+![Example](https://i.imgur.com/sk5CAcb.png)
