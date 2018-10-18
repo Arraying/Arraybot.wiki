@@ -16,4 +16,4 @@ This command gets a definition from the [Urban Dictionary](https://www.urbandict
 
 "Definition" is the word(s) you'd like to know the definition of. Doing `//urban Hello world` would produce the following:
 
-![Example](https://i.imgur.com/jtdYs8f.png)
+![Example](https://i.imgur.com/Z4dRC6G.png)
