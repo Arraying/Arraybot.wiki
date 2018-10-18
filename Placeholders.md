@@ -8,7 +8,7 @@ F | Filter activation messages
 A | Announcer join/leave messages
 P | Prefixes
 
-Placeholder | Description | Compatability | Example
+Placeholder | Description | Works With | Example
 --- | --- | --- | ---
 {user} | Mention of user | ESFA | 
 {user_id} | User ID of user | ESFA | 
