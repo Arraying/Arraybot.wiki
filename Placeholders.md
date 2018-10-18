@@ -1,5 +1,8 @@
 # This page is a work in progress
 
+
+## 'Works With' Key
+
 Code | Command
 --- | ---
 E | Equals syntax [custom commands](https://github.com/Arraying/Arraybot/wiki/Custom)
@@ -7,6 +10,8 @@ S | Startswith syntax [custom commands](https://github.com/Arraying/Arraybot/wik
 F | [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messages
 A | [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) join/leave messages
 P | [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix)
+
+## Placeholders
 
 Placeholder | Description | Works With | Example
 --- | --- | --- | ---
