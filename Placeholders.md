@@ -1,5 +1,6 @@
 # This page is a work in progress
 
+Placeholders are tools used to fetch information, generally for custom commands.
 
 ## 'Works With' Key
 
