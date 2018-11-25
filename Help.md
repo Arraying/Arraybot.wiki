@@ -16,4 +16,4 @@ Doing `//help` would produce:
 
 ![Example](https://i.imgur.com/F3FZZ8S.png)
 
-_Help for specific commands has been moved to [//commands](https://github.com/Arraying/Arraybot/wiki/Commands)_
+_Help for specific commands has been moved to [Commands](https://github.com/Arraying/Arraybot/wiki/Commands)_
