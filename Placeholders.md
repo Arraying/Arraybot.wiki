@@ -2,8 +2,6 @@
 
 Placeholders are tools used to fetch information, generally for custom commands.
 
-
-
 ## Placeholders
 
 **[How does this table work?](https://github.com/Arraying/Arraybot/wiki/Placeholders#how-does-this-table-work)**
@@ -11,11 +9,11 @@ Placeholders are tools used to fetch information, generally for custom commands.
 Placeholder | Description | Compatibility<sup>[\[?\] ](https://github.com/Arraying/Arraybot/wiki/Placeholders#how-does-this-table-work)</sup>
 --- | --- | ---
 {user} | Mention of user | [ES](https://i.imgur.com/ClOaWY5.png)FA
-{user_id} | User ID of user | ESFA
-{user_avatar} | URL of user's profile picture | ESFA
-{user_name} | Name of user | ESFA
-{user_discriminator} | Discriminator (@User#**0000**) of user | ESFA
-{user_nickname} | Nickname of user in current server| ESFA
+{user_id} | User ID of user | [ES](https://i.imgur.com/l96kKg2.png)FA
+{user_avatar} | URL of user's profile picture | [ES](https://i.imgur.com/0jIjHrP.png)FA
+{user_name} | Name of user | [ES](https://i.imgur.com/qJY3h0o.png)FA
+{user_discriminator} | Discriminator (@User#**0000**) of user | [ES](https://i.imgur.com/bhHhRdj.png)FA
+{user_nickname} | Nickname of user in current server| [ES](https://i.imgur.com/OewgRSE.png)FA
 {guild_id} | ID of current server | ESFA
 {guild_icon} | URL of current server's icon picture | ESFA
 {guild_members} | The number of users in current server | ESFA
@@ -25,16 +23,16 @@ Placeholder | Description | Compatibility<sup>[\[?\] ](https://github.com/Arrayi
 {guild_owner_discriminator} | Discriminator (@User#**0000**) of current server's owner | ESFA
 {guild_owner_nickname} | Nickname of current server's owner | ESFA
 {guild_region} | Region of current server | ESFA
-{date} | Current Date and Time | ESFA
+{date} | Current Date and Time | [ES](https://i.imgur.com/dSSzw2w.png)FA
 {channel} | Mention of current channel | ESF
 {channel_name} | Name of current channel | ESF
 {channel_topic} | Channel's topic/description | ESF
 {channel_nsfw} | Channel's NSFW status (True/False) | ESF
 {message_id} | ID of executing message | ESF
 {message_time} | Time/Date of executing message | ESF
-{input} | Arguments given in executing message | S
-{argument_n} | Replace `n` with `1` for the first argument given in executing message, `2` for second argument etc. | S
-{space} | A space (` `) | P
+{input} | Arguments given in executing message | [S](https://i.imgur.com/QuMrTuy.png)
+{argument_n} | Replace `n` with `1` for the first argument given in executing message, `2` for second argument etc. | [S](https://i.imgur.com/Z7m2pJf.png)
+{space} | A space (` `) | [P](https://i.imgur.com/5jqt6n8.png)
 
 ## How does this table work
 
