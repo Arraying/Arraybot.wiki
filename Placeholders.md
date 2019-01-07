@@ -46,10 +46,11 @@ F | [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messag
 A | [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) join/leave messages
 P | [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix)
 
-For example, the '{user}' Placeholder works with Equals and Startswith Custom commands, Filters and Announcer messages.
+For example, the '{user}' Placeholder (ESFA) works with Equals and Startswith Custom commands, Filters and Announcer messages.
 
 For examples of the Placeholders in action, some of the letters in the compatibility column have links to images of the Placeholders working with that command.
 
+___
 
 Placeholders in Arraybot's code if you're more into that:
 
