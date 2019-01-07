@@ -16,7 +16,7 @@ P | [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix)
 
 Placeholder | Description | Works With | Example
 --- | --- | --- | ---
-{user} | Mention of user | ESFA | 
+{user} | Mention of user | [E](https://i.imgur.com/ClOaWY5.png)SFA | 
 {user_id} | User ID of user | ESFA | 
 {user_avatar} | URL of user's profile picture | ESFA | 
 {user_name} | Name of user | ESFA | 
