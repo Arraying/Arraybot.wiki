@@ -20,7 +20,7 @@ For examples of the Placeholders in action, some of the letters in the compatibi
 
 ## Placeholders
 
-Placeholder | Description | Compatibility<sup>[\[?\] ](https://github.com/Arraying/Arraybot/wiki/Placeholders#works-with-key)</sup>
+Placeholder | Description | Compatibility<sup>[\[?\] ](https://github.com/Arraying/Arraybot/wiki/Placeholders#how-does-this-table-work)</sup>
 --- | --- | ---
 {user} | Mention of user | [ES](https://i.imgur.com/ClOaWY5.png)FA
 {user_id} | User ID of user | ESFA
