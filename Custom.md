@@ -88,7 +88,7 @@ Settype determines the type of action that a custom command performs. There are 
 | Addrole | Gives a role to the executing user | Role ID |
 | Removerole | Removes a role from the executing user | Role ID |
 | Togglerole | Adds/removes a role from the executing user | Role ID |
-| Script | For complex commands, [documented here](https://github.com/Arraying/Arraybot/wiki/Custom-Commands:-Script) | See documentation |
+| Script | For complex commands, [documented here](https://github.com/Arraying/Arraybot/wiki/Script-Custom-Commands) | See documentation |
 
 Addrole, Removerole and Togglerole can also use a 'role action' as their ID. See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more.
 
