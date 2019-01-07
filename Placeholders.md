@@ -14,7 +14,7 @@ P | [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix)
 
 ## Placeholders
 
-Placeholder | Description | Compatability<sup>[?](https://github.com/Arraying/Arraybot/wiki/Placeholders#works-with-key)</sup>
+Placeholder | Description | Compatability<sup>[ \[?\] ](https://github.com/Arraying/Arraybot/wiki/Placeholders#works-with-key)</sup>
 --- | --- | ---
 {user} | Mention of user | [E](https://i.imgur.com/ClOaWY5.png)SFA
 {user_id} | User ID of user | ESFA
