@@ -2,23 +2,11 @@
 
 Placeholders are tools used to fetch information, generally for custom commands.
 
-## How does this table work
 
-Under 'Compatibility' there are letters corresponding to different commands that that Placeholder works with.
-
-Code | Command
---- | ---
-E | Equals syntax [custom commands](https://github.com/Arraying/Arraybot/wiki/Custom)
-S | Startswith syntax [custom commands](https://github.com/Arraying/Arraybot/wiki/Custom)
-F | [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messages
-A | [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) join/leave messages
-P | [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix)
-
-For example, the '{user}' Placeholder works with Equals and Startswith Custom commands, Filters and Announcer messages.
-
-For examples of the Placeholders in action, some of the letters in the compatibility column have links to images of the Placeholders working with that command.
 
 ## Placeholders
+
+**[How does this table work?](https://github.com/Arraying/Arraybot/wiki/Placeholders#how-does-this-table-work)**
 
 Placeholder | Description | Compatibility<sup>[\[?\] ](https://github.com/Arraying/Arraybot/wiki/Placeholders#how-does-this-table-work)</sup>
 --- | --- | ---
@@ -47,5 +35,21 @@ Placeholder | Description | Compatibility<sup>[\[?\] ](https://github.com/Arrayi
 {input} | Arguments given in executing message | S
 {argument_n} | Replace `n` with `1` for the first argument given in executing message, `2` for second argument etc. | S
 {space} | A space (` `) | P
+
+## How does this table work
+
+Under 'Compatibility' there are letters corresponding to different commands that that Placeholder works with.
+
+Code | Command
+--- | ---
+E | Equals syntax [custom commands](https://github.com/Arraying/Arraybot/wiki/Custom)
+S | Startswith syntax [custom commands](https://github.com/Arraying/Arraybot/wiki/Custom)
+F | [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messages
+A | [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) join/leave messages
+P | [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix)
+
+For example, the '{user}' Placeholder works with Equals and Startswith Custom commands, Filters and Announcer messages.
+
+For examples of the Placeholders in action, some of the letters in the compatibility column have links to images of the Placeholders working with that command.
 
 https://github.com/Arraying/Arraybot/blob/master/src/main/java/de/arraying/arraybot/util/UPlaceholder.java
