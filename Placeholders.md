@@ -2,7 +2,9 @@
 
 Placeholders are tools used to fetch information, generally for custom commands.
 
-## 'Works With' Key
+## How does this table work
+
+Under 'Compatibility' there are letters corresponding to different commands that that Placeholder works with.
 
 Code | Command
 --- | ---
@@ -12,11 +14,15 @@ F | [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messag
 A | [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) join/leave messages
 P | [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix)
 
+For example, the '{user}' Placeholder works with Equals and Startswith Custom commands, Filters and Announcer messages.
+
+For examples of the Placeholders in action, some of the letters in the compatibility column have links to images of the Placeholders working with that command.
+
 ## Placeholders
 
-Placeholder | Description | Compatability<sup>[\[?\] ](https://github.com/Arraying/Arraybot/wiki/Placeholders#works-with-key)</sup>
+Placeholder | Description | Compatibility<sup>[\[?\] ](https://github.com/Arraying/Arraybot/wiki/Placeholders#works-with-key)</sup>
 --- | --- | ---
-{user} | Mention of user | [E](https://i.imgur.com/ClOaWY5.png)SFA
+{user} | Mention of user | [ES](https://i.imgur.com/ClOaWY5.png)FA
 {user_id} | User ID of user | ESFA
 {user_avatar} | URL of user's profile picture | ESFA
 {user_name} | Name of user | ESFA
