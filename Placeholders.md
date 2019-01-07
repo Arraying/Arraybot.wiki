@@ -52,4 +52,7 @@ For example, the '{user}' Placeholder works with Equals and Startswith Custom co
 
 For examples of the Placeholders in action, some of the letters in the compatibility column have links to images of the Placeholders working with that command.
 
+
+Placeholders in Arraybot's code if you're more into that:
+
 https://github.com/Arraying/Arraybot/blob/master/src/main/java/de/arraying/arraybot/util/UPlaceholder.java
