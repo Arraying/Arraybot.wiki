@@ -5,8 +5,6 @@
 
 Custom commands are an extremely powerful tool that allow you to create your own commands to use with Arraybot.
 
-Related pages: [Script Documenation](https://github.com/Arraying/Arraybot/wiki/Script-Custom-Commands), [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders).
-
 | Command Info | Custom |
 | --- | --- |
 | **Syntax** | `//custom <create\|delete\|info\|settype\|setsyntax\|...>` |
