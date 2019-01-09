@@ -20,7 +20,7 @@ Providing no arguments (`//prefix`) shows the server's current prefix.
 
 ### Prefix
 
-This changes the prefix to the one provided. You can use `{space}` as a placeholder for a space.
+This changes the prefix to the one provided. You can use `{space}` as a [Placeholder](https://github.com/Arraying/Arraybot/wiki/Placeholders) for a space.
 
 Eg. `//prefix //` would produce the following:
 
