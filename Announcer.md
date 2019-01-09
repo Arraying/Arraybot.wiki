@@ -1,6 +1,6 @@
 # Overview
 
-The announcer command is used to manage Join and Leave messages.
+The announcer command is used to manage Join and Leave messages. Join and Leave messages also support [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders).
 
 | Command Info | Announcer |
 | --- | --- |
