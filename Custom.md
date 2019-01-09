@@ -151,7 +151,7 @@ Eg. `//custom setdescription example Description goes here` would produce:
 
 **Syntax:** `//custom setvalue <command name> <value>`
 
-The value of a custom command is the heart of the command. If the command is a message type, the value is the message that it will send, if it is a role assigning command, the value is the role ID that the command assigns. But there is more to it than that.
+The value of a custom command is the heart of the command. If the command is a message type, the value is the message that it will send, if it is a role assigning command, the value is the role ID that the command assigns. But there is more to it than that. [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) also work in command values.
 
 * **Argument Placeholders**
 
