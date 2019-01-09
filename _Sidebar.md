@@ -12,7 +12,7 @@
 
 ***
 
-## Command List
+## Commands
 
 ### **Utilities**
  * [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id)
