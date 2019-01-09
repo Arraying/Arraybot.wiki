@@ -1,4 +1,5 @@
-# This page is outdated
+> # This page is outdated
+> <sup>**[Join the Support Server](http://guild.arraybot.xyz/)**</sup>
 
 # Overview
 
