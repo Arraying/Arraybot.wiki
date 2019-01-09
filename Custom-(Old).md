@@ -1,4 +1,4 @@
-## This page is outdated as of Arraybot v5. The [new page](https://github.com/Arraying/Arraybot/wiki/Custom) is being worked on.
+> # This page is outdated as of Arraybot v5. The [new page](https://github.com/Arraying/Arraybot/wiki/Custom) is being worked on.
 
 # Overview 
 
