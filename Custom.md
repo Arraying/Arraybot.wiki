@@ -10,6 +10,7 @@ Custom commands are an extremely powerful tool that allow you to create your own
 | **Syntax** | `//custom <create\|delete\|info\|settype\|setsyntax\|[...]>` |
 | **Aliases** | `//customcommand`, `//customcommands`, `//cc` |
 | **Permission** | Manage Server |
+| **Related Pages** | [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
