@@ -16,6 +16,16 @@ Custom commands are an extremely powerful tool that allow you to create your own
 
 # Usage
 
+----
+
+## On this page
+{:.no_toc}
+
+- TOC
+{:toc}
+
+----
+
 **Sub Command Contents**
 
 * [No Arguments](https://github.com/Arraying/Arraybot/wiki/Custom#no-arguments)
