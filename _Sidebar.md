@@ -46,7 +46,7 @@
  * [Announcer](https://github.com/Wiildanimal/Arraybot/wiki/Announcer)
  * [Autorole](https://github.com/Wiildanimal/Arraybot/wiki/Autorole)
  * [Custom](https://github.com/Wiildanimal/Arraybot/wiki/Custom) (WIP)
- * [Filter](https://github.com/Wiildanimal/Arraybot/wiki/Filter) (Outdated)
+ * [Filter](https://github.com/Wiildanimal/Arraybot/wiki/Filter) (WIP)
  * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
  * [Announcements](https://github.com/Wiildanimal/Arraybot/wiki/Announcements)
  * [Language](https://github.com/Wiildanimal/Arraybot/wiki/Language)
