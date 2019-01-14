@@ -1,11 +1,11 @@
 > # This page is a work in progress
 > <sup>**[Join the Support Server](http://guild.arraybot.xyz/)**</sup>
 
-Placeholders are tools used to fetch information, generally for custom commands.
+Placeholders are tools used to fetch information, generally for Custom Commands.
 
-When a placeholder is used, it is replaced with it's respective information. For example, when the `{user}` placeholder is used in a custom command value, when the command is executed, `{user}` is replaced with a mention of the user that executed the command.
+When a Placeholder is used, it is replaced with it's respective information. For example, when the `{user}` Placeholder is used in a Custom Command value, when the command is executed, `{user}` is replaced with a mention of the user that executed the command.
 
-Placeholders can be used in [Custom Command](https://github.com/Arraying/Arraybot/wiki/Custom) values, [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messages, Join/Leave messages with [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) and in [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix). Each placeholder has specific commands that it works with, documented in the table below.
+Placeholders can be used in [Custom Command](https://github.com/Arraying/Arraybot/wiki/Custom) values, [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messages, Join/Leave messages with [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) and in [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix). Each Placeholder has specific commands that it works with, documented in the table below.
 
 ## Placeholders
 
@@ -41,17 +41,17 @@ Placeholder | Description | Compatibility<sup>[\[?\] ](https://github.com/Arrayi
 
 ## How does this table work
 
-Under 'Compatibility' there are letters corresponding to different commands that that Placeholder works with.
+Under 'Compatibility' there are letters corresponding to different commands that each Placeholder works with.
 
 Code | Command
 --- | ---
-E | Equals syntax [custom commands](https://github.com/Arraying/Arraybot/wiki/Custom)
-S | Startswith syntax [custom commands](https://github.com/Arraying/Arraybot/wiki/Custom)
+E | Equals syntax [Custom Commands](https://github.com/Arraying/Arraybot/wiki/Custom)
+S | Startswith syntax [custom Commands](https://github.com/Arraying/Arraybot/wiki/Custom)
 F | [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messages
 A | [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) join/leave messages
 P | [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix)
 
-For example, the '{user}' Placeholder (ESFA) works with Equals and Startswith Custom commands, Filters and Announcer messages.
+For example, the '{user}' Placeholder (ESFA) works with Equals and StartsWith Custom commands, Filters and Announcer messages.
 
 For examples of the Placeholders in action, some of the letters in the compatibility column have links to images of the Placeholders working with that command.
 
