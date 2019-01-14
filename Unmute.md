@@ -7,6 +7,7 @@ This command undoes a previous [Mute](https://github.com/Arraying/Arraybot/wiki/
 | **Syntax** | `//unmute <user>` |
 | **Aliases** | None |
 | **Permission** | Kick Members (Default, [Can be customized](https://github.com/Arraying/Arraybot/wiki/mutesettings)) |
+| **Related Pages** | [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute), [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute), [Mutesettings](https://github.com/Wiildanimal/Arraybot/wiki/mutesettings), [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
