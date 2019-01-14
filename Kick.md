@@ -24,8 +24,3 @@ This is the member whom to kick. This command supports a Discord mention (@User#
 You can also specify a reason for kicking people. Doing `//kick @IMDb Smelly` would produce the following:
 
 ![Example](http://image.prntscr.com/image/a185d7b95bd8498b87db3877f0a7fb35.png) 
-
-## Punishment ID
-
-
-Like other moderation commands, Kick will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
