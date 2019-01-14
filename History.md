@@ -1,6 +1,6 @@
 # Overview 
 
-History is used to find a list of punishment IDs for a specific user. These IDs can then be individually looked up using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
+History is used to find a list of [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) for a specific user. These IDs can then be individually looked up using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
 
 | Command Info | History |
 | --- | --- |
