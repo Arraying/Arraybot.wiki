@@ -7,6 +7,7 @@ This command is used to customize the [Mute](https://github.com/Arraying/Arraybo
 | **Syntax** | `//mutesettings <role\|permission> [new role\|new permission]` |
 | **Aliases** |  `//ms` |
 | **Permission** | Manage Server |
+| **Related Pages** | [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute), [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute), [Unmute](https://github.com/Wiildanimal/Arraybot/wiki/unmute), [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
