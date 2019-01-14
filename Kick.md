@@ -1,6 +1,6 @@
 # Overview
 
-With this command, you can kick users. You can also optionally specify a reason.
+With this command, you can kick users. You can also optionally specify a reason. This command generates a [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) when used.
 
 | Command Info | Kick |
 | --- | --- |
