@@ -7,6 +7,7 @@ With this command, you can kick users. You can also optionally specify a reason.
 | **Syntax** | `//kick <user> [reason]` |
 | **Aliases** | None |
 | **Permission** | Kick Members |
+| **Related Pages** | [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
