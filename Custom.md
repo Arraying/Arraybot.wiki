@@ -28,6 +28,8 @@ Custom commands are an extremely powerful tool that allow you to create your own
 * [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue)
 * [List](https://github.com/Arraying/Arraybot/wiki/Custom#list)
 
+***
+
 ### No Arguments
 
 Providing no arguments (Just `//custom`) displays info about the command with a list of subcommands.
