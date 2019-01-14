@@ -1,6 +1,6 @@
 # Overview
 
-This command mutes a user by assigning them a role. This role and the permissions required for this command can be customized in [MuteSettings](https://github.com/Arraying/Arraybot/wiki/mutesettings). If you are having trouble getting Mute to work, [see here](https://github.com/Arraying/Arraybot/wiki/mutesettings#further-help).
+This command mutes a user by assigning them a role. This role and the permissions required for this command can be customized in [MuteSettings](https://github.com/Arraying/Arraybot/wiki/mutesettings). If you are having trouble getting Mute to work, [see here](https://github.com/Arraying/Arraybot/wiki/mutesettings#further-help). This command generates a [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) when used.
 
 | Command Info | Mute |
 | --- | --- |
@@ -28,7 +28,3 @@ A reason for the mute can be included. This is optional.
 Eg. `//mute 228537642583588864 Spam` would produce:
 
 ![Example](https://i.imgur.com/f58ma33.png)
-
-## Punishment ID
-
-Like other moderation commands, Mute will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
