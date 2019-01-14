@@ -46,7 +46,7 @@ Under 'Compatibility' there are letters corresponding to different commands that
 Code | Command
 --- | ---
 E | Equals syntax [Custom Commands](https://github.com/Arraying/Arraybot/wiki/Custom)
-S | Startswith syntax [custom Commands](https://github.com/Arraying/Arraybot/wiki/Custom)
+S | Startswith syntax [Custom Commands](https://github.com/Arraying/Arraybot/wiki/Custom)
 F | [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messages
 A | [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) join/leave messages
 P | [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix)
