@@ -1,6 +1,6 @@
 # Overview
 
-This command will give information on a punishment ID.
+This command will give information on a [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs).
 
 | Command Info | Lookup |
 | --- | --- |
@@ -13,10 +13,6 @@ This command will give information on a punishment ID.
 
 # Usage
 
-The command requires a Punishment ID to lookup.
+The command requires a [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) to lookup.
 
 ![Example](https://i.imgur.com/Q1oUNmC.png)
-
-## Punishment IDs
-
-Punishment IDs are given when a user performs a moderation command. In the above screenshot, the Punishment ID is '2' (`Case: 2`). Punishment IDs can also be found with [History](https://github.com/Wiildanimal/Arraybot/wiki/History), which lists all IDs or a specific user.
