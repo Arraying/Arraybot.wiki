@@ -1,6 +1,6 @@
 # Overview
 
-This command manages automatic role giving. If autorole is enabled, a user will receive the specified role as they join the guild. Depending on the amount of arguments given.
+This command manages automatic role giving. When enabled, autorole assigns a user a role as they join the server.
 
 | Command Info | Autorole |
 | --- | --- |
@@ -19,23 +19,31 @@ This command manages automatic role giving. If autorole is enabled, a user will 
 * [Show](https://github.com/Arraying/Arraybot/wiki/Autorole#show)
 * [Set](https://github.com/Arraying/Arraybot/wiki/Autorole#set)
 
+***
+
 ### No Arguments
 
-Providing no arguments (Just `//autorole`) displays info about the command, as shown:
+Providing no arguments (`//autorole`) displays info about the command, as shown:
 
 ![Example](https://i.imgur.com/AH4PzQk.png)
 
+***
+
 ### Toggle
+
+**Syntax:** `//autorole toggle`
 
 This toggles the autorole on or off. `//autorole toggle` could produce either of the following:
 
-![Example](https://i.imgur.com/LiLYrjk.png)
+![Example](https://i.imgur.com/Jg50JNm.png)
 
-![Example](https://i.imgur.com/nOH3UM1.png)
+***
 
 ### Show
 
-This shows the role currently assigned for autorole. Using `//autorole show` would produce:
+**Syntax:** `//autorole show`
+
+This shows the currently assigned role. Using `//autorole show` would produce:
 
 ![Example](https://i.imgur.com/kUj5akX.png)
 
@@ -45,18 +53,27 @@ If no role is assigned, or:
 
 If an autorole is assigned.
 
+
+***
+
 ### Set
 
-This sets the role used for autorole. For this you will need the Role ID, which can be found using [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id). Using `//autorole set [role id]` would produce something like the following:
+**Syntax:** `//autorole set <Role Name|Role Mention|Role ID>`
 
-![Example](https://i.imgur.com/6wxR508.png)
+This sets the role used for autorole. This subcommand supports a the role's name, a role mention (@RoleName) or a Role ID to select the role, as shown:
+
+![Example](https://i.imgur.com/DGj01kj.png)
+
+Role ID's can be found using [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id).
+
+***
 
 ## Further Help
 
 Can't get autorole to work? Here are a few things to check.
 
 * Autorole is enabled (`//autorole toggle`).
-* The role is set to a valid role ID. IDs can be found with the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
+* The set role is a valid role. Try setting it to the desired role again.
 * Arraybot has the permission to give roles in your server.
 * Arraybot's highest role (in Server Settings > Roles) is higher than the role he is trying to give with Autorole.
 
