@@ -7,6 +7,7 @@ This command is used to temporarily ban a target user for a set amount of time.
 | **Syntax** | `//tempban <user> <duration> [reason]` |
 | **Aliases** | None |
 | **Permission** | Ban Members |
+| **Related Pages** | [Ban](https://github.com/Wiildanimal/Arraybot/wiki/ban), [Unban](https://github.com/Wiildanimal/Arraybot/wiki/unban), [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
