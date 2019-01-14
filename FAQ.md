@@ -1,5 +1,5 @@
-## This page is outdated and no longer being updated. If you are having trouble, read through the command's page or [join the support server](http://guild.arraybot.xyz/).
-
+> # This page is outdated and no longer being updated.
+> <sup>**[Join the Support Server](http://guild.arraybot.xyz/)**</sup>
 
 # Frequently Asked Questions
 
