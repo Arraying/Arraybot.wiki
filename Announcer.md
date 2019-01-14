@@ -7,6 +7,7 @@ The announcer command is used to manage Join and Leave messages. Join and Leave 
 | **Syntax** | `//announcer <join\|leave> <toggle\|channel\|message> [new channel\|new message]` |
 | **Aliases** | None |
 | **Permission** | Manage Server |
+| **Related Pages** | [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
