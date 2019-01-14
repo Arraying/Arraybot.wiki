@@ -21,11 +21,7 @@ The command requires a number of messages to clear. This can be any number betwe
 
 ## Parameters
 
-If you want to clear messages from only certain members or bots. You can use parameters. The format for using parameters are `//clear <countvalue> [--parameter] [paramvalue]`. Some parameters don't require a value and you can use multiple parameters in a command.
-
-<> - Required.
-
-[] - Optional .
+Paramaters can be used to only clear messages from bots or certain members. The syntax for using parameters are `//clear <countvalue> [--parameter] [paramvalue]`. Some parameters don't require a value and you can use multiple parameters in a command.
 
 ### --user
 
@@ -37,7 +33,7 @@ This will clear messages from a certain member **within** the count value. Doing
 
 ### --userid
 
-This is the same as the `--user` parameter but using the user id instead of mentioning them. You can get the user id by using the [id](https://github.com/Wiildanimal/Arraybot/wiki/Id) command. Doing `//clear 4 --userid 175851085456474113` would produce the following:
+This is the same as the `--user` parameter but using the user ID instead of mentioning them. You can get the user ID by using the [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id) command. Doing `//clear 4 --userid 175851085456474113` would produce the following:
 
 ![Example](https://i.imgur.com/Uko9IOF.png)
 
