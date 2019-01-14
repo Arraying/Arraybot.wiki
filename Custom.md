@@ -7,7 +7,7 @@ Custom commands are an extremely powerful tool that allow you to create your own
 
 | Command Info | Custom |
 | --- | --- |
-| **Syntax** | `//custom <create\|delete\|info\|settype\|setsyntax\|...>` |
+| **Syntax** | `//custom <create\|delete\|info\|settype\|setsyntax\|[...]>` |
 | **Aliases** | `//customcommand`, `//customcommands`, `//cc` |
 | **Permission** | Manage Server |
 
