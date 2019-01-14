@@ -7,6 +7,7 @@ Softban bans a user, clears all of their messages from the past 24 hours and the
 | **Syntax** | `//softban <user> [reason]` |
 | **Aliases** | None |
 | **Permission** | Ban Members |
+| **Related Pages** | [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
