@@ -15,3 +15,7 @@ This command shows detailed information about Arraybot's Patreon premium service
 Doing `//premium` would produce the following:
 
 ![Image](https://i.imgur.com/QGtwpyq.png)
+
+***
+
+If you wish to support Arraybot with this service, you can do so [here](https://www.patreon.com/arraying) :)
