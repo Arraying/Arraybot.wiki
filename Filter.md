@@ -15,31 +15,47 @@ This command is used to manage Arraybot's chat filter system.
 
 # Usage
 
+**Sub Command Contents**
+
+***
+
+### No Arguments
+
+Providing no arguments (`//filter`) displays info about the command with a list of subcommands.
+
+![Example](https://i.imgur.com/63BDfVz.png)
+
+***
+
 ### Toggle
 
-This simply enables or disables the filtering.
+**Syntax:** `//filter toggle`
 
-Eg. `//filter toggle` would produce:
+This enables or disables the filter, as shown.
 
-![Example](https://vgy.me/JuSgfd.png)
+![Example](https://i.imgur.com/rqa9GtJ.png)
 
-or
+***
 
-![Example](https://vgy.me/ifoqQt.png)
+### Message
 
-### Silent
+**Syntax:** `//filter message [message]`
 
-This will enable or disable messages when a message is deleted for containing a filtered phrase.
+This is used to set or view the message sent when a message is deleted by the filter. This message can be toggled on or off with the [Silent](https://github.com/Arraying/Arraybot/wiki/Filter/#silent) sub command.
 
-Eg. `//filter silent` would produce:
+To view the filter message, provide no arguments with the message subcommand. Eg. `//filter message` would produce:
 
-![Example](https://vgy.me/iqarv2.png)
+![Example](https://i.imgur.com/ER7LcE6.png)
 
-or
+To set the message, provide the desired message after the subcommand. Eg. `//filter message Your message was deleted because it contained a filtered phrase.` would produce:
 
-![Example](https://vgy.me/crNfT1.png)
+![Example](https://i.imgur.com/6buJudk.png)
+
+***
 
 ### Add
+
+**Syntax:** `//filter add <phrase>`
 
 This will add a phrase to the filter list.
 
@@ -47,7 +63,11 @@ Eg. `//filter add Test` would produce:
 
 ![Example](https://i.imgur.com/ABsS8qZ.png)
 
+***
+
 ### Remove
+
+**Syntax:** `//filter remove <phrase>`
 
 This will remove a phrase from the filter list.
 
@@ -55,18 +75,56 @@ Eg. `//filter remove Test` would produce:
 
 ![Example](https://i.imgur.com/N0Bx9h9.png)
 
-### Message
+***
 
-This will set the message that responds when a message is deleted for containing a filtered phrase.
+### Silent
 
-Eg. `//filter message Your message was deleted because it contained a filtered phrase.` would produce:
+**Syntax:** `//filter silent`
 
-![Example](https://vgy.me/VTJCCi.png)
+This enables or disables the filter messages that are sent when a message is deleted by the filter. This message can be set with the [Message](https://github.com/Arraying/Arraybot/wiki/Filter/#message) sub command.
+
+The command toggles the messages on or off, as shown
+
+![Example](https://i.imgur.com/aYtKWac.png)
+
+***
+
+### Regex
+
+No documentation
+
+***
 
 ### List
 
-This will show a list of the filtered phrases.
+**Syntax:** `//filter list [page number]`
+
+This will show a list of the filtered phrases. A page number can also be provided.
 
 Eg. `//filter list` would produce something like:
 
-![Example](https://vgy.me/qnosJT.png)
+![Example](https://i.imgur.com/Hk4wga0.png)
+
+***
+
+### Bypassadd
+
+No documentation
+
+***
+
+### Bypassremove
+
+No documentation
+
+***
+
+### Bypassinfo
+
+No documentation
+
+***
+
+### Bypasslist
+
+No documentation
