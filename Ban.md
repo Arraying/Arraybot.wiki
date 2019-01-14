@@ -7,6 +7,7 @@ This command is used to ban people from the guild. You can also optionally speci
 | **Syntax** | `//ban <user> [reason]` |
 | **Aliases** | None |
 | **Permission** | Ban Members |
+| **Related Pages** | [Tempban](https://github.com/Wiildanimal/Arraybot/wiki/tempban), [Unban](https://github.com/Wiildanimal/Arraybot/wiki/unban) |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
