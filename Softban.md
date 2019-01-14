@@ -1,6 +1,6 @@
 # Overview 
 
-Softban bans a user, clears all of their messages from the past 24 hours and then unbans them.
+Softban bans a user, clears all of their messages from the past 24 hours and then unbans them. This command generates a [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) when used.
 
 | Command Info | Softban |
 | --- | --- |
