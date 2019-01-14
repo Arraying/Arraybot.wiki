@@ -17,18 +17,18 @@ This command is used to manage Arraybot's chat filter system.
 
 **Sub Command Contents**
 
-* [No Arguments](https://github.com/Arraying/Arraybot/wiki/Filter#no-arguments)
-* [Toggle](https://github.com/Arraying/Arraybot/wiki/Filter#toggle)
-* [Message](https://github.com/Arraying/Arraybot/wiki/Filter#message)
-* [Add](https://github.com/Arraying/Arraybot/wiki/Filter#add)
-* [Remove](https://github.com/Arraying/Arraybot/wiki/Filter#remove)
-* [Silent](https://github.com/Arraying/Arraybot/wiki/Filter#silent)
-* [Regex](https://github.com/Arraying/Arraybot/wiki/Filter#regex)
-* [List](https://github.com/Arraying/Arraybot/wiki/Filter#list)
-* [Bypassadd](https://github.com/Arraying/Arraybot/wiki/Filter#bypassadd)
-* [Bypassremove](https://github.com/Arraying/Arraybot/wiki/Filter#bypassremove)
-* [Bypassinfo](https://github.com/Arraying/Arraybot/wiki/Filter#bypassinfo)
-* [Bypasslist](https://github.com/Arraying/Arraybot/wiki/Filter#bypassinfo)
+- [x]  [No Arguments](https://github.com/Arraying/Arraybot/wiki/Filter#no-arguments)
+- [x]  [Toggle](https://github.com/Arraying/Arraybot/wiki/Filter#toggle)
+- [x]  [Message](https://github.com/Arraying/Arraybot/wiki/Filter#message)
+- [x]  [Add](https://github.com/Arraying/Arraybot/wiki/Filter#add)
+- [x]  [Remove](https://github.com/Arraying/Arraybot/wiki/Filter#remove)
+- [x]  [Silent](https://github.com/Arraying/Arraybot/wiki/Filter#silent)
+- [ ]  [Regex](https://github.com/Arraying/Arraybot/wiki/Filter#regex)
+- [x]  [List](https://github.com/Arraying/Arraybot/wiki/Filter#list)
+- [ ]  [Bypassadd](https://github.com/Arraying/Arraybot/wiki/Filter#bypassadd)
+- [ ]  [Bypassremove](https://github.com/Arraying/Arraybot/wiki/Filter#bypassremove)
+- [ ]  [Bypassinfo](https://github.com/Arraying/Arraybot/wiki/Filter#bypassinfo)
+- [ ]  [Bypasslist](https://github.com/Arraying/Arraybot/wiki/Filter#bypassinfo)
 
 ***
 
