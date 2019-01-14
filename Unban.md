@@ -7,6 +7,7 @@ This command revokes bans that are in place on users.
 | **Syntax** | `//unban <user>` |
 | **Aliases** | None |
 | **Permission** | Ban Members. |
+| **Related Pages** | [Ban](https://github.com/Wiildanimal/Arraybot/wiki/ban), [Tempban](https://github.com/Wiildanimal/Arraybot/wiki/tempban), [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
 
 <sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
