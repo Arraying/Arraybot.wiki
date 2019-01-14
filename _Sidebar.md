@@ -59,3 +59,4 @@
 * [Wiki Help](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)
 * [Version History](https://github.com/Arraying/Arraybot/wiki/Version-History)
 * [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) (WIP)
+* [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) (WIP)
