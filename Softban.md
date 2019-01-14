@@ -1,6 +1,6 @@
 # Overview 
 
-Softban kicks a user, clears all of their messages from the past 24 hours and then unbans them.
+Softban bans a user, clears all of their messages from the past 24 hours and then unbans them.
 
 | Command Info | Softban |
 | --- | --- |
