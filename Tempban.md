@@ -1,6 +1,6 @@
 # Overview
 
-This command is used to temporarily ban a target user for a set amount of time.
+This command is used to temporarily ban a target user for a set amount of time. This command generates a [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) when used.
 
 | Command Info | Tempban |
 | --- | --- |
@@ -22,8 +22,3 @@ Eg. `//tempban @User 60` would produce:
 and then, after 60 seconds:
 
 ![Example](https://i.imgur.com/nMFiWLa.png)
-
-## Punishment IDs
-
-
-Like other moderation commands, Tempban will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
