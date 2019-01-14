@@ -1,6 +1,6 @@
 # Overview
 
-This command is used to ban people from the guild. You can also optionally specify a reason.
+This command is used to ban people from the guild. You can also optionally specify a reason. This command generates a [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) when used.
 
 | Command Info | Ban |
 | --- | --- |
@@ -24,8 +24,3 @@ This is the member whom to ban. This command supports a Discord mention (@User#0
 You can also specify a reason for banning people. Doing `//ban @User Uninteresting name.` would produce produce the following:
 
 ![Example](https://i.imgur.com/B97Hlvy.png)
-
-## Punishment ID
-
-
-Like other moderation commands, Ban will generate a 'Punishment ID' that can be viewed using [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup).
