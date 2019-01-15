@@ -4,7 +4,7 @@ This command clears the amount of messages you inputted. Usually followed by a '
 
 | Command Info | Clear |
 | --- | --- |
-| **Syntax** | `//clear` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//clear` |
 | **Aliases** | `//purge`, `//pwn` |
 | **Permission** | Manage Messages |
 
