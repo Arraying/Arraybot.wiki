@@ -15,16 +15,18 @@
 ## Commands
 
 ### **Utilities**
- * [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id)
  * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
  * [Commands](https://github.com/Wiildanimal/Arraybot/wiki/Commands)
  * [Convert](https://github.com/Arraying/Arraybot/wiki/Convert)
+ * [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id)
+
 ### **Info**
  * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
  * [Invite](https://github.com/Wiildanimal/Arraybot/wiki/Invite)
  * [Ping](https://github.com/Wiildanimal/Arraybot/wiki/Ping)
  * [Premium](https://github.com/Wiildanimal/Arraybot/wiki/Premium)
  * [Stats](https://github.com/Wiildanimal/Arraybot/wiki/Stats)
+
 ### **Moderation**
  * [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute)
    * [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute)
@@ -37,26 +39,28 @@
  * [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban)
  * [History](https://github.com/Wiildanimal/Arraybot/wiki/History)
  * [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup)
+
 ### **Fun**
  * [8ball](https://github.com/Wiildanimal/Arraybot/wiki/8ball)
  * [Cat](https://github.com/Wiildanimal/Arraybot/wiki/Cat)
  * [Dog](https://github.com/Wiildanimal/Arraybot/wiki/Dog)
  * [Urban](https://github.com/Wiildanimal/Arraybot/wiki/Urban)
+
 ### **Customisation**
+ * [Announcements](https://github.com/Wiildanimal/Arraybot/wiki/Announcements)
  * [Announcer](https://github.com/Wiildanimal/Arraybot/wiki/Announcer)
  * [Autorole](https://github.com/Wiildanimal/Arraybot/wiki/Autorole)
  * [Custom](https://github.com/Wiildanimal/Arraybot/wiki/Custom) (WIP)
  * [Filter](https://github.com/Wiildanimal/Arraybot/wiki/Filter) (WIP)
- * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
- * [Announcements](https://github.com/Wiildanimal/Arraybot/wiki/Announcements)
  * [Language](https://github.com/Wiildanimal/Arraybot/wiki/Language)
  * [Modlogs](https://github.com/Wiildanimal/Arraybot/wiki/Modlogs)
+ * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
 
 ***
 
 ## Other Pages
 
-* [Wiki Help](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)
-* [Version History](https://github.com/Arraying/Arraybot/wiki/Version-History)
 * [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) (WIP)
 * [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) (WIP)
+* [Version History](https://github.com/Arraying/Arraybot/wiki/Version-History)
+* [Wiki Help](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)
