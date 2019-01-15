@@ -21,11 +21,15 @@ Announcements are custom messages that send in a specific channel one after an o
 * [Info](https://github.com/Arraying/Arraybot/wiki/Announcements#info)
 * [List](https://github.com/Arraying/Arraybot/wiki/Announcements#list)
 
+***
+
 ### No Arguments
 
 Providing no arguments (Just `//announcements`) displays info about the command.
 
 ![Example](https://i.imgur.com/632sggS.png)
+
+***
 
 ### Toggle
 
@@ -39,6 +43,8 @@ or
 
 ![Example](https://i.imgur.com/U59AX72.png)
 
+***
+
 ### Channel
 
 This is used to set the channel that Announcements are sent to. The command supports a '#channelname' or a channel ID to select the channel.
@@ -50,6 +56,8 @@ Eg. `//announcements channel #announcements` or `//announcements channel 4755653
 Providing no arguments (Just `//announcements channel`) shows the currently set channel.
 
 ![Example](https://i.imgur.com/QdNvLVl.png)
+
+***
 
 ### Interval
 
@@ -63,6 +71,8 @@ Providing no arguments (Just `//announcements interval`) shows the currently set
 
 ![Example](https://i.imgur.com/vHIgMJr.png)
 
+***
+
 ### Add
 
 This adds a message to the list of announcements. The message must be provided.
@@ -70,6 +80,8 @@ This adds a message to the list of announcements. The message must be provided.
 Eg. `//announcements add Test` would produce
 
 ![Example](https://i.imgur.com/A7qdXj9.png)
+
+***
 
 ### Delete
 
@@ -79,6 +91,8 @@ Eg. `//announcements delete 1` would produce:
 
 ![Example](https://i.imgur.com/4ylD98S.png)
 
+***
+
 ### Info
 
 This displays the message of an announcement. You must provide the Announcement ID.
@@ -86,6 +100,8 @@ This displays the message of an announcement. You must provide the Announcement 
 Eg. `//announcements info 3` would produce:
 
 ![Example](https://i.imgur.com/TaTzU9H.png)
+
+***
 
 ### List
 
