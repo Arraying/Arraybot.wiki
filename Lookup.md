@@ -4,7 +4,7 @@ This command will give information on a [Punishment ID](https://github.com/Array
 
 | Command Info | Lookup |
 | --- | --- |
-| **Syntax** | `//lookup <punishment ID>` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//lookup <punishment ID>` |
 | **Aliases** | None |
 | **Permission** | Kick Members |
 | **Related Pages** | [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
