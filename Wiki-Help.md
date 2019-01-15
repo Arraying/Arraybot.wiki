@@ -2,7 +2,7 @@
 
 # Overview
 
-> Here will be a brief description of the command as well as any useful info.
+> Here will be a brief description of what the command does as well as any useful info.
 
 | Command Info | Commands |
 | --- | --- |
@@ -12,7 +12,7 @@
 
 > The table above is for details about the command, this one is for the 'Commands' command.
 
-> 'Syntax' is how you enter the command into Discord, first the `//` is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show the required subcommands that the command has, for example, `//commands list` is a subcommand of `//commands`. Items in square brackets ([]) show optional extra information that you can provide, based on the subcommand, for example, `//commands list 3` would show page 3 of the commands list.
+> 'Syntax' is how you enter the command into Discord, first the `//` is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as the command's subcommands, for example, `//commands list` is a subcommand of `//commands`. Items in square brackets ([]) show optional extra information that you can provide, based on the subcommand, for example, `//commands list 3` would show page 3 of the commands list.
 
 > 'Aliases' are alternative syntaxes to use, for example, instead of typing out `//commands`, you can use the alias `//c` for the same result.
 
@@ -20,11 +20,13 @@
 
 # Usage
 
-> This section shows the command in action. Basic commands will just have an example with a picture but more complex commands will go more in-depth in this section.
+> This section shows instructions on using the command as well as examples of the command in action.
+
+> Pages for more complicated commands, such as [Custom](https://github.com/Arraying/Arraybot/wiki/Custom) and [Filter](https://github.com/Arraying/Arraybot/wiki/Filter), where are there are many subcommands will have a table of contents for the subcommands as well as line breaks between the subcommands.
 
 ### Sub Command
 
-> Under these headings you will find info about the usage of sub commands. For example, the 'Commands' command has the syntax `//commands <list\|info\|enable\|disable> [page number\|command name]`, and so will have info on the subcommands 'List', 'Info', 'Enable' and 'Disable'. Some pages will also have a heading for 'No Arguments', which is when the command is used without a subcommand (Eg. just `//commands`).
+> Under these headings you will find info about the usage of sub commands. For example, the 'Commands' command has the syntax `//commands <list|info|enable|disable> [page number|command name]`, and so will have info on the subcommands 'List', 'Info', 'Enable' and 'Disable'. Some pages will also have a heading for 'No Arguments', which is when the command is used without a subcommand (Eg. just `//commands`).
 
 ***
 
