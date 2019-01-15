@@ -4,7 +4,7 @@ This command asks the magic 8-Ball a question (works best with yes/no questions)
 
 | Command Info | 8ball |
 | --- | --- |
-| **Syntax** | `//8ball <question>` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//8ball <question>` |
 | **Aliases** | `//8ball`, `//magiceightball`, `//magic8ball` |
 | **Permission** | Send Messages |
 
