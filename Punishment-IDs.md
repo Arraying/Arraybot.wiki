@@ -1,6 +1,3 @@
-> # This page is a work in progress
-> <sup>**[Join the Support Server](http://guild.arraybot.xyz/)**</sup>
-
 Punishment IDs are used to document the details of punishments executed through Arraybot. A Punishment ID is generated whenever [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute), [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute), [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick), [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), [Tempban](https://github.com/Wiildanimal/Arraybot/wiki/tempban) or [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban) are used.
 
 These IDs can be found either from the [Modlog](https://github.com/Wiildanimal/Arraybot/wiki/Modlogs) generated when the punishment is executed, or with the [History](https://github.com/Wiildanimal/Arraybot/wiki/History) command, which lists all of the Punishment IDs for a chosen user. Punishment IDs cannot be found with the [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id) command.
