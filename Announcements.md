@@ -4,7 +4,7 @@ Announcements are custom messages that send in a specific channel one after an o
 
 | Command Info | Announcements |
 | --- | --- |
-| **Syntax** | `//announcements <toggle\|channel\|interval\|add\|delete\|info\|list>` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//announcements <toggle\|channel\|interval\|add\|delete\|info\|list>` |
 | **Aliases** | `//announcement` |
 | **Permission** | Manage Server |
 
