@@ -61,6 +61,6 @@
 ## Other Pages
 
 * [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) (WIP)
-* [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) (WIP)
+* [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs)
 * [Version History](https://github.com/Arraying/Arraybot/wiki/Version-History)
 * [Wiki Help](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)
