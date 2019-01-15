@@ -4,7 +4,7 @@ This command is used to customize the [Mute](https://github.com/Arraying/Arraybo
 
 | Command Info | MuteSettings |
 | --- | --- |
-| **Syntax** | `//mutesettings <role\|permission> [new role\|new permission]` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//mutesettings <role\|permission> [new role\|new permission]` |
 | **Aliases** |  `//ms` |
 | **Permission** | Manage Server |
 | **Related Pages** | [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute), [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute), [Unmute](https://github.com/Wiildanimal/Arraybot/wiki/unmute), [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
