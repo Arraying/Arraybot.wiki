@@ -4,7 +4,7 @@ This command is used to set the channel that moderation logs are sent to. Modlog
 
 | Command Info | Modlogs |
 | --- | --- |
-| **Syntax** | `//modlogs [new channel]` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//modlogs [new channel]` |
 | **Aliases** | `//moderatorlogs`, `//modchannel`, `//modchan` |
 | **Permission** | Manage Server |
 
