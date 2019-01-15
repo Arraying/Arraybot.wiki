@@ -4,7 +4,7 @@ This command mutes a user by assigning them a role. This role and the permission
 
 | Command Info | Mute |
 | --- | --- |
-| **Syntax** | `//mute <user> [reason]` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//mute <user> [reason]` |
 | **Aliases** | None |
 | **Permission** | Kick Members (Default, [Can be changed](https://github.com/Arraying/Arraybot/wiki/mutesettings)) |
 | **Related Pages** | [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute), [Unmute](https://github.com/Wiildanimal/Arraybot/wiki/unmute), [Mutesettings](https://github.com/Wiildanimal/Arraybot/wiki/mutesettings), [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
