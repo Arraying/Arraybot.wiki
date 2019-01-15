@@ -4,7 +4,7 @@ This command provides information about Arraybot's commands as well as functiona
 
 | Command Info | Commands |
 | --- | --- |
-| **Syntax** | `//commands <list\|info\|enable\|disable> [page number\|command name]` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//commands <list\|info\|enable\|disable> [page number\|command name]` |
 | **Aliases** | `//commandlist`, `//c` |
 | **Permission** | Send Messages |
 
