@@ -4,7 +4,7 @@ This command is used to temporarily ban a target user for a set amount of time. 
 
 | Command Info | Tempban |
 | --- | --- |
-| **Syntax** | `//tempban <user> <duration> [reason]` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//tempban <user> <duration> [reason]` |
 | **Aliases** | None |
 | **Permission** | Ban Members |
 | **Related Pages** | [Ban](https://github.com/Wiildanimal/Arraybot/wiki/ban), [Unban](https://github.com/Wiildanimal/Arraybot/wiki/unban), [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
