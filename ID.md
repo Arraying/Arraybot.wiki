@@ -8,8 +8,6 @@ This command shows the ID of all the entities with the given name. These entitie
 | **<abbr title="Alternative syntaxes to use, for example, instead of typing out //commands, you can use the alias //c for the same result.">Aliases</abbr>** | None |
 | **<abbr title="The Discord permission that you require to use this command.">Permission</abbr>** | Send Messages |
 
-<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
-
 # Usage
 
 The command requires an enitity name. The entity can be a user, a role or a channel. The ID is the long number shown after the name. Doing `//id Alecadabra` would produce the following: 
