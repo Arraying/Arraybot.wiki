@@ -7,7 +7,7 @@ Custom commands are an extremely powerful tool that allow you to create your own
 
 | Command Info | Custom |
 | --- | --- |
-| **Syntax** | `//custom <create\|delete\|info\|settype\|setsyntax\|[...]>` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//custom <create\|delete\|info\|settype\|setsyntax\|[...]>` |
 | **Aliases** | `//customcommand`, `//customcommands`, `//cc` |
 | **Permission** | Manage Server |
 | **Related Pages** | [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) |
