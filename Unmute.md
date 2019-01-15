@@ -4,7 +4,7 @@ This command undoes a previous [Mute](https://github.com/Arraying/Arraybot/wiki/
 
 | Command Info | Unmute |
 | --- | --- |
-| **Syntax** | `//unmute <user>` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//unmute <user>` |
 | **Aliases** | None |
 | **Permission** | Kick Members (Default, [Can be customized](https://github.com/Arraying/Arraybot/wiki/mutesettings)) |
 | **Related Pages** | [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute), [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute), [Mutesettings](https://github.com/Wiildanimal/Arraybot/wiki/mutesettings), [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) |
