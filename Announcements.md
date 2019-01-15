@@ -8,7 +8,7 @@ Announcements are custom messages that send in a specific channel one after an o
 | **Aliases** | `//announcement` |
 | **Permission** | Manage Server |
 
-<sup>[Don't Understand this table?]()</sup>
+<sup>[Don't Understand this table?](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)</sup>
 
 # Usage
 
