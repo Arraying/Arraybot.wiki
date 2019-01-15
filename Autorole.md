@@ -4,7 +4,7 @@ This command manages automatic role giving. When enabled, autorole assigns a use
 
 | Command Info | Autorole |
 | --- | --- |
-| **Syntax** | `//autorole <toggle\|show\|set> [role ID]` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//autorole <toggle\|show\|set> [role ID]` |
 | **Aliases** | `//ar` |
 | **Permission** | Manage Server |
 
