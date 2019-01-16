@@ -1,4 +1,4 @@
-Punishment IDs are used to document the details of punishments executed through Arraybot. A Punishment ID is generated whenever [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute), [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute), [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick), [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), [Tempban](https://github.com/Wiildanimal/Arraybot/wiki/tempban) or [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban) are used.
+Punishment IDs are used to document the details of punishments executed through Arraybot. One is generated whenever [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute), [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute), [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick), [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban), [Tempban](https://github.com/Wiildanimal/Arraybot/wiki/tempban) or [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban) are used.
 
 Punishment IDs are specific to a server. They are created sequentially starting from 1.
 
