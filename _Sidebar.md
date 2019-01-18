@@ -1,6 +1,6 @@
 [
 <img src="https://i.imgur.com/Q8e9V1s.png" alt="Home"
-	width="400" height="50" />
+	width="400" height="75" />
 ](https://github.com/Wiildanimal/Arraybot/wiki)
 
 ### [Invite Arraybot](http://invite.arraybot.xyz/)
