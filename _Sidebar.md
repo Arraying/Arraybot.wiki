@@ -1,4 +1,4 @@
-## [Home](https://github.com/Wiildanimal/Arraybot/wiki)
+## [![Home](https://i.imgur.com/Q8e9V1s.png)](https://github.com/Wiildanimal/Arraybot/wiki)
 
 ### [Invite Arraybot](http://invite.arraybot.xyz/)
 
