@@ -119,7 +119,7 @@ Eg. `//custom setsyntax example Startswith` would produce:
 
 **Syntax:** `//custom setperm <command name> <Discord Role|Discord Permission>`
 
-This is used to control the users that have access to the custom command. The command can require either a role or a Discord Permission for this.
+This is used to control the users that have access to the custom command. The command can require either a role or a Discord Permission.
 
 To set a role, provide either the name of the role or the Role ID.
 
@@ -132,6 +132,8 @@ To set a permission, provide the Discord Permission, a list can be found [here](
 Eg. `//custom setperm example MANAGE_SERVER` would produce:
 
 ![Example](https://i.imgur.com/lXyyg9Y.png)
+
+If you are getting a "The permission provided it invalid." message here, please join the [support server](http://guild.arraybot.xyz/) for help.
 
 ***
 
