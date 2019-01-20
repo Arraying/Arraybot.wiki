@@ -18,7 +18,7 @@ The command requires a number of messages to clear. This can be any number betwe
 
 ## Parameters
 
-Paramaters can be used to only clear messages from bots or certain members. The syntax for using parameters are `//clear <countvalue> [--parameter] [paramvalue]`. Some parameters don't require a value and you can use multiple parameters in a command.
+Paramaters can be used to only clear messages from bots or certain members. The syntax for using parameters is `//clear <countvalue> [--parameter] [paramvalue]`. Some parameters don't require a value and you can use multiple parameters in a command.
 
 ### --user
 
