@@ -89,7 +89,7 @@ Eg. `//custom info who's` would produce:
 
 Settype determines the type of action that a custom command performs. There are a number of different types, detailed below. 'Message' is active by default.
 
-| Type | Description | Command Value[<sup>\[?\]</sup>](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) |
+| Type | Description | Command Value[<sup><abbr title="Click to go to Setvalue">\[?\]</abbr></sup>](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) |
 | --- | --- | --- |
 | Message | Sends a message to current text channel | Message to send |
 | Privatemessage | Private messages the executing user | Message to send |
@@ -176,7 +176,7 @@ The value of a custom command is the heart of the command. If the command is a m
 
 * **Argument Placeholders**
 
-For Startswith[<sup>\[?\]</sup>](https://github.com/Arraying/Arraybot/wiki/Custom#setsyntax) commands, an argument input is stored when the command is executed. To get this input, we use one of the two argument placeholders in the command value.
+For Startswith[<sup><abbr title="Click to go to Setsyntax">\[?\]</abbr></sup>](https://github.com/Arraying/Arraybot/wiki/Custom#setsyntax) commands, an argument input is stored when the command is executed. To get this input, we use one of the two argument placeholders in the command value.
 
 The most basic one is `{input}`. In the command output, `{input}` is replaced by the arguments that are entered when the command is executed. For example, a Startswith command called 'example' with the value `1 + {input} = 2` would output `1 + 1 = 2` when `//example 1` is executed.
 
