@@ -39,7 +39,9 @@ Providing no arguments (Just `//custom`) displays info about the command with a 
 
 ### Create
 
-**Syntax:** `//custom create <command name>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//custom create <command name>` | `c`
 
 This creates a new custom command. The name for the command must be provided here.
 
@@ -53,7 +55,9 @@ This command would be triggered with `//example`.
 
 ### Delete
 
-**Syntax:** `//custom delete <command name>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//custom delete <command name>` | `d`
 
 This deletes an existing custom command. The name of the command must be provided.
 
@@ -65,7 +69,9 @@ Eg. `//custom delete example` would produce:
 
 ### Info
 
-**Syntax:** `//custom info <commandname>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//custom info <command name>` | `i`
 
 This shows information on a custom command, detailing it's Name, Type, Syntax, Permission, Description and Value.
 
@@ -77,7 +83,9 @@ Eg. `//custom info who's` would produce:
 
 ### Settype
 
-**Syntax:** `//custom settype <command name> <message|privatemessage|addrole|removerole|togglerole|script>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//custom settype <command name> <message\|privatemessage\|addrole\|[...]>` | `st`
 
 Settype determines the type of action that a custom command performs. There are a number of different types, detailed below. 'Message' is active by default.
 
@@ -102,7 +110,9 @@ Eg. `//custom settype example Privatemessage` would produce:
 
 ### Setsyntax
 
-**Syntax:** `//custom setsyntax <command name> <equals|startswith>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//custom setsyntax <command name> <equals\|startswith>` | `ss`
 
 The syntax of a custom command determines if the command accepts arguments. In other words, a command with no arguments is just triggered with `//commandname`, such as the [Cat](https://github.com/Arraying/Arraybot/wiki/Cat) command, while a command that requires arguments is triggered with `//commandname [arguments]`, such as the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
 The two syntaxes are 'Equals' and 'Startswith'. Equals is the default syntax, and uses no arguments. Startswith uses arguments, the command stores all input given after the command name, which can then be placed in the command value with `{input}` or `{argument_n}` (See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more).
@@ -117,7 +127,9 @@ Eg. `//custom setsyntax example Startswith` would produce:
 
 ### Setperm
 
-**Syntax:** `//custom setperm <command name> <Discord Role|Discord Permission>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//custom setperm <command name> <Discord Role\|Discord Permission>` | `sp`
 
 This is used to control the users that have access to the custom command. The command can require either a role or a Discord Permission.
 
@@ -139,7 +151,9 @@ If you are getting a "The permission provided it invalid." message here, please 
 
 ### Setdescription
 
-**Syntax:** `//custom setdescription <command name> <description>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//custom setdescription <command name> <description>` | `sd`
 
 This sets the description that the command shows in `//commands list`, `//commands info`, `//custom info` and `//custom list`.
 
@@ -151,7 +165,9 @@ Eg. `//custom setdescription example Description goes here` would produce:
 
 ### Setvalue
 
-**Syntax:** `//custom setvalue <command name> <value>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//custom setvalue <command name> <value>` | `sv`
 
 The value of a custom command is the heart of the command. If the command is a message type, the value is the message that it will send, if it is a role assigning command, the value is the role ID that the command assigns. But there is more to it than that. [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) also work in command values.
 
@@ -185,7 +201,9 @@ Finally, the `--toid` parameter changes all mentions contained in the input argu
 
 ### List
 
-**Syntax:** `//custom list [page no.]`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//custom list [page no.]` | `l`
 
 This shows a list of all custom commands. A page number can be provided but providing no arguments (Just `//custom list`) shows page one.
 
