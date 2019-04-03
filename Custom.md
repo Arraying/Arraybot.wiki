@@ -218,4 +218,4 @@ Eg. `//custom list` would produce:
 
 Custom commands can be a bit daunting if you haven't done anything like them before
 
-If you need help, either [join the support server](http://guild.arraybot.xyz/), or feel free to add me, the guy who wrote this wiki, on Discord at Alecadabra#0744 and I might be able to talk you through setting one up. I also made a command called [//who's](https://docs.google.com/document/d/1cxlL6qRs51Zlpv2jDS5V9-ynoO5hu0MVmPdgSrynE-Q/edit?usp=sharing) that's fun to try out.
+If you need help, either [join the support server](http://guild.arraybot.xyz/), or feel free to add me, the guy who wrote this wiki on Discord at Alecadabra#0744 and I might be able to talk you through setting one up. I also made a command called [//who's](https://docs.google.com/document/d/1cxlL6qRs51Zlpv2jDS5V9-ynoO5hu0MVmPdgSrynE-Q/edit?usp=sharing) that's fun to try out.
