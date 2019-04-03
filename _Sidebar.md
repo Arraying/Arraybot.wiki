@@ -8,59 +8,60 @@
 
 ## Current Version
 
-### **[5.5.4](https://github.com/Arraying/Arraybot/wiki/Version-History)**
+### **[5.5.4](Version-History)**
 
 ***
 
 ## Commands
 
 ### **Utilities**
- * [Clear](https://github.com/Wiildanimal/Arraybot/wiki/Clear)
- * [Commands](https://github.com/Wiildanimal/Arraybot/wiki/Commands)
- * [Convert](https://github.com/Arraying/Arraybot/wiki/Convert)
- * [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id)
+ * [Clear](Clear)
+ * [Commands](Commands)
+ * [Convert](Convert)
+ * [ID](Id)
 
 ### **Info**
- * [Help](https://github.com/Wiildanimal/Arraybot/wiki/Help)
- * [Invite](https://github.com/Wiildanimal/Arraybot/wiki/Invite)
- * [Ping](https://github.com/Wiildanimal/Arraybot/wiki/Ping)
- * [Premium](https://github.com/Wiildanimal/Arraybot/wiki/Premium)
- * [Stats](https://github.com/Wiildanimal/Arraybot/wiki/Stats)
+ * [Help](Help)
+ * [Invite](Invite)
+ * [Ping](Ping)
+ * [Premium](Premium)
+ * [Stats](Stats)
 
 ### **Moderation**
- * [Mute](https://github.com/Wiildanimal/Arraybot/wiki/mute)
-   * [Tempmute](https://github.com/Wiildanimal/Arraybot/wiki/tempmute)
-   * [Unmute](https://github.com/Wiildanimal/Arraybot/wiki/unmute)
-   * [Mutesettings](https://github.com/Wiildanimal/Arraybot/wiki/mutesettings)
- * [Kick](https://github.com/Wiildanimal/Arraybot/wiki/Kick)
- * [Ban](https://github.com/Wiildanimal/Arraybot/wiki/Ban)
-   * [Tempban](https://github.com/Wiildanimal/Arraybot/wiki/tempban)
-   * [Unban](https://github.com/Wiildanimal/Arraybot/wiki/unban)
- * [Softban](https://github.com/Wiildanimal/Arraybot/wiki/softban)
- * [History](https://github.com/Wiildanimal/Arraybot/wiki/History)
- * [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup)
+ * [Mute](mute)
+   * [Tempmute](tempmute)
+   * [Unmute](unmute)
+   * [Mutesettings](mutesettings)
+ * [Kick](Kick)
+ * [Ban](Ban)
+   * [Tempban](tempban)
+   * [Unban](unban)
+ * [Softban](softban)
+ * [History](History)
+ * [Lookup](Lookup)
 
 ### **Fun**
- * [8ball](https://github.com/Wiildanimal/Arraybot/wiki/8ball)
- * [Cat](https://github.com/Wiildanimal/Arraybot/wiki/Cat)
- * [Dog](https://github.com/Wiildanimal/Arraybot/wiki/Dog)
- * [Urban](https://github.com/Wiildanimal/Arraybot/wiki/Urban)
+ * [8ball](8ball)
+ * [Cat](Cat)
+ * [Dog](Dog)
+ * [Urban](Urban)
 
 ### **Customisation**
- * [Announcements](https://github.com/Wiildanimal/Arraybot/wiki/Announcements)
- * [Announcer](https://github.com/Wiildanimal/Arraybot/wiki/Announcer)
- * [Autorole](https://github.com/Wiildanimal/Arraybot/wiki/Autorole)
- * [Custom](https://github.com/Wiildanimal/Arraybot/wiki/Custom) (WIP)
- * [Filter](https://github.com/Wiildanimal/Arraybot/wiki/Filter) (WIP)
- * [Language](https://github.com/Wiildanimal/Arraybot/wiki/Language)
- * [Modlogs](https://github.com/Wiildanimal/Arraybot/wiki/Modlogs)
- * [Prefix](https://github.com/Wiildanimal/Arraybot/wiki/Prefix)
+ * [Announcements](Announcements)
+ * [Announcer](Announcer)
+ * [Autorole](Autorole)
+ * [Custom](Custom) (WIP)
+ * [Filter](Filter) (WIP)
+ * [Language](Language)
+ * [Modlogs](Modlogs)
+ * [Prefix](Prefix)
 
 ***
 
 ## Other Pages
 
-* [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) (WIP)
-* [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs)
-* [Version History](https://github.com/Arraying/Arraybot/wiki/Version-History)
-* [Wiki Help](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)
+* [Command List](Command-List) (WIP)
+* [Placeholders](Placeholders) (WIP)
+* [Punishment IDs](Punishment-IDs)
+* [Version History](Version-History)
+* [Wiki Help](Wiki-Help)
