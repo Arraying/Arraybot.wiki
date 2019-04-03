@@ -115,7 +115,10 @@ Eg. `//custom settype example Privatemessage` would produce:
 `//custom setsyntax <command name> <equals\|startswith>` | `ss`
 
 The syntax of a custom command determines if the command accepts arguments. In other words, a command with no arguments is just triggered with `//commandname`, such as the [Cat](https://github.com/Arraying/Arraybot/wiki/Cat) command, while a command that requires arguments is triggered with `//commandname [arguments]`, such as the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
-The two syntaxes are 'Equals' and 'Startswith'. Equals is the default syntax, and uses no arguments. Startswith uses arguments, the command stores all input given after the command name, which can then be placed in the command value with `{input}` or `{argument_n}` (See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more).
+
+The two syntaxes are 'Equals' and 'Startswith'. Equals is the default syntax, and uses no arguments, while Startswith uses arguments.
+
+Arguments given with Startswith commands can be accessed in the command value using `{input}` or `{argument_n}` (See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more).
 
 To set the syntax of your custom command, provide the name of the command and the desired syntax.
 
@@ -131,7 +134,7 @@ Eg. `//custom setsyntax example Startswith` would produce:
 --- | ---
 `//custom setperm <command name> <Discord Role\|Discord Permission>` | `sp`
 
-This is used to control the users that have access to the custom command. The command can require either a role or a Discord Permission.
+This is used to control the users that have access to the custom command. A custom command can require either a role or a Discord Permission.
 
 To set a role, provide either the name of the role or the Role ID.
 
@@ -175,7 +178,7 @@ The value of a custom command is the heart of the command. If the command is a m
 
 For Startswith[<sup>\[?\]</sup>](https://github.com/Arraying/Arraybot/wiki/Custom#setsyntax) commands, an argument input is stored when the command is executed. To get this input, we use one of the two argument placeholders in the command value.
 
-The most basic one is {input}. In the command output, {input} is replaced by the arguments that are entered when the command is executed. For example, a Startswith command called 'example' with the value `1 + {input} = 2` would output `1 + 1 = 2` when `//example 1` is executed.
+The most basic one is `{input}`. In the command output, `{input}` is replaced by the arguments that are entered when the command is executed. For example, a Startswith command called 'example' with the value `1 + {input} = 2` would output `1 + 1 = 2` when `//example 1` is executed.
 
 The second type of argument placeholder is for commands with arguments that contain multiple words. For this we use {argument_n}, where 'n' is the argument number. For example, a Startswith command called 'example' with the value `{argument_3} {argument_2} {argument_1}` would output `1 2 3` when `//example 3 2 1` is executed.
 
@@ -213,6 +216,6 @@ Eg. `//custom list` would produce:
 
 ***
 
-For an example of a fun custom command in action, check out '//who's', a command made by the guy who wrote this wiki. Ever wondered if you're cool? Just ask Arraybot `//who's cool` and get the answer you never expected!* [Get the command here](https://docs.google.com/document/d/1cxlL6qRs51Zlpv2jDS5V9-ynoO5hu0MVmPdgSrynE-Q/edit?usp=sharing).
+Custom commands can be a bit daunting if you haven't done anything like them before
 
-<sub>*The guy who wrote this wiki is not accountable for any actions made using this extremely powerful tool. If Arraybot becomes sentient due to the extreme genius of this command immediately unplug your PC and evacuate the area.</sub>
+If you need help, either [join the support server](http://guild.arraybot.xyz/), or feel free to add me, the guy who wrote this wiki, on Discord at Alecadabra#0744 and I might be able to talk you through setting one up. I also made a command called [//who's](https://docs.google.com/document/d/1cxlL6qRs51Zlpv2jDS5V9-ynoO5hu0MVmPdgSrynE-Q/edit?usp=sharing) that's fun to try out.
