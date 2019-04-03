@@ -29,7 +29,9 @@ Providing no arguments (`//autorole`) displays info about the command, as shown:
 
 ### Toggle
 
-**Syntax:** `//autorole toggle`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//autorole toggle` | `t`
 
 This toggles the autorole on or off. `//autorole toggle` could produce either of the following:
 
@@ -39,7 +41,9 @@ This toggles the autorole on or off. `//autorole toggle` could produce either of
 
 ### Show
 
-**Syntax:** `//autorole show`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//autorole show` | None
 
 This shows the currently assigned role. Using `//autorole show` would produce:
 
@@ -51,12 +55,13 @@ If no role is assigned, or:
 
 If an autorole is assigned.
 
-
 ***
 
 ### Set
 
-**Syntax:** `//autorole set <Role Name|Role Mention|Role ID>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//autorole set <Role Name\|Role Mention\|Role ID>` | None
 
 This sets the role used for autorole. This subcommand supports a the role's name, a role mention (@RoleName) or a Role ID to select the role, as shown:
 
