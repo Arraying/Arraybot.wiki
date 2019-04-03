@@ -33,6 +33,10 @@ Providing no arguments (Just `//announcements`) displays info about the command.
 
 ### Toggle
 
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//announcements toggle` | `t`
+
 This is used to enable or disable Announcements.
 
 Eg. `//announcements toggle` would produce:
@@ -46,6 +50,10 @@ or
 ***
 
 ### Channel
+
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//announcements channel <channel mention\|channel ID>` | `c`
 
 This is used to set the channel that Announcements are sent to. The command supports a '#channelname' or a channel ID to select the channel.
 
@@ -61,6 +69,10 @@ Providing no arguments (Just `//announcements channel`) shows the currently set 
 
 ### Interval
 
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//announcements interval <seconds>` | `i`
+
 This sets the time interval in minutes between announcements.
 
 Eg. `//announcements interval 30` would produce:
@@ -75,6 +87,10 @@ Providing no arguments (Just `//announcements interval`) shows the currently set
 
 ### Add
 
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//announcements add <message>` | `a`
+
 This adds a message to the list of announcements. The message must be provided.
 
 Eg. `//announcements add Test` would produce
@@ -84,6 +100,10 @@ Eg. `//announcements add Test` would produce
 ***
 
 ### Delete
+
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//announcements delete <announcement ID>` | `d`
 
 This deletes a message from the list of announcements. The Announcement ID of the target message is required, which can be found with [List](https://github.com/Arraying/Arraybot/wiki/Announcements/#List) and [Info](https://github.com/Arraying/Arraybot/wiki/Announcements/#Info).
 
@@ -95,6 +115,10 @@ Eg. `//announcements delete 1` would produce:
 
 ### Info
 
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//announcements info <announcement ID>` | None
+
 This displays the message of an announcement. You must provide the Announcement ID.
 
 Eg. `//announcements info 3` would produce:
@@ -104,6 +128,10 @@ Eg. `//announcements info 3` would produce:
 ***
 
 ### List
+
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//announcements list` | `l`
 
 This displays a list of all Announcement IDs.
 
