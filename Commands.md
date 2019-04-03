@@ -1,6 +1,6 @@
 # Overview
 
-This command provides information about Arraybot's commands as well as functionality to enable or disable any of these commands.
+This command provides information about Arraybot's commands as well as functionality to enable or disable any of these commands. This is not to be confused with [Custom Commands](https://github.com/Wiildanimal/Arraybot/wiki/Custom)
 
 | Command Info | Commands |
 | --- | --- |
