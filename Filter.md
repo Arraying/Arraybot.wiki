@@ -15,6 +15,8 @@ This command is used to manage Arraybot's chat filter system.
 
 **Sub Command Contents**
 
+#### Ticked things are documented
+
 - [x]  [No Arguments](https://github.com/Arraying/Arraybot/wiki/Filter#no-arguments)
 - [x]  [Toggle](https://github.com/Arraying/Arraybot/wiki/Filter#toggle)
 - [x]  [Message](https://github.com/Arraying/Arraybot/wiki/Filter#message)
