@@ -1,6 +1,6 @@
 # Overview
 
-This command provides information about Arraybot's commands as well as functionality to enable or disable any of these commands. This is not to be confused with [Custom Commands](https://github.com/Wiildanimal/Arraybot/wiki/Custom)
+This command provides information about Arraybot's commands as well as functionality to enable or disable any of these commands. This is not to be confused with [Custom Commands](https://github.com/Wiildanimal/Arraybot/wiki/Custom).
 
 | Command Info | Commands |
 | --- | --- |
@@ -17,13 +17,21 @@ This command provides information about Arraybot's commands as well as functiona
 * [Enable/Disable](https://github.com/Arraying/Arraybot/wiki/Commands#enable--disable)
 * [Custom](https://github.com/Arraying/Arraybot/wiki/Commands#custom)
 
+***
+
 ### No Arguments
 
 Providing no arguments (Just `//commands`) displays info about the command.
 
 ![Example](https://i.imgur.com/TcfoSYm.png)
 
+***
+
 ### List
+
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//commands list [page no.]` | `l`
 
 This displays a list of all of Arraybot's available commands as well as any created custom commands. `//commands list` will show page one of the list or ``//commands list [page no.]` can be used to choose a specific page.
 
@@ -31,7 +39,13 @@ For example, `//commands list 4` would produce:
 
 ![Example](https://i.imgur.com/aFMfWwQ.png)
 
+***
+
 ### Info
+
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//commands info <command name>` | `i`
 
 This is used to find information about a specific command, including it's Name, Aliases, Category, Permission, Description, Syntax and a Help link to the command's wiki page.
 
@@ -39,9 +53,15 @@ Doing `//commands info help` would produce:
 
 ![Example](https://i.imgur.com/tHlu94M.png)
 
+***
+
 ### Enable / Disable
 
-This is used to enable or disable the use of a specific command. The usage is `//commands <enable|disable> <command name>`.
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//commands info <enable\|disable> <command name>` | `e`, `d`
+
+This is used to enable or disable the use of a specific command.
 
 For example, `//commands disable help` would produce:
 
@@ -50,6 +70,8 @@ For example, `//commands disable help` would produce:
 And `//commands enable help` would produce:
 
 ![Example](https://i.imgur.com/G26LShU.png)
+
+***
 
 ### Custom
 
