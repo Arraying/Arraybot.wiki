@@ -50,7 +50,7 @@
  * [Announcements](Announcements)
  * [Announcer](Announcer)
  * [Autorole](Autorole)
- * [Custom](Custom) (WIP)
+ * [Custom](Custom)
  * [Filter](Filter) (WIP)
  * [Language](Language)
  * [Modlogs](Modlogs)
