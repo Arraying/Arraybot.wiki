@@ -24,7 +24,7 @@ Sub Command | <abbr title="How the command is entered into Discord, first the //
 [Info](#info) | `//custom info <name>` | Shows info on a command
 [Settype](#settype) | `//custom settype <name> <type>` | Sets a command's type
 [Setsyntax](#setsyntax) | `//custom setsyntax <name> <syntax>` | Sets a command's syntax
-[Setperm](#setperm) | `//custom setperm <name> <role\|permission>` | Sets a command's permission
+[Setperm](#setperm) | `//custom setperm <name> <permission>` | Sets a command's permission
 [Setdescription](#setdescription) | `//custom setdescription <name> <desc>` | Sets a command's description
 [Setvalue](#setvalue) | `//custom setvalue <name> <value>` | Sets a command's value
 [List](#list) | `//custom list [page number]` | Lists all custom commands
