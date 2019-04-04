@@ -16,16 +16,18 @@ Custom commands are an extremely powerful tool that allow you to create your own
 
 **Sub Command Contents**
 
-* [No Arguments](#no-arguments)
-* [Create](#create)
-* [Delete](#delete)
-* [Info](#info)
-* [Settype](#settype)
-* [Setsyntax](#setsyntax)
-* [Setperm](#setperm)
-* [Setdescription](#setdescription)
-* [Setvalue](#setvalue)
-* [List](#list)
+Sub Command | <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | Description
+--- | --- | ---
+[No Arguments](#no-arguments) | `//custom` | Shows sub commands
+[Create](#create) | `//custom create <name>` | Creates a command
+[Delete](#delete) | `//custom delete <name>` | Deletes a command
+[Info](#info) | `//custom info <name>` | Shows info on a command
+[Settype](#settype) | `//custom settype <name> <type>` | Sets a command's type
+[Setsyntax](#setsyntax) | `//custom setsyntax <name> <syntax>` | Sets a command's syntax
+[Setperm](#setperm) | `//custom setperm <name> <role\|permission>` | Sets a command's permission
+[Setdescription](#setdescription) | `//custom setdescription <name> <desc>` | Sets a command's description
+[Setvalue](#setvalue) | `//custom setvalue <name> <value>` | Sets a command's value
+[List](#list) | `//custom list [page number]` | Lists all custom commands
 
 ***
 
@@ -33,7 +35,7 @@ Custom commands are an extremely powerful tool that allow you to create your own
 
 Providing no arguments (Just `//custom`) displays info about the command with a list of subcommands.
 
-![Example](https://i.imgur.com/3vDBqyu.png)
+![Example](https://i.imgur.com/NJrDWsN.png)
 
 ***
 
