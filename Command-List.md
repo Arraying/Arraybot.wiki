@@ -54,7 +54,7 @@ Command | <abbr title="How the command is entered into Discord, first the // is 
 [Announcements](Announcements) | `//announcements [...]` | Manages automatic announcements
 [Announcer](Announcer) | `//announcer [...]` | Controls join/leave messages
 [Autorole](Autorole) | `//autorole <toggle\|show\|set>` | Changes the autorole settings
-[Custom](Custom) (WIP) | `//custom <add\|delete\|[...]>` | Manages custom commands
+[Custom](Custom) | `//custom <add\|delete\|[...]>` | Manages custom commands
 [Filter](Filter) (WIP) | `//filter <toggle\|[...]>` | Manages the chat filter
 [Language](Language) | `//language [new language]` | Changes the bot's language
 [Modlogs](Modlogs) | `//modlogs [new channel]` | Shows or sets the mod logs
