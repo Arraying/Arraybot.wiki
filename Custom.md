@@ -16,16 +16,16 @@ Custom commands are an extremely powerful tool that allow you to create your own
 
 **Sub Command Contents**
 
-* [No Arguments](https://github.com/Arraying/Arraybot/wiki/Custom#no-arguments)
-* [Create](https://github.com/Arraying/Arraybot/wiki/Custom#create)
-* [Delete](https://github.com/Arraying/Arraybot/wiki/Custom#delete)
-* [Info](https://github.com/Arraying/Arraybot/wiki/Custom#info)
-* [Settype](https://github.com/Arraying/Arraybot/wiki/Custom#settype)
-* [Setsyntax](https://github.com/Arraying/Arraybot/wiki/Custom#setsyntax)
-* [Setperm](https://github.com/Arraying/Arraybot/wiki/Custom#setperm)
-* [Setdescription](https://github.com/Arraying/Arraybot/wiki/Custom#setdescription)
-* [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue)
-* [List](https://github.com/Arraying/Arraybot/wiki/Custom#list)
+* [No Arguments](#no-arguments)
+* [Create](#create)
+* [Delete](#delete)
+* [Info](#info)
+* [Settype](#settype)
+* [Setsyntax](#setsyntax)
+* [Setperm](#setperm)
+* [Setdescription](#setdescription)
+* [Setvalue](#setvalue)
+* [List](#list)
 
 ***
 
@@ -98,7 +98,7 @@ Settype determines the type of action that a custom command performs. There are 
 | Togglerole | Adds/removes a role from the executing user | Role ID |
 | Script | For complex commands, Currently undocumented | _Undocumented_ |
 
-Addrole, Removerole and Togglerole can also use a 'role action' as their ID. See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more.
+Addrole, Removerole and Togglerole can also use a 'role action' as their value. See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more.
 
 To set the type of your custom command, provide the name of the command and the desired type.
 
