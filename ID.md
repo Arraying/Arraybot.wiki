@@ -1,6 +1,6 @@
 # Overview
 
-This command shows the ID of all the entities with the given name. These entities include text and voice channels, Users and Roles. This command does not find [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) or Announcement IDs.
+This command shows the ID of all the entities with the given name. These entities include text and voice channels, Users and Roles. This command does not find [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) or [Announcement](Announcements) IDs.
 
 | Command Info | ID |
 | --- | --- |
