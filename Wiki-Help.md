@@ -20,13 +20,21 @@
 
 # Usage
 
-> This section shows instructions on using the command as well as examples of the command in action.
+> For basic commands, such as [Ping](ping) and [Help](help), this will show the command's usage.
 
-> Pages for more complicated commands, such as [Custom](https://github.com/Arraying/Arraybot/wiki/Custom) and [Filter](https://github.com/Arraying/Arraybot/wiki/Filter), where are there are many subcommands will have a table of contents for the subcommands as well as line breaks between the subcommands.
+> For slightly more complex commands, such as [Clear](clear) and [Mutesettings](mutesettings), this section will consist of multiple subheadings for subcommands or extra optional features of the command.
+
+> Pages for complicated commands, such as [Custom](https://github.com/Arraying/Arraybot/wiki/Custom) and [Filter](https://github.com/Arraying/Arraybot/wiki/Filter), show many sub commands. These pages will have a table of contents, horizontal rules between subheadings and a small info box on each sub command's Syntax and Aliases.
 
 ### Sub Command
 
-> Under these headings you will find info about the usage of sub commands. For example, the 'Commands' command has the syntax `//commands <list|info|enable|disable> [page number|command name]`, and so will have info on the subcommands 'List', 'Info', 'Enable' and 'Disable'. Some pages will also have a heading for 'No Arguments', which is when the command is used without a subcommand (Eg. just `//commands`).
+> Under these headings you will find info about the usage of sub commands. For example, the 'Commands' command has the syntax `//commands <list|info|enable|disable> [page number|command name]`, and so will have info on the sub commands 'List', 'Info', 'Enable' and 'Disable'. Some pages will also have a heading for 'No Arguments', which is when the command is used without a subcommand (Eg. just `//commands`).
+
+***
+
+> Words with a <abbr title="Hover text!">dotted underline</abbr> can be hovered over to view extra info. Some words will have a clickable question mark box[<sup><abbr title="Click to go to the top of the page">\[?\]</abbr></sup>](Wiki-Help) to take you somewhere else in the wiki. They also have hover text to describe where they go.
+
+> Some pages do not follow this format, notably [Announcer](Announcer), which has a format that works better for that specific command. Also pages like [Filter](Filter) are largely outdated and so will not follow this format either.
 
 ***
 
