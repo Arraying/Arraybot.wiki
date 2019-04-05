@@ -1,1 +1,1 @@
-[Home Page](https://github.com/Arraying/Arraybot/wiki) • [Arraybot.xyz](http://arraybot.xyz)  •  [Support Server](http://guild.arraybot.xyz)  •  [Invite Arraybot](http://invite.arraybot.xyz)  •  [Wiki Help](https://github.com/Arraying/Arraybot/wiki/Wiki-Help)
+[Home Page](Home)  •  [Wiki Help](Wiki-Help) • [Arraybot Website](http://arraybot.xyz)  •  [Support Server](http://guild.arraybot.xyz)  •  [Invite Arraybot](http://invite.arraybot.xyz)  •  [Patreon](https://www.patreon.com/arraying/overview)
