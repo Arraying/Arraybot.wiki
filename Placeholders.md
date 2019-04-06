@@ -11,7 +11,7 @@ Placeholders can be used in [Custom Command](https://github.com/Arraying/Arraybo
 
 **[How does this table work?](https://github.com/Arraying/Arraybot/wiki/Placeholders#how-does-this-table-work)**
 
-Placeholder | Description | Compatibility<sup>[<abbr title="Click to go to the top of the page">\[?\]</abbr> ](https://github.com/Arraying/Arraybot/wiki/Placeholders#how-does-this-table-work)</sup>
+Placeholder | Description | Compatibility<sup>[<abbr title="Click to go table explaining this sytem">\[?\]</abbr> ](https://github.com/Arraying/Arraybot/wiki/Placeholders#how-does-this-table-work)</sup>
 --- | --- | ---
 {user} | Mention of user | [ES](https://i.imgur.com/ClOaWY5.png)FA
 {user_id} | User ID of user | [ES](https://i.imgur.com/l96kKg2.png)FA
