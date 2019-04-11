@@ -1,6 +1,8 @@
 # Overview
 
-This command is used to customize the [Mute](https://github.com/Arraying/Arraybot/wiki/mute) command. It can be used to change the role that Mute assigns, as well as the permissions required for a user to use Mute.
+This command is used to customise the [Mute](mute) and [tempmute](tempmute) commands.
+
+It can be used to change the role that Mute assigns, as well as the permissions required for a user to use Mute.
 
 | Command Info | MuteSettings |
 | --- | --- |
