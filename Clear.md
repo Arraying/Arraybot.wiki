@@ -20,6 +20,8 @@ The command requires a number of messages to clear. This can be any number betwe
 
 Paramaters can be used to only clear messages from certain users or from a specific channel. The syntax for using parameters is `//clear <count> [--parameter] [paramvalue]`. Some parameters don't require a value and you can use multiple parameters in a command.
 
+**Parameter Contents**
+
 Parameter | <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command and any subcommands. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | Description
 --- | --- | ---
 [--user](#--user) | `//clear <count> --user <@Mention>` | Clears messages from a user
