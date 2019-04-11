@@ -25,7 +25,7 @@ Parameter | <abbr title="How the command is entered into Discord, first the // i
 [--user](#--user) | `//clear <count> --user <@Mention>` | Clears messages from a user
 [--userid](#--userid) | `//clear <count> --userid <User ID>` | Clears message from a user
 [--bots](#--bots) | `//clear <count> --bots` | Clears messages from bots
-[--channel](#--channel) | `//clear <count> --channel <#Mention\|Channel ID>` | Clears messages from a channel
+[--channel](#--channel) | `//clear <count> --channel <#Mention\|ID>` | Clears messages from a channel
 
 ***
 
