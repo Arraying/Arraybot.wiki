@@ -11,11 +11,14 @@ This command provides information about Arraybot's commands as well as functiona
 # Usage
 
 **Sub Command Contents**
-* [No Arguments](https://github.com/Arraying/Arraybot/wiki/Commands#no-arguments)
-* [List](https://github.com/Arraying/Arraybot/wiki/Commands#list)
-* [Info](https://github.com/Arraying/Arraybot/wiki/Commands#info)
-* [Enable/Disable](https://github.com/Arraying/Arraybot/wiki/Commands#enable--disable)
-* [Custom](https://github.com/Arraying/Arraybot/wiki/Commands#custom)
+
+Sub Command | <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | Description
+--- | --- | ---
+[No Arguments](#no-arguments) | `//commands` | Shows sub commands
+[List](#list) | `//commands list [page no.]` | Lists available commands
+[Info](#info) | `//commands info <command name>` | Gives info on a command
+[Enable](#enable--disable) | `//commands enable <command name>` | Enables a disabled command
+[Disable](#enable--disable) | `//commands disable <command name>` | Disables an enabled command
 
 ***
 
