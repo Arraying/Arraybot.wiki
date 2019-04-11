@@ -8,6 +8,6 @@ For more help on using this wiki, see the [Wiki Help](Wiki-Help) page. If you're
 
 ***
 
-If you have an feedback on this wiki or wish to contribute to it, just join the support server and contact either Arraying#7363 (Arraybot's developer) or Alecadabra#0744 (Main documentor).
+###### If you have an feedback on this wiki or wish to contribute to it, just join the support server and contact either Arraying#7363 (Arraybot's developer) or Alecadabra#0744 (Main documentor).
 
-Current Arraybot Wiki maintainers: Arraying#7363, Dumplings#7460, Alecadabra#0744
+###### Current Arraybot Wiki maintainers: Arraying#7363, Dumplings#7460, Alecadabra#0744
