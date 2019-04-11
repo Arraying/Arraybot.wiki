@@ -19,7 +19,11 @@ Providing no arguments (`//mutesettings`) will show an info screen about the usa
 
 ### Role
 
-This is used to set the role that Mute gives it's target user. For this role to be effective, it must be above the role of the target user in Server Settings > Roles, and must have Text Permissions > Send Messages and Voice Permissions > Speak disabled. It cannot be above Arraybot's highest role, otherwise Discord will not allow Arraybot to assign a member to it. The command uses a Role ID to set the role. Role ID's can be found using the [ID](https://github.com/Arraying/Arraybot/wiki/id) command.
+This is used to set the role that Mute gives it's target user.
+
+For this role to be effective, it must be above the role of the target user in Server Settings > Roles, and must have Text Permissions > Send Messages and Voice Permissions > Speak disabled. It cannot be above Arraybot's highest role, otherwise Discord will not allow Arraybot to assign a member to it.
+
+The command uses a Role ID to set the role. Role ID's can be found using the [ID](https://github.com/Arraying/Arraybot/wiki/id) command.
 
 Eg. `//mutesettings role 249076345437552640` would produce: 
 
