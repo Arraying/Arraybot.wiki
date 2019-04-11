@@ -32,9 +32,9 @@ Placeholder | Description | Compatibility<sup>[<abbr title="Click to go table ex
 {channel} | Mention of current channel | ESF
 {channel_name} | Name of current channel | ESF
 {channel_topic} | Channel's topic/description | ESF
-{channel_nsfw} | Channel's NSFW status (True/False) | ESF
+{channel_nsfw} | Channel's NSFW status (True/False) | [ES](https://i.imgur.com/L5QlvB3.png)F
 {message_id} | ID of executing message | ESF
-{message_time} | Time/Date of executing message | ESF
+{message_time} | Time/Date of executing message | [ES](https://i.imgur.com/MmPDaUs.png)F
 {input} | Arguments given in executing message | [S](https://i.imgur.com/QuMrTuy.png)
 {argument_n} | Replace `n` with `1` for the first argument given in executing message, `2` for second argument etc. | [S](https://i.imgur.com/Z7m2pJf.png)
 {space} | A space (` `) | [P](https://i.imgur.com/5jqt6n8.png)
