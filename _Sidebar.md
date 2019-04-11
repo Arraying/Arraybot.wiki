@@ -52,7 +52,7 @@
  * [Autorole](Autorole)
  * [Custom](Custom)
  * [Filter](Filter) (WIP)
- * [Language](Language) 🌐
+ * [Language](Language)
  * [Modlogs](Modlogs)
  * [Prefix](Prefix)
 
