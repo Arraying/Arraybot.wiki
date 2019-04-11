@@ -78,4 +78,4 @@ And `//commands enable help` would produce:
 
 ### Custom
 
-Custom is used to create fully customized commands specific to your server, you can find out more about them [here](https://github.com/Arraying/Arraybot/wiki/Custom)
+Custom is used to create fully customized commands specific to your server, you can find out more about them [here](https://github.com/Arraying/Arraybot/wiki/Custom).
