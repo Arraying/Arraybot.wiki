@@ -17,7 +17,7 @@ Custom commands are an extremely powerful tool that allow you to create your own
 
 Sub Command | <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | Description
 --- | --- | ---
-[No Arguments](#no-arguments) | `//custom` | Shows sub commands
+[No Arguments](https://i.imgur.com/NJrDWsN.png) | `//custom` | Shows sub commands
 [Create](#create) | `//custom create <name>` | Creates a command
 [Delete](#delete) | `//custom delete <name>` | Deletes a command
 [Info](#info) | `//custom info <name>` | Shows info on a command
@@ -27,14 +27,6 @@ Sub Command | <abbr title="How the command is entered into Discord, first the //
 [Setdescription](#setdescription) | `//custom setdescription <name> <desc>` | Sets a command's description
 [Setvalue](#setvalue) | `//custom setvalue <name> <value>` | Sets a command's value
 [List](#list) | `//custom list [page number]` | Lists all custom commands
-
-***
-
-### No Arguments
-
-Providing no arguments (Just `//custom`) displays info about the command with a list of subcommands.
-
-![Example](https://i.imgur.com/NJrDWsN.png)
 
 ***
 
@@ -76,9 +68,9 @@ Eg. `//custom delete example` would produce:
 
 This shows information on a custom command, detailing it's Name, Type, Syntax, Permission, Description and Value.
 
-Eg. `//custom info who's` would produce:
+Eg. `//custom info wiki` would produce:
 
-![Example](https://i.imgur.com/hJFoFXU.png)
+![Example](https://i.imgur.com/1iTvWZQ.png)
 
 ***
 
@@ -173,33 +165,39 @@ Eg. `//custom setdescription example Description goes here` would produce:
 --- | ---
 `//custom setvalue <command name> <value>` | `sv`
 
-The value of a custom command is the heart of the command. If the command is a message type, the value is the message that it will send, if it is a role assigning command, the value is the role ID that the command assigns. But there is more to it than that. [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) also work in command values.
+The value of a custom command is what the command 'is'. 
+
+At the most basic level, for Message/Privatemessage type[<sup><abbr title="Click to go to Settype">\[?\]</abbr></sup>](Custom#settype) commands the value is the message to send, and for role assigning commands, the value is the Role ID to assign.
+
+Detailed below are extra things that you can add to your command's value to enhance it's features.
+
+* **Placeholders**
+
+    When a placeholder is put in a command value, it is replaced with it's value when the command is executed. For example, the `{date}` placeholder is replaced with the current date and time when the command is executed. There are 22 different placeholders that can be used in every custom command, all detailed in the [Placeholders](placeholders) page.
 
 * **Argument Placeholders**
 
-For Startswith[<sup><abbr title="Click to go to Setsyntax">\[?\]</abbr></sup>](https://github.com/Arraying/Arraybot/wiki/Custom#setsyntax) commands, an argument input is stored when the command is executed. To get this input, we use one of the two argument placeholders in the command value.
+    For Startswith[<sup><abbr title="Click to go to Setsyntax">\[?\]</abbr></sup>](Custom#setsyntax) commands, an argument input is stored when the command is executed. We use Startswith-specific placeholders to place this input in our command value.
 
-The most basic one is `{input}`. In the command output, `{input}` is replaced by the arguments that are entered when the command is executed. For example, a Startswith command called 'example' with the value `1 + {input} = 2` would output `1 + 1 = 2` when `//example 1` is executed.
+    The main one is `{input}`. When the command is executed, `{input}` is replaced by all arguments given. For example, a Startswith command called 'say' with the value `You said "{input}"!` would output `You said "Arraybot is awesome"!` when `//say Arraybot is awesome` is executed.
 
-The second type of argument placeholder is for commands with arguments that contain multiple words. For this we use {argument_n}, where 'n' is the argument number. For example, a Startswith command called 'example' with the value `{argument_3} {argument_2} {argument_1}` would output `1 2 3` when `//example 3 2 1` is executed.
-
-There are many other placeholders available to use with a variety of different functions, detailed in [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders)
-
-* **Role Actions**
-
-For role assigning commands (Addrole, Removerole and Togglerole types), the command can do more than just assign a role to the user that executes the command. A role action assigns a chosen role to a chosen user, to do this, the value of the command must be set to `<Role ID>-><User ID>`. So, if you wanted to assign role `001` to user `002`, you would set the command value to `001->002`. This of course works with argument placeholders and parameters.
+    The second type of argument placeholder is for commands with arguments that contain multiple words. For this we use `{argument_n}`, where 'n' is the argument number. For example, a Startswith command called 'example' with the value `{argument_3} {argument_2} {argument_1}` would output `1 2 3` when `//example 3 2 1` is executed.
 
 * **Parameters**
 
-Parameters perform certain functions when placed in the value of the command, and are removed from the output. There are four different parameters that you can use.
+    Parameters perform certain functions when placed in the value of the command, and are removed from the output. There are four different parameters that you can use.
 
-First of all, `--silent`. This parameter disables the action messages that are sent when the custom command is executed, such as the "I have toggled the role." or "I've sent you a private message, check your inbox." messages.
+    First of all, `--silent`. This parameter disables the action messages that are sent when the custom command is executed, such as the "I have toggled the role." or "I've sent you a private message, check your inbox." messages.
 
-The `--delete` parameter deletes the original `//commandname` message used to execute the command once the command is executed.
+    The `--delete` parameter deletes the original `//commandname` message used to execute the command once the command is executed.
 
-The `--random` parameter is used for random selection. Separate parts of your command value with semicolons (;) and use the `--random` parameter to have Arraybot randomly select parts of the value to use as the output. For example, a command with the value `1;2;3;4;5;6 --random` would choose a random number between 1 and 6.
+    The `--random` parameter is used for random selection. Separate parts of your command value with semicolons (;) and use the `--random` parameter to have Arraybot randomly select parts of the value to use as the output. For example, a command with the value `1;2;3;4;5;6 --random` would choose a random number between 1 and 6.
 
-Finally, the `--toid` parameter changes all mentions contained in the input arguments to their respective IDs. These can be user mentions (@User#000), role mentions (@Role) or text channel mentions (#Channel).
+    Finally, the `--toid` parameter changes all mentions contained in the input arguments to their respective IDs. These can be user mentions (@User#000), role mentions (@Role) or text channel mentions (#Channel).
+
+* **Role Actions**
+
+    For role assigning commands (Addrole, Removerole and Togglerole types), the command can do more than just assign a role to the user that executes the command. A role action assigns a chosen role to a chosen user, to do this, the value of the command must be set to `<Role ID>-><User ID>`. So, if you wanted to assign role `001` to user `002`, you would set the command value to `001->002`. This of course works with placeholders and parameters.
 
 ***
 
