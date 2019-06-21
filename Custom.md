@@ -107,7 +107,7 @@ Eg. `//custom settype example Privatemessage` would produce:
 --- | ---
 `//custom setsyntax <command name> <equals\|startswith>` | `ss`
 
-The syntax of a custom command determines if the command accepts arguments. In other words, a command with no arguments is just triggered with `//commandname`, such as the [Cat](https://github.com/Arraying/Arraybot/wiki/Cat) command, while a command that requires arguments is triggered with `//commandname <arguments>`, such as the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
+The syntax of a custom command determines if the command accepts arguments. In other words, a command with no arguments is just triggered with `//commandname`, such as the [Cat](https://github.com/Arraying/Arraybot/wiki/Cat) command, while a command that requires arguments is triggered with `//commandname <arguments>`, such as the [8Ball](https://github.com/Arraying/Arraybot/wiki/8ball) command.
 
 The two syntaxes are 'Equals' and 'Startswith'. Equals is the default syntax, and uses no arguments, while Startswith uses arguments.
 
