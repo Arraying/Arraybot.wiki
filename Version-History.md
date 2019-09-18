@@ -2,7 +2,15 @@
 
 Here is an archive of Arraybot's versions since v5.0.0. You can also find these updates in the `#updates` channel of the [support server](http://guild.arraybot.xyz/).
 
-
+## Arraybot 5.6.1
+14/09/2019
+- Added fix to togglerole not working as intended.
+***
+## Arraybot 5.6.0
+14/09/2019
+- Migrated to JDA 4 (potential bugfixes, but potential instability).
+- Updated other dependencies to the latest versions.
+***
 ## Arraybot 5.5.4
 01/09/2018
 - Added functionality to see [custom command data](custom#info) (`//custom info <name>`).
