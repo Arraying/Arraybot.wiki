@@ -105,6 +105,8 @@ Eg. `//announcements delete 1` would produce:
 
 ![Example](https://i.imgur.com/4ylD98S.png)
 
+Note that this does not shuffle down all announcement IDs after the given ID, all other IDs will be unchanged.
+
 ***
 
 ### Info
