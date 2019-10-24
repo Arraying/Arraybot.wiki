@@ -141,7 +141,7 @@ Eg. `//custom setperm example MANAGE_SERVER` would produce:
 
 ![Example](https://i.imgur.com/lXyyg9Y.png)
 
-If you are getting a "The permission provided it invalid." message here, please join the [support server](http://guild.arraybot.xyz/) for help.
+If you are getting a "The permission provided is invalid." message here, please join the [support server](http://guild.arraybot.xyz/) for help, sometimes the permission names don't quite match up.
 
 ***
 
