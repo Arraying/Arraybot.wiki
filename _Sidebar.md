@@ -1,8 +1,8 @@
 ## [Home](https://github.com/Wiildanimal/Arraybot/wiki)
 
-#### [Invite Arraybot](http://invite.arraybot.xyz/)
+[Invite Arraybot](http://invite.arraybot.xyz/)
 
-#### [Support Server](http://guild.arraybot.xyz/)
+[Support Server](http://guild.arraybot.xyz/)
 
 ***
 
