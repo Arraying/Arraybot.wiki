@@ -120,6 +120,10 @@ The command toggles the messages on or off, as shown
 
 This toggles the use of regular expressions in filters. By default, the filter will look for the exact text of the filter, but with this toggled on, it will follow the regular expression syntax.
 
+The command toggles regular expressions on or off, as shown
+
+![Example](https://i.imgur.com/nVWLYK4.png)
+
 ***
 
 ### List
