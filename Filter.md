@@ -3,7 +3,7 @@
 
 # Overview
 
-This command is used to manage Arraybot's chat filter system.
+This command is used to manage Arraybot's chat filter system. The filter removes messages matching either exact phrases or regular expressions.
 
 | Command Info | Filter |
 | --- | --- |
@@ -15,20 +15,20 @@ This command is used to manage Arraybot's chat filter system.
 
 **Sub Command Contents**
 
-- [x]  [No Arguments](https://github.com/Arraying/Arraybot/wiki/Filter#no-arguments)
-- [x]  [Toggle](https://github.com/Arraying/Arraybot/wiki/Filter#toggle)
-- [x]  [Message](https://github.com/Arraying/Arraybot/wiki/Filter#message)
-- [x]  [Add](https://github.com/Arraying/Arraybot/wiki/Filter#add)
-- [x]  [Remove](https://github.com/Arraying/Arraybot/wiki/Filter#remove)
-- [x]  [Silent](https://github.com/Arraying/Arraybot/wiki/Filter#silent)
-- [ ]  [Regex](https://github.com/Arraying/Arraybot/wiki/Filter#regex)
-- [x]  [List](https://github.com/Arraying/Arraybot/wiki/Filter#list)
-- [ ]  [Bypassadd](https://github.com/Arraying/Arraybot/wiki/Filter#bypassadd)
-- [ ]  [Bypassremove](https://github.com/Arraying/Arraybot/wiki/Filter#bypassremove)
-- [ ]  [Bypassinfo](https://github.com/Arraying/Arraybot/wiki/Filter#bypassinfo)
-- [ ]  [Bypasslist](https://github.com/Arraying/Arraybot/wiki/Filter#bypassinfo)
-
-##### Ticked things are documented, to a point
+Sub Command | <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | Description
+--- | --- | ---
+[No Arguments](https://i.imgur.com/63BDfVz.png) | `//filter` | Shows sub commands
+[Toggle](#toggle) | `//filter toggle` | Toggles the filter on or off
+[Message](#message) | `//filter message [new message]` | Manages the filter message
+[Add](#add) | `//filter add <phrase/regex>` | Adds a new phrase/regex to the filter
+[Remove](#remove) | `//filter remove <phrase/regex>` | Removes a phrase/regex from the filter
+[Silent](#silent) | `//filter silent` | Toggles the filter message on or off
+[Regex](#regex) | `//filter regex` | Toggles the use of regular expressions
+[List](#list) | `//filter list [page no.]` | Lists all phrases/regexes
+[Bypassadd](#bypassadd) | `//filter bypassadd <type> <value>` | Adds a new filter bypass
+[Bypassremove](#bypassremove) | `//filter bypassremove <bypass ID>` | Removes a filter bypass
+[Bypassinfo](#bypassinfo) | `//filter bypassinfo <bypass ID>` | Shows info on a filter bypass
+[Bypasslist](#bypassinfo) | `//filter bypasslist [page no.]` | Shows a list of bypass IDs
 
 ***
 
@@ -42,7 +42,9 @@ Providing no arguments (`//filter`) displays info about the command with a list 
 
 ### Toggle
 
-**Syntax:** `//filter toggle`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter toggle` | `t`
 
 This enables or disables the filter, as shown.
 
@@ -52,7 +54,9 @@ This enables or disables the filter, as shown.
 
 ### Message
 
-**Syntax:** `//filter message [message]`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter message [message]` | `m`
 
 This is used to set or view the message sent when a message is deleted by the filter. This message can be toggled on or off with the [Silent](https://github.com/Arraying/Arraybot/wiki/Filter/#silent) sub command.
 
@@ -68,9 +72,11 @@ To set the message, provide the desired message after the subcommand. Eg. `//fil
 
 ### Add
 
-**Syntax:** `//filter add <phrase>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter add <phrase>` | `a`
 
-This will add a phrase to the filter list.
+This will add a phrase to the filter list. You must provide the phrase or regular expression.
 
 Eg. `//filter add Test` would produce:
 
@@ -80,7 +86,9 @@ Eg. `//filter add Test` would produce:
 
 ### Remove
 
-**Syntax:** `//filter remove <phrase>`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter remove <phrase>` | None
 
 This will remove a phrase from the filter list.
 
@@ -92,7 +100,9 @@ Eg. `//filter remove Test` would produce:
 
 ### Silent
 
-**Syntax:** `//filter silent`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter silent` | `s`
 
 This enables or disables the filter messages that are sent when a message is deleted by the filter. This message can be set with the [Message](https://github.com/Arraying/Arraybot/wiki/Filter/#message) sub command.
 
@@ -104,13 +114,19 @@ The command toggles the messages on or off, as shown
 
 ### Regex
 
-No documentation
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter regex` | `r`
+
+This toggles the use of regular expressions in filters. By default, the filter will look for the exact text of the filter, but with this toggled on, it will follow the regular expression syntax.
 
 ***
 
 ### List
 
-**Syntax:** `//filter list [page number]`
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter list [page number]` | `l`
 
 This will show a list of the filtered phrases. A page number can also be provided.
 
