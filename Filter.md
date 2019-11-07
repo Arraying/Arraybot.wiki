@@ -32,14 +32,6 @@ Sub Command | <abbr title="How the command is entered into Discord, first the //
 
 ***
 
-### No Arguments
-
-Providing no arguments (`//filter`) displays info about the command with a list of subcommands.
-
-![Example](https://i.imgur.com/63BDfVz.png)
-
-***
-
 ### Toggle
 
 <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
