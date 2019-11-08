@@ -60,10 +60,8 @@
 
 ## Other Pages
 
-* [Command List](Command-List)<abbr title="Work in progress page">†</abbr>
-* [Placeholders](Placeholders)<abbr title="Work in progress page">†</abbr>
+* [Command List](Command-List)
+* [Placeholders](Placeholders) (WIP)
 * [Punishment IDs](Punishment-IDs)
 * [Version History](Version-History)
 * [Wiki Help](Wiki-Help)
-
-† = Work in Progress Page
