@@ -98,7 +98,7 @@ Eg. `//filter remove Test` would produce:
 
 This enables or disables the filter messages that are sent when a message is deleted by the filter. This message can be set with the [Message](https://github.com/Arraying/Arraybot/wiki/Filter/#message) sub command.
 
-The command toggles the messages on or off, as shown
+The command toggles the messages on or off, as shown.
 
 ![Example](https://i.imgur.com/aYtKWac.png)
 
@@ -112,7 +112,9 @@ The command toggles the messages on or off, as shown
 
 This toggles the use of regular expressions in filters. By default, the filter will look for the exact text of the filter, but with this toggled on, it will follow the regular expression syntax.
 
-The command toggles regular expressions on or off, as shown
+If you are unfamiliar with regular expressions, they are a special format that describe a search pattern. They allow for much more flexibility in what Arraybot searches for. Look online for a guide to get started.
+
+The command toggles regular expressions on or off, as shown.
 
 ![Example](https://i.imgur.com/nVWLYK4.png)
 
@@ -134,22 +136,54 @@ Eg. `//filter list` would produce something like:
 
 ### Bypassadd
 
-No documentation
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter bypassadd <type> <value>` | `ba`
+
+This is used to add a new bypass. A bypass allows a certain user, role or channel to be ignored by the filter.
+
+For example, to add a bypass for the 'Admin' role, you would use `//filter bypassadd Role @Admin`, as shown.
+
+![Example](https://i.imgur.com/FrH8rP1.png)
 
 ***
 
 ### Bypassremove
 
-No documentation
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter bypassremove <bypass ID>` | None
+
+This removes the bypass at the given ID. A list of IDs can be found using [Bypasslist](#bypasslist).
+
+For example, to remove the bypass at ID 1, use `//filter bypassremove 1`, as shown.
+
+![Example](https://i.imgur.com/yvQwiRc.png)
 
 ***
 
 ### Bypassinfo
 
-No documentation
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter bypassinfo <bypass ID>` | `bi`
+
+This shows the details of the bypass at the given ID. A list of IDs can be found using [Bypasslist](#bypasslist).
+
+For example, to view the details of the bypass with ID 1, use `//filter bypassinfo 1`, as shown.
+
+![Example](https://i.imgur.com/466lnen.png)
 
 ***
 
 ### Bypasslist
 
-No documentation
+<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c i for the same result.">Aliases</abbr>
+--- | ---
+`//filter bypasslist [page number]` | `bl`
+
+This lists all existing bypasses by their ID. A page number can be optionally provided.
+
+For example:
+
+![Example](https://i.imgur.com/Q2MbpOc.png)
