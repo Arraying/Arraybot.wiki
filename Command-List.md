@@ -1,6 +1,3 @@
-> # This page is a work in progress
-> <sup>**[Join the Support Server](http://guild.arraybot.xyz/)**</sup>
-
 # Commands
 
 ### **Utilities**
