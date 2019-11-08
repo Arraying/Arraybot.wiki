@@ -66,6 +66,4 @@
 * [Version History](Version-History)
 * [Wiki Help](Wiki-Help)
 
-***
-
 † = Work in Progress Page
