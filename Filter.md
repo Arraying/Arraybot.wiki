@@ -1,6 +1,3 @@
-> # This page is a work in progress
-> <sup>**[Join the Support Server](http://guild.arraybot.xyz/)**</sup>
-
 # Overview
 
 This command is used to manage Arraybot's chat filter system. The filter removes messages matching either exact phrases or regular expressions.
