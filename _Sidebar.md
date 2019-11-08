@@ -51,7 +51,7 @@
  * [Announcer](Announcer)
  * [Autorole](Autorole)
  * [Custom](Custom)
- * [Filter](Filter)<sup><abbr title="Work in progress page">†</abbr></sup>
+ * [Filter](Filter)<abbr title="Work in progress page">†</abbr>
  * [Language](Language)
  * [Modlogs](Modlogs)
  * [Prefix](Prefix)
@@ -60,8 +60,8 @@
 
 ## Other Pages
 
-* [Command List](Command-List)<sup><abbr title="Work in progress page">†</abbr></sup>
-* [Placeholders](Placeholders)<sup><abbr title="Work in progress page">†</abbr></sup>
+* [Command List](Command-List)<abbr title="Work in progress page">†</abbr>
+* [Placeholders](Placeholders)<abbr title="Work in progress page">†</abbr>
 * [Punishment IDs](Punishment-IDs)
 * [Version History](Version-History)
 * [Wiki Help](Wiki-Help)
