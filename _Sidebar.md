@@ -51,7 +51,7 @@
  * [Announcer](Announcer)
  * [Autorole](Autorole)
  * [Custom](Custom)
- * [Filter](Filter)<abbr title="Work in progress page">†</abbr>
+ * [Filter](Filter)
  * [Language](Language)
  * [Modlogs](Modlogs)
  * [Prefix](Prefix)
