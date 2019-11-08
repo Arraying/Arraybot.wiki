@@ -13,12 +13,12 @@ Placeholders can be used in [Custom Command](https://github.com/Arraying/Arraybo
 
 Placeholder | Description | Compatibility<sup>[<abbr title="Click to go table explaining this sytem">\[?\]</abbr> ](https://github.com/Arraying/Arraybot/wiki/Placeholders#how-does-this-table-work)</sup>
 --- | --- | ---
-{user} | Mention of user | [ES](https://i.imgur.com/ClOaWY5.png)FA
-{user_id} | User ID of user | [ES](https://i.imgur.com/l96kKg2.png)FA
-{user_avatar} | URL of user's profile picture | [ES](https://i.imgur.com/0jIjHrP.png)FA
-{user_name} | Name of user | [ES](https://i.imgur.com/qJY3h0o.png)FA
-{user_discriminator} | Discriminator (@User#**0000**) of user | [ES](https://i.imgur.com/bhHhRdj.png)FA
-{user_nickname} | Nickname of user in current server| [ES](https://i.imgur.com/OewgRSE.png)FA
+{user} | Mention of user | [ES](https://i.imgur.com/ClOaWY5.png)[F](https://i.imgur.com/3LqLOJf.png)A
+{user_id} | User ID of user | [ES](https://i.imgur.com/l96kKg2.png)[F](https://i.imgur.com/S2C2jbW.png)A
+{user_avatar} | URL of user's profile picture | [ES](https://i.imgur.com/0jIjHrP.png)[F](https://i.imgur.com/HYej558.png)A
+{user_name} | Name of user | [ES](https://i.imgur.com/qJY3h0o.png)[F](https://i.imgur.com/wwTUB2N.png)A
+{user_discriminator} | Discriminator (@User#**0000**) of user | [ES](https://i.imgur.com/bhHhRdj.png)[F](https://i.imgur.com/MMT5Jvi.png)A
+{user_nickname} | Nickname of user in current server| [ES](https://i.imgur.com/OewgRSE.png)[F](https://i.imgur.com/CcbssFZ.png)A
 {guild_id} | ID of current server | ESFA
 {guild_icon} | URL of current server's icon picture | ESFA
 {guild_members} | The number of users in current server | ESFA
@@ -28,13 +28,13 @@ Placeholder | Description | Compatibility<sup>[<abbr title="Click to go table ex
 {guild_owner_discriminator} | Discriminator (@User#**0000**) of current server's owner | ESFA
 {guild_owner_nickname} | Nickname of current server's owner | ESFA
 {guild_region} | Region of current server | ESFA
-{date} | Current Date and Time | [ES](https://i.imgur.com/dSSzw2w.png)FA
+{date} | Current Date and Time | [ES](https://i.imgur.com/dSSzw2w.png)[F](https://i.imgur.com/qAb2dl5.png)A
 {channel} | Mention of current channel | ESF
 {channel_name} | Name of current channel | ESF
 {channel_topic} | Channel's topic/description | ESF
-{channel_nsfw} | Channel's NSFW status (True/False) | [ES](https://i.imgur.com/L5QlvB3.png)F
+{channel_nsfw} | Channel's NSFW status (True/False) | [ES](https://i.imgur.com/L5QlvB3.png)[F](https://i.imgur.com/MF3GTbv.png)
 {message_id} | ID of executing message | ESF
-{message_time} | Time/Date of executing message | [ES](https://i.imgur.com/MmPDaUs.png)F
+{message_time} | Time/Date of executing message | [ES](https://i.imgur.com/MmPDaUs.png)[F](https://i.imgur.com/OivbWVN.png)
 {input} | Arguments given in executing message | [S](https://i.imgur.com/QuMrTuy.png)
 {argument_n} | Replace `n` with `1` for the first argument given in executing message, `2` for second argument etc. | [S](https://i.imgur.com/Z7m2pJf.png)
 {space} | A space (` `) | [P](https://i.imgur.com/5jqt6n8.png)
