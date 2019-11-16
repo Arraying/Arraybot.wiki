@@ -27,7 +27,7 @@ Placeholder | Description | Compatibility<sup>[<abbr title="Click to go table ex
 {guild_owner_name} | Name of current server's owner | ESFA
 {guild_owner_discriminator} | Discriminator (@User#**0000**) of current server's owner | ESFA
 {guild_owner_nickname} | Nickname of current server's owner | ESFA
-{guild_region} | Region of current server | ESFA
+{guild_region} | Region of current server | [ES](https://i.imgur.com/rTaHFr6.png)FA
 {date} | Current Date and Time | [ES](https://i.imgur.com/dSSzw2w.png)[F](https://i.imgur.com/qAb2dl5.png)A
 {channel} | Mention of current channel | ESF
 {channel_name} | Name of current channel | ESF
