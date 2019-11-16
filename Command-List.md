@@ -56,3 +56,13 @@ Command | <abbr title="How the command is entered into Discord, first the // is 
 [Language](Language) | `//language [new language]` | Changes the bot's language
 [Modlogs](Modlogs) | `//modlogs [new channel]` | Shows or sets the mod logs
 [Prefix](Prefix) | `//prefix [new prefix]` | Manages the bot's prefix
+
+### **Developer**
+
+Command | <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | Description
+--- | --- | ---
+[Eval](Eval) | `//eval <engine> <code>` | Executes code in given engine
+[Override](Override) | `//override` | Ignore permissions of Arraybot developers
+[Reload](Reload) | `//reload <s\|l> <input>` | Reload a module of Arraybot
+[Script](Script) | `//script <raw link>` | Evaluates a Zeus script link
+[Shards](Shards) | `//shards [page no.]` | Shows info on shards
