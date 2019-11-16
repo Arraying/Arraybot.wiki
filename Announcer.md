@@ -4,7 +4,7 @@ The announcer command is used to manage Join and Leave messages. Join and Leave 
 
 | Command Info | Announcer |
 | --- | --- |
-| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//announcer <join\|leave> <toggle\|channel\|message> [new channel\|new message]` |
+| **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//announcer <join\|leave> <toggle\|channel\|message>` |
 | **<abbr title="Alternative syntaxes to use, for example, instead of typing out //commands, you can use the alias //c for the same result.">Aliases</abbr>** | None |
 | **<abbr title="The Discord permission that you require to use this command.">Permission</abbr>** | Manage Server |
 | **Related Pages** | [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) |
