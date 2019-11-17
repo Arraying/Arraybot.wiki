@@ -20,8 +20,8 @@ Providing no arguments (`//prefix`) shows the server's current prefix.
 
 This changes the prefix to the one provided. You can use `{space}` as a [Placeholder](https://github.com/Arraying/Arraybot/wiki/Placeholders) for a space.
 
-Eg. `//prefix //` would produce the following:
+Eg. `//prefix Arraybot{space}` would produce the following:
 
-![Image](https://i.imgur.com/IzZjdnp.png)
+![Example](https://i.imgur.com/5jqt6n8.png)
 
 The default prefix `//` will always work regardless of what the prefix is set to.
