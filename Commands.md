@@ -14,19 +14,11 @@ This command provides information about Arraybot's commands as well as functiona
 
 Sub Command | <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | Description
 --- | --- | ---
-[No Arguments](#no-arguments) | `//commands` | Shows sub commands
+[No Arguments](https://i.imgur.com/TcfoSYm.png) | `//commands` | Shows sub commands
 [List](#list) | `//commands list [page no.]` | Lists available commands
 [Info](#info) | `//commands info <command name>` | Gives info on a command
 [Enable](#enable--disable) | `//commands enable <command name>` | Enables a disabled command
 [Disable](#enable--disable) | `//commands disable <command name>` | Disables an enabled command
-
-***
-
-### No Arguments
-
-Providing no arguments (Just `//commands`) displays info about the command.
-
-![Example](https://i.imgur.com/TcfoSYm.png)
 
 ***
 
