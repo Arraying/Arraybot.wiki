@@ -23,3 +23,5 @@ This changes the prefix to the one provided. You can use `{space}` as a [Placeho
 Eg. `//prefix //` would produce the following:
 
 ![Image](https://i.imgur.com/IzZjdnp.png)
+
+The default prefix `//` will always work regardless of what the prefix is set to.
