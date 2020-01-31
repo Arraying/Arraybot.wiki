@@ -1,6 +1,3 @@
-> # This page is a work in progress
-> <sup>**[Join the Support Server](http://guild.arraybot.xyz/)**</sup>
-
 Placeholders are tools used to fetch information, generally for Custom Commands.
 
 When a Placeholder is used, it is replaced with it's respective information. For example, when the `{user}` Placeholder is used in a Custom Command value, when the command is executed, `{user}` is replaced with a mention of the user that executed the command.
