@@ -61,7 +61,7 @@
 ## Other Pages
 
 * [Command List](Command-List)
-* [Placeholders](Placeholders) (WIP)
+* [Placeholders](Placeholders)
 * [Punishment IDs](Punishment-IDs)
 * [Version History](Version-History)
 * [Wiki Help](Wiki-Help)
