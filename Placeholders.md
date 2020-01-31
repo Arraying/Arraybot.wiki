@@ -3,9 +3,7 @@
 
 Placeholders are tools used to fetch information, generally for Custom Commands.
 
-When a Placeholder is used, it is replaced with it's respective information. For example, when the `{user}` Placeholder is used in a Custom Command value, when the command is executed, `{user}` is replaced with a mention of the user that executed the command, as shown below.
-
-![Example](https://i.imgur.com/IjRz1zI.png)
+When a Placeholder is used, it is replaced with it's respective information. For example, when the `{user}` Placeholder is used in a Custom Command value, when the command is executed, `{user}` is replaced with a mention of the user that executed the command.
 
 Placeholders can be used in [Custom Command](https://github.com/Arraying/Arraybot/wiki/Custom) values, [Filter](https://github.com/Arraying/Arraybot/wiki/Filter) activation messages, Join/Leave messages with [Announcer](https://github.com/Arraying/Arraybot/wiki/Announcer) and in [Prefixes](https://github.com/Arraying/Arraybot/wiki/Prefix). Each Placeholder has specific commands that it works with, documented in the table below.
 
