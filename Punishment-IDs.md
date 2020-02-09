@@ -12,4 +12,4 @@ The [Lookup](https://github.com/Wiildanimal/Arraybot/wiki/Lookup) command can th
 
 ### Other IDs
 
-Punishment IDs are not to be confused with Announcement IDs, which are used in the [Announcements](Announcements) command, bypass IDs, used in [Filter](filer), or standard Discord IDs for things like users, channels and messages, which can be found using the [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id) command.
+Punishment IDs are not to be confused with Announcement IDs, which are used in the [Announcements](Announcements) command, bypass IDs, used in [Filter](Filter), or standard Discord IDs for things like users, channels and messages, which can be found using the [ID](Id) command.
