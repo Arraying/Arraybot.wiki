@@ -1,6 +1,6 @@
 # Overview
 
-This command is used to customise the [Mute](mute) and [tempmute](tempmute) commands.
+This command is used to customise the [Mute](mute) and [Tempmute](Tempmute) commands.
 
 It can be used to change the role that Mute assigns, as well as the permissions required for a user to use Mute.
 
