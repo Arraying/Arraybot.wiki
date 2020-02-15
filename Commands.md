@@ -28,7 +28,7 @@ Sub Command | <abbr title="How the command is entered into Discord, first the //
 --- | ---
 `//commands list [page no.]` | `l`
 
-This displays a list of all of Arraybot's available commands as well as any created custom commands. `//commands list` will show page one of the list or ``//commands list [page no.]` can be used to choose a specific page.
+This displays a list of all of Arraybot's available commands as well as any created custom commands. `//commands list` will show page one of the list or `//commands list [page no.]` can be used to choose a specific page.
 
 For example, `//commands list 4` would produce:
 
