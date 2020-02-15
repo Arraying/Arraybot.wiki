@@ -1,8 +1,8 @@
-> If you are confused by this wiki, this page will explain the standard layout of pages in this wiki. Some older pages are using different layouts to this, so as always, feel free to join the [support server](http://guild.arraybot.xyz/) if you are stuck.
+> If you are confused by this wiki, this page will explain the standard layout of pages in this wiki.
 
 # Overview
 
-> Here will be a brief description of what the command does as well as any useful info.
+> A paragraph here will show a brief description of what the command does as well as any useful info.
 
 | Command Info | Commands |
 | --- | --- |
@@ -33,9 +33,5 @@
 ***
 
 > Words with a <abbr title="Hover text!">dotted underline</abbr> can be hovered over to view extra info. Some words will have a clickable question mark box[<sup><abbr title="Click to go to the top of the page">\[?\]</abbr></sup>](Wiki-Help) to take you somewhere else in the wiki. They also have hover text to describe where they go.
-
-> Some pages do not follow this format, notably [Announcer](Announcer), which has a format that works better for that specific command. Also pages like [Filter](Filter) are largely outdated and so will not follow this format either.
-
-***
 
 > If you have an feedback on this wiki or wish to contribute to it, just join the support server and contact either Arraying#7363 (Arraybot's developer) or Alecadabra#0744 (Main documentor).
