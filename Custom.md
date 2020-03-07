@@ -9,7 +9,7 @@ Custom commands are an extremely powerful tool that allow you to create your own
 | **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//custom <create\|delete\|info\|settype\|setsyntax\|[...]>` |
 | **<abbr title="Alternative syntaxes to use, for example, instead of typing out //commands, you can use the alias //c for the same result.">Aliases</abbr>** | `//customcommand`, `//customcommands`, `//cc` |
 | **<abbr title="The Discord permission that you require to use this command.">Permission</abbr>** | Manage Server |
-| **Related Pages** | [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders) |
+| **Related Pages** | [Placeholders](Placeholders) |
 
 # Usage
 
@@ -82,7 +82,7 @@ Eg. `//custom info wiki` would produce:
 
 Settype determines the type of action that a custom command performs. There are a number of different types, detailed below. 'Message' is active by default.
 
-| Type | Description | Command Value[<sup><abbr title="Click to go to Setvalue">\[?\]</abbr></sup>](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) |
+| Type | Description | Command Value[<sup><abbr title="Click to go to Setvalue">\[?\]</abbr></sup>](#setvalue) |
 | --- | --- | --- |
 | Message | Sends a message to current text channel | Message to send |
 | Privatemessage | Private messages the executing user | Message to send |
@@ -91,7 +91,7 @@ Settype determines the type of action that a custom command performs. There are 
 | Togglerole | Adds/removes a role from the executing user | Role ID |
 | Script | For complex commands, Currently undocumented | _Undocumented_ |
 
-Addrole, Removerole and Togglerole can also use a 'role action' as their value. See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more.
+Addrole, Removerole and Togglerole can also use a 'role action' as their value. See [Setvalue](#setvalue) for more.
 
 To set the type of your custom command, provide the name of the command and the desired type.
 
@@ -107,11 +107,11 @@ Eg. `//custom settype example Privatemessage` would produce:
 --- | ---
 `//custom setsyntax <command name> <equals\|startswith>` | `ss`
 
-The syntax of a custom command determines if the command accepts arguments. In other words, a command with no arguments is just triggered with `//commandname`, such as the [Cat](https://github.com/Arraying/Arraybot/wiki/Cat) command, while a command that requires arguments is triggered with `//commandname <arguments>`, such as the [8Ball](https://github.com/Arraying/Arraybot/wiki/8ball) command.
+The syntax of a custom command determines if the command accepts arguments. In other words, a command with no arguments is just triggered with `//commandname`, such as the [Cat](Cat) command, while a command that requires arguments is triggered with `//commandname <arguments>`, such as the [8Ball](8ball) command.
 
 The two syntaxes are 'Equals' and 'Startswith'. Equals is the default syntax, and uses no arguments, while Startswith uses arguments.
 
-Arguments given with Startswith commands can be accessed in the command value using `{input}` or `{argument_n}` (See [Setvalue](https://github.com/Arraying/Arraybot/wiki/Custom#setvalue) for more).
+Arguments given with Startswith commands can be accessed in the command value using `{input}` or `{argument_n}` (See [Setvalue](#setvalue) for more).
 
 To set the syntax of your custom command, provide the name of the command and the desired syntax.
 
