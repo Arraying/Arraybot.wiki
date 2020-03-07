@@ -167,13 +167,30 @@ Eg. `//custom setdescription example Description goes here` would produce:
 
 The value of a custom command is what the command 'is'. 
 
-At the most basic level, for Message/Privatemessage type[<sup><abbr title="Click to go to Settype">\[?\]</abbr></sup>](Custom#settype) commands the value is the message to send, and for role assigning commands, the value is the Role ID to assign.
+At the most basic level, for Message/Privatemessage type[<sup><abbr title="Click to go to Settype">\[?\]</abbr></sup>](#settype) commands the value is the message to send, and for role assigning commands, the value is the Role ID to assign.
+
+For example, with a Message type[<sup><abbr title="Click to go to Settype">\[?\]</abbr></sup>](#settype) custom command called 'example', `//custom setvalue example This is the message` would produce:
+
+![Example](https://i.imgur.com/brovCk4.png)
+
+And then `//example` would produce:
+
+![Example](https://i.imgur.com/9f5l3al.png)
 
 Detailed below are extra things that you can add to your command's value to enhance it's features.
 
 * **Placeholders**
 
     When a placeholder is put in a command value, it is replaced with it's value when the command is executed. For example, the `{date}` placeholder is replaced with the current date and time when the command is executed. There are 22 different placeholders that can be used in every custom command, all detailed in the [Placeholders](placeholders) page.
+
+    For example, `//custom setvalue example My name is {user_name}!` would produce:
+
+    ![Example](https://i.imgur.com/Swvv0aQ.png)
+
+    And then `//example` would produce:
+
+    ![Example](https://i.imgur.com/bv4xCdC.png)
+
 
 * **Argument Placeholders**
 
@@ -182,6 +199,14 @@ Detailed below are extra things that you can add to your command's value to enha
     The main one is `{input}`. When the command is executed, `{input}` is replaced by all arguments given. For example, a Startswith command called 'say' with the value `You said "{input}"!` would output `You said "Arraybot is awesome"!` when `//say Arraybot is awesome` is executed.
 
     The second type of argument placeholder is for commands with arguments that contain multiple words. For this we use `{argument_n}`, where 'n' is the argument number. For example, a Startswith command called 'example' with the value `{argument_3} {argument_2} {argument_1}` would output `1 2 3` when `//example 3 2 1` is executed.
+
+    For example, for a Message type, StartsWith syntax custom command called example2, `//custom setvalue example2 You entered {input}` would produce:
+
+    ![Example](https://i.imgur.com/gr4tdZQ.png)
+
+    And then, `//example2 bananas` would produce:
+
+    ![Example](https://i.imgur.com/0OQ9mzL.png)
 
 * **Parameters**
 
@@ -194,6 +219,18 @@ Detailed below are extra things that you can add to your command's value to enha
     The `--random` parameter is used for random selection. Separate parts of your command value with semicolons (;) and use the `--random` parameter to have Arraybot randomly select parts of the value to use as the output. For example, a command with the value `1;2;3;4;5;6 --random` would choose a random number between 1 and 6.
 
     Finally, the `--toid` parameter changes all mentions contained in the input arguments to their respective IDs. These can be user mentions (@User#000), role mentions (@Role) or text channel mentions (#Channel).
+
+    For example, for a Message type custom command called example, `//custom setvalue example Heads!;Tails! --random` would produce:
+
+    ![Example](https://i.imgur.com/SWoyZsT.png)
+
+    And then, `//example` could produce:
+
+    ![Example](https://i.imgur.com/pdULvij.png)
+
+    Or,
+
+    ![Example](https://i.imgur.com/MLPGH2N.png)
 
 * **Role Actions**
 
