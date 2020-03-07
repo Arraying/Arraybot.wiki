@@ -236,6 +236,16 @@ Detailed below are extra things that you can add to your command's value to enha
 
     For role assigning commands (Addrole, Removerole and Togglerole types), the command can do more than just assign a role to the user that executes the command. A role action assigns a chosen role to a chosen user, to do this, the value of the command must be set to `<Role ID>-><User ID>`. So, if you wanted to assign role `001` to user `002`, you would set the command value to `001->002`. This of course works with placeholders and parameters.
 
+    For example, for an Addrole type, StartsWith syntax custom command called rolegiver, `//custom setvalue rolegiver 685749962616864814->{input} --toid` would produce:
+
+    ![Example](https://i.imgur.com/UlFmOMX.png)
+
+    The `--toid` parameter turns the `{input}` placeholder into the ID of the user so that the role action works. And then, `//rolegiver @Arraybot` would produce:
+
+    ![Example](https://i.imgur.com/ofVNp2W.png)
+
+    Arraybot now has the role.
+
 ***
 
 ### List
