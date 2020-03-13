@@ -99,6 +99,12 @@ Eg. `//custom settype example Privatemessage` would produce:
 
 ![Example](https://i.imgur.com/MUMDWTA.png)
 
+Script custom commands are not currently documented in this wiki, but Eta740 has made a pastebin documenting it themselves:
+
+https://pastebin.com/2L9Ju7DK
+
+All credit goes to Eta740 on Pastebin (Proud white theme user#4738 on Discord)
+
 ***
 
 ### Setsyntax
