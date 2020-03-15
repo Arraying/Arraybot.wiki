@@ -47,7 +47,7 @@ or
 
 <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c l for the same result.">Aliases</abbr>
 --- | ---
-`//announcements channel <channel mention\|channel ID>` | `c`
+`//announcements channel <channel mention\|channel ID>` | `c`, `ch`
 
 This is used to set the channel that Announcements are sent to. The command supports a '#channelname' or a channel ID to select the channel.
 
@@ -83,7 +83,7 @@ Providing no arguments (Just `//announcements interval`) shows the currently set
 
 <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c l for the same result.">Aliases</abbr>
 --- | ---
-`//announcements add <message>` | `a`
+`//announcements add <message>` | `a`, `n`, `new`
 
 This adds a message to the list of announcements. The message must be provided.
 
@@ -97,7 +97,7 @@ Eg. `//announcements add Test` would produce
 
 <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c l for the same result.">Aliases</abbr>
 --- | ---
-`//announcements delete <announcement ID>` | `d`
+`//announcements delete <announcement ID>` | `d`, `r`, `remove`
 
 This deletes a message from the list of announcements. The Announcement ID of the target message is required, which can be found with [List](https://github.com/Arraying/Arraybot/wiki/Announcements/#List) and [Info](https://github.com/Arraying/Arraybot/wiki/Announcements/#Info).
 
