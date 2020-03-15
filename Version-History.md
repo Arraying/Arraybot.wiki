@@ -2,6 +2,8 @@
 
 Here is an archive of Arraybot's versions since v5.0.0. You can also find these updates in the `#updates` channel of the [support server](http://guild.arraybot.xyz/).
 
+Very minor updates are not listed.
+
 ## Arraybot 5.6.1
 14/09/2019
 - Added fix to togglerole not working as intended.
