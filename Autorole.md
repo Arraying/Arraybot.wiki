@@ -21,14 +21,6 @@ Sub Command | <abbr title="How the command is entered into Discord, first the //
 
 ***
 
-### No Arguments
-
-Providing no arguments (`//autorole`) displays info about the command, as shown:
-
-![Example](https://i.imgur.com/AH4PzQk.png)
-
-***
-
 ### Toggle
 
 <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c l for the same result.">Aliases</abbr>
