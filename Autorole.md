@@ -12,10 +12,12 @@ This command manages automatic role giving. When enabled, autorole assigns a use
 
 **Sub Command Contents**
 
-* [No Arguments](https://github.com/Arraying/Arraybot/wiki/Autorole#no-arguments)
-* [Toggle](https://github.com/Arraying/Arraybot/wiki/Autorole#toggle)
-* [Show](https://github.com/Arraying/Arraybot/wiki/Autorole#show)
-* [Set](https://github.com/Arraying/Arraybot/wiki/Autorole#set)
+Sub Command | <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | Description
+--- | --- | ---
+[No Arguments](https://i.imgur.com/AH4PzQk.png) | `//autorole` | Shows sub commands
+[Toggle](#toggle) | `//autorole toggle` | Toggles autorole on/off
+[Show](#show) | `//autorole show` | Shows the current role
+[Set](#set) | `//autorole set <Role>` | Sets the role
 
 ***
 
