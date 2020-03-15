@@ -38,7 +38,7 @@ Providing no arguments here (`//mutesettings role`) displays the currently set r
 
 ### Permission
 
-This is used to control which users have access to the Mute command. This can either be a Discord Permission (Eg. `BAN_MEMBERS`) or a Role in your server. There is a list of all Discord Permissions in [this Discord developer portal page](https://discordapp.com/developers/docs/topics/permissions#permissions-bitwise-permission-flags).
+This is used to control which users have access to the Mute command. This can either be a Discord Permission (Eg. `BAN_MEMBERS`) or a Role in your server. There is a list of all Discord Permissions in [this Discord developer portal page](https://discordapp.com/developers/docs/topics/permissions#permissions-bitwise-permission-flags). (Subcommand alias: `perm`).
 
 Eg. `//mutesettings permission BAN_MEMBERS` would produce:
 
