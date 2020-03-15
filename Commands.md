@@ -40,7 +40,7 @@ For example, `//commands list 4` would produce:
 
 <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c l for the same result.">Aliases</abbr>
 --- | ---
-`//commands info <command name>` | `i`
+`//commands info <command name>` | `commandinfo`, `wat`, `i`
 
 This is used to find information about a specific command, including it's Name, Aliases, Category, Permission, Description, Syntax and a Help link to the command's wiki page.
 
@@ -54,7 +54,7 @@ Doing `//commands info help` would produce:
 
 <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c l for the same result.">Aliases</abbr>
 --- | ---
-`//commands info <enable\|disable> <command name>` | `e`, `d`
+`//commands info <enable\|disable> <command name>` | `e`, `enablecommand`, `d`, `disablecommand`
 
 This is used to enable or disable the use of a specific command.
 
