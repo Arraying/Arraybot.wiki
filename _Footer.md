@@ -1,1 +1,1 @@
-[Wiki Help](Wiki-Help) • [Website](http://arraybot.xyz)  •  [Support Server](http://guild.arraybot.xyz)  •  [Invite Arraybot](http://invite.arraybot.xyz)  •  [Patreon](https://www.patreon.com/arraying/overview)  •  Documentation by Alecadabra#0744
+[Home Page](Home)  •  [Wiki Help](Wiki-Help) • [Arraybot Website](http://arraybot.xyz)  •  [Support Server](http://guild.arraybot.xyz)  •  [Invite Arraybot](http://invite.arraybot.xyz)  •  [Patreon](https://www.patreon.com/arraying/overview)
