@@ -240,7 +240,7 @@ Detailed below are extra things that you can add to your command's value to enha
 
 * **Role Actions**
 
-    For role assigning commands (Addrole, Removerole and Togglerole types), the command can do more than just assign a role to the user that executes the command. A role action assigns a chosen role to a chosen user, to do this, the value of the command must be set to `<Role ID>-><User ID>`. So, if you wanted to assign role `001` to user `002`, you would set the command value to `001->002`. This of course works with placeholders and parameters.
+    For role assigning commands (Addrole, Removerole and Togglerole types), the command can do more than just assign a role to the user that executes the command. A role action assigns a chosen role to a chosen user, to do this, the value of the command must be set to `<Role ID>-><User ID>`. So, if you wanted to assign role `001` to user `002`, you would set the command value to `001->002`. If the User at the ID is not found, the role is given to the executing user. Role actions can be very useful when used with placeholders and parameters.
 
     For example, for an Addrole type, StartsWith syntax custom command called rolegiver, `//custom setvalue rolegiver 685749962616864814->{input} --toid` would produce:
 
