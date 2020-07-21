@@ -55,13 +55,11 @@ If an autorole is assigned.
 
 <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c l for the same result.">Aliases</abbr>
 --- | ---
-`//autorole set <Role Name\|Role Mention\|Role ID>` | None
+`//autorole set <role>` | None
 
-This sets the role used for autorole. This subcommand supports a the role's name, a role mention (@RoleName) or a Role ID to select the role, as shown:
+This sets the role used for autorole. To set the role, provide a role mention, name or ID.
 
 ![Example](https://i.imgur.com/DGj01kj.png)
-
-Role ID's can be found using [ID](https://github.com/Wiildanimal/Arraybot/wiki/Id).
 
 ***
 
