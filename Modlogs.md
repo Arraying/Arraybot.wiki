@@ -22,4 +22,4 @@ To set the modlogs channel, you can provide the channel's name, channel ID or ch
 
 Eg. <code>//modlogs <b>#modlogs</b></code> would produce:
 
-![Example](https://i.imgur.com/cifaasd.png)
+![Example](https://i.imgur.com/2WMIppq.png)
