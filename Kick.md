@@ -13,7 +13,9 @@ With this command, you can kick users. You can also optionally specify a reason.
 
 ### User
 
-This is the member whom to kick. This command supports a Discord mention (@User#0000) to select the user. Doing <code>//kick <b>@Alec Alt</b></code> would produce the following:
+This is the member whom to kick. This command supports a Discord mention (@User#0000) to select the user.
+
+Eg. <code>//kick <b>@Alec Alt</b></code> would produce:
 
 ![Example](https://i.imgur.com/oqGybOL.png)
 
@@ -23,7 +25,9 @@ With the following [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs):
 
 ### Reason
 
-You can also specify a reason for kicking people. Doing <code>//kick <b>@Alec Alt</b> Test</code> would produce the following:
+You can also specify a reason for kicking people.
+
+Eg. <code>//kick <b>@Alec Alt</b> Test</code> would produce:
 
 ![Example](https://i.imgur.com/PnPY1PA.png)
 
