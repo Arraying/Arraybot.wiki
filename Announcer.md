@@ -23,7 +23,7 @@ This manages a message sent when a new user joins the guild. Doing `//announcer 
 
 * **Channel Management**
 
-You can use `//announcer join channel` to view the currently set message announcement channel or use `//announcer join channel <channel ID>` to set this channel.
+You can use `//announcer join channel` to view the currently set message announcement channel or use `//announcer join channel <channel>` to set this channel using a channel mention, name or ID.
 
 * **Message Management**
 
@@ -35,7 +35,7 @@ This manages a message sent when a user leaves the guild. Doing `//announcer lea
 
  * **Channel Management**
 
-You can use `//announcer leave channel` to view the currently set message announcement channel or use `//announcer leave channel <channel ID>` to set this channel.
+You can use `//announcer leave channel` to view the currently set message announcement channel or use `//announcer leave channel <channel>` to set this channel using a channel mention, name or ID.
 
  * **Message Management**
 
