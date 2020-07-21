@@ -49,9 +49,9 @@ or
 --- | ---
 `//announcements channel <channel mention\|channel ID>` | `c`, `ch`
 
-This is used to set the channel that Announcements are sent to. The command supports a '#channelname' or a channel ID to select the channel.
+This is used to set the channel that Announcements are sent to. Provide a channel mention, name or ID.
 
-Eg. `//announcements channel #announcements` or `//announcements channel 475565316819386378` would produce:
+Eg. <code>//announcements channel <b>#announcements</b></code> or `//announcements channel 475565316819386378` would produce:
 
 ![Example](https://i.imgur.com/Swn7W4U.png)
 
