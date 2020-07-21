@@ -47,7 +47,7 @@ This enables or disables the filter, as shown.
 --- | ---
 `//filter message [message]` | `m`
 
-This is used to set or view the message sent when a message is deleted by the filter. This message can be toggled on or off with the [Silent](https://github.com/Arraying/Arraybot/wiki/Filter/#silent) sub command.
+This is used to set or view the message sent when a message is deleted by the filter. This message can be toggled on or off with the [Silent](https://github.com/Arraying/Arraybot/wiki/Filter/#silent) sub command. Filter messages also support [Placeholders](https://github.com/Arraying/Arraybot/wiki/Placeholders).
 
 To view the filter message, provide no arguments with the message subcommand. Eg. `//filter message` would produce:
 
