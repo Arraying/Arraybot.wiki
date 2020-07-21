@@ -13,7 +13,7 @@ This command mutes a user by assigning them a role. This role and the permission
 
 ### User
 
-The command requires a user to give the role to. This command supports a user ID or a Discord Mention (@User#0000) to select the user.
+The command requires a user to give the role to. This command supports a user ID or a User Mention (@User#0000) to select the user.
 
 Eg. <code>//mute <b>@Alec Alt</b></code> would produce:
 
