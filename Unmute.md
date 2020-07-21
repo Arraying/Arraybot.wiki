@@ -1,6 +1,6 @@
 # Overview
 
-This command undoes a previous [Mute](https://github.com/Arraying/Arraybot/wiki/Mute) command by removing the assigned role. To learn more about how Arraybot's Mute works, see the [Mute Page](https://github.com/Arraying/Arraybot/wiki/mute). When used, this moderation command produces a [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs) and uses the [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) of the original muting.
+This command undoes a previous [Mute](https://github.com/Arraying/Arraybot/wiki/Mute) command by removing the assigned role. To learn more about how Arraybot's Mute works, see [Mute](https://github.com/Arraying/Arraybot/wiki/mute). When used, this moderation command produces a [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs) and uses the [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) of the original muting.
 
 | Command Info | Unmute |
 | --- | --- |
