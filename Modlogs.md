@@ -20,6 +20,6 @@ Providing no arguments (Just `//modlogs`) shows the currently set modlog channel
 
 To set the modlogs channel, you can provide the channel's name, channel ID or channel mention (#channelname).
 
-Eg. <code>//modlogs <mark>#modlogs</mark></code> would produce:
+Eg. <code>//modlogs <b>#modlogs</b></code> would produce:
 
 ![Example](https://i.imgur.com/cifaasd.png)
