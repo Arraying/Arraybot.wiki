@@ -111,7 +111,7 @@ This toggles the use of regular expressions in filters. By default, the filter w
 
 If you are unfamiliar with regular expressions, they are a special format that describe a search pattern. They allow for much more flexibility in what Arraybot searches for. Look online for a guide to get started.
 
-The command toggles regular expressions on or off, as shown.
+The command toggles the use of regular expressions on or off, as shown.
 
 ![Example](https://i.imgur.com/nVWLYK4.png)
 
@@ -139,9 +139,23 @@ Eg. `//filter list` would produce something like:
 
 This is used to add a new bypass. A bypass allows a certain user, role or channel to be ignored by the filter.
 
-For example, to add a bypass for the 'Admin' role, you would use `//filter bypassadd Role @Admin`, as shown.
+To add a bypass for a user, provide a user mention, name#discriminator or ID.
+
+Eg. <code>//filter bypassadd User Arraybot#7471</code> would produce:
+
+![Example](https://i.imgur.com/qlqdLMv.png)
+
+To add a bypass for a role, provide a role mention, name or ID.
+
+Eg. <code>//filter bypassadd Role <b>@Admin</b></code> would produce:
 
 ![Example](https://i.imgur.com/FrH8rP1.png)
+
+To add a bypass for a channel, provide a channel mention, name or ID.
+
+Eg. <code>//filter bypassadd Channel modlogs</code> would produce:
+
+![Example](https://i.imgur.com/JrWHlnu.png)
 
 ***
 
