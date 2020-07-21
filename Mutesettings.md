@@ -37,7 +37,7 @@ This is used to set the role that Mute gives it's target user. When setting this
 
  * For the role to override any of the target user's current roles, it must be above the role of the target user in `Server Settings > Roles`.
 
-The command can use a Role Mention (@Rolename), Role ID, or role name to set the role. Role ID's can be found using the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
+To set the role, provide a role mention, name or ID.
 
 Eg. `//mutesettings role Muted` would produce:
 
@@ -57,9 +57,9 @@ Providing no arguments here (`//mutesettings role`) displays the currently set r
 
 This is used to control which users have access to the Mute command. A permission can be one of two things:
 
- * A role in your server. This can be given as a role mention (@Rolename), the role's name, or role ID (Can be found with the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command).
+ * A role in your server. To set the role, provide a role mention, name or ID.
 
- * A Discord permission, as denoted in [this list](#Discord-Permissions-List), eg. `KICK_MEMBERS`.
+ * A Discord permission. To set the permission, give one of the permissions denoted in [this list](#Discord-Permissions-List), eg. `KICK_MEMBERS`.
 
 Eg. `//mutesettings permission KICK_MEMBERS` would produce:
 
