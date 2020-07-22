@@ -2,6 +2,8 @@
 
 This command is used to customize Arraybot's prefix (The characters before a command, `//` by default).
 
+The default prefix `//` will always work regardless of what the prefix is set to.
+
 | Command Info | Prefix |
 | --- | --- |
 | **<abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command. Items in angular brackets (<>) show required information, such as one of the command's subcommands. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr>** | `//prefix [new prefix]` |
@@ -18,10 +20,16 @@ Providing no arguments (`//prefix`) shows the server's current prefix.
 
 ### Prefix
 
-This changes the prefix to the one provided. You can use `{space}` as a [Placeholder](https://github.com/Arraying/Arraybot/wiki/Placeholders) for a space.
+This changes the prefix to the one provided.
 
-Eg. `//prefix Arraybot{space}` would produce the following:
+Eg. `//prefix !` would produce:
 
-![Example](https://i.imgur.com/5jqt6n8.png)
+![Example](https://i.imgur.com/t2PbWKR.png)
 
-The default prefix `//` will always work regardless of what the prefix is set to.
+You can also use `{space}` as a [Placeholder](https://github.com/Arraying/Arraybot/wiki/Placeholders) for a space.
+
+Eg. `//prefix arraybot{space}` would produce:
+
+![Example](https://i.imgur.com/LMBjuUm.png)
+
+Note that without the `{space}` in the prefix, the command would be called with `arraybotping` rather than `arraybot ping`.
