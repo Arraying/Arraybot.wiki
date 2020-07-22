@@ -13,7 +13,7 @@ This command undoes a previous [Mute](https://github.com/Arraying/Arraybot/wiki/
 
 ### User
 
-The command supports a User Mention (User#0000) or a user ID to select the target user.
+To unmute a user, provide a user mention or ID.
 
 Eg. <code>//unmute <b>@Alec Alt</b></code> would produce:
 
