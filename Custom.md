@@ -66,11 +66,13 @@ Eg. `//custom delete example` would produce:
 --- | ---
 `//custom info <command name>` | `i`
 
-This shows information on a custom command, detailing it's Name, Type, Syntax, Permission, Description and Value.
+This shows information on a custom command, detailing it's Name, Type, Syntax, Permission, Description and Value. The example given is for a simple Startswith[<sup><abbr title="Click to go to Setsyntax">\[?\]</abbr></sup>](Custom#setsyntax) command called echo.
 
-Eg. `//custom info wiki` would produce:
+Eg. `//custom info echo` would produce:
 
-![Example](https://i.imgur.com/1iTvWZQ.png)
+![Example](https://i.imgur.com/SW6U53s.png)
+
+You can also get custom command info using [Commands Info](https://github.com/Arraying/Arraybot/wiki/Commands#info) for a more concise version.
 
 ***
 
@@ -117,7 +119,7 @@ The syntax of a custom command determines if the command accepts arguments. In o
 
 The two syntaxes are 'Equals' and 'Startswith'. Equals is the default syntax, and uses no arguments, while Startswith uses arguments.
 
-Arguments given with Startswith commands can be accessed in the command value using `{input}` or `{argument_n}` (See [Setvalue](#setvalue) for more).
+Arguments given with Startswith commands can be accessed in the command value using `{input}` or <code>{argument_<i>n</i>}</code> (See [Setvalue](#setvalue) for more).
 
 To set the syntax of your custom command, provide the name of the command and the desired syntax.
 
@@ -131,23 +133,21 @@ Eg. `//custom setsyntax example Startswith` would produce:
 
 <abbr title="How the command is entered into Discord, first the // is the default prefix for Arraybot, followed by the name of the command, then the name of the sub command. Items in angular brackets (<>) show required information. Items in square brackets ([]) show optional extra information that you can provide.">Syntax</abbr> | <abbr title="Alternative syntaxes to use, for example, instead of typing out //commands list, you can use the alias //c l for the same result.">Aliases</abbr>
 --- | ---
-`//custom setperm <command name> <Discord Role\|Discord Permission>` | `setpermission`, `sp`
+`//custom setperm <command name> <role\|permission>` | `setpermission`, `sp`
 
-This is used to control the users that have access to the custom command. A custom command can require either a role or a Discord Permission.
+This is used to control which users have access to the Mute command. A permission can be one of two things:
 
-To set a role, provide either the name of the role or the Role ID.
+ * A role in your server. To set the role, provide a role mention, name or ID.
+
+ * A Discord permission. To set the permission, give one of the permissions denoted in [this list](https://github.com/Arraying/Arraybot/wiki/Discord-Permissions-List), eg. `KICK_MEMBERS`.
 
 Eg. `//custom setperm example Admin` would produce:
 
 ![Example](https://i.imgur.com/rZ53sdY.png)
 
-To set a permission, provide the Discord Permission, a list can be found [here](https://discordapp.com/developers/docs/topics/permissions#permissions-bitwise-permission-flags).
-
 Eg. `//custom setperm example MANAGE_SERVER` would produce:
 
 ![Example](https://i.imgur.com/lXyyg9Y.png)
-
-If you are getting a "The permission provided is invalid." message here, please join the [support server](http://guild.arraybot.xyz/) for help, sometimes the permission names don't quite match up.
 
 ***
 
@@ -204,7 +204,7 @@ Detailed below are extra things that you can add to your command's value to enha
 
     The main one is `{input}`. When the command is executed, `{input}` is replaced by all arguments given. For example, a Startswith command called 'say' with the value `You said "{input}"!` would output `You said "Arraybot is awesome"!` when `//say Arraybot is awesome` is executed.
 
-    The second type of argument placeholder is for commands with arguments that contain multiple words. For this we use `{argument_n}`, where 'n' is the argument number. For example, a Startswith command called 'example' with the value `{argument_3} {argument_2} {argument_1}` would output `1 2 3` when `//example 3 2 1` is executed.
+    The second type of argument placeholder is for commands with arguments that contain multiple words. For this we use <code>{argument_<i>n</i>}</code>, where <code><i>n</i></code> is the argument number. For example, a Startswith command called 'example' with the value `{argument_3} {argument_2} {argument_1}` would output `1 2 3` when `//example 3 2 1` is executed.
 
     For example, for a Message type, StartsWith syntax custom command called example2, `//custom setvalue example2 You entered {input}` would produce:
 
