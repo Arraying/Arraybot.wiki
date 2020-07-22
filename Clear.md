@@ -18,7 +18,7 @@ The command requires a number of messages to clear. This can be any number betwe
 
 ![Example](https://i.imgur.com/1Osl7aH.png)
 
-### Parameters
+## Parameters
 
 Parameters can be used to only clear messages from certain users or from a specific channel. The syntax for using parameters is `//clear <count> [--parameter] [paramvalue]`. Multiple parameters can be used in one command.
 
