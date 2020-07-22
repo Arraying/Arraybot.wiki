@@ -13,7 +13,7 @@ With this command, you can kick users. You can also optionally specify a reason.
 
 ### User
 
-This is the member whom to kick. This command supports a User mention (@User#0000) to select the user.
+To kick a user, provide a user mention or ID.
 
 Eg. <code>//kick <b>@Alec Alt</b></code> would produce:
 
