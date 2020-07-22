@@ -29,7 +29,7 @@ With the following [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs):
 
 ### Reason
 
-A reason for the mute can optionally be included.
+You can also optionally specify a reason to be recorded in the modlog.
 
 Eg. <code>//mute <b>@Alec Alt</b> Spam</code> would produce:
 
