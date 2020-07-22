@@ -23,11 +23,11 @@ Eg. <code>//tempmute <b>@Alec Alt</b> 60</code> would produce:
 
 ![Example](https://i.imgur.com/lWZJGLI.png)
 
-With the following [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs):
+With the following [mod log](Modlogs):
 
 ![Modlog](https://i.imgur.com/4dbtMml.png)
 
-And after 60 seconds, the following modlog:
+And after 60 seconds, the following [modlog](Modlogs):
 
 ![Example](https://i.imgur.com/x5G3vE3.png)
 
@@ -39,11 +39,11 @@ Eg. <code>//tempmute <b>@Alec Alt</b> 60 Spam</code> would produce:
 
 ![Example](https://i.imgur.com/kmUlwWg.png)
 
-With the following [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs):
+With the following [mod log](Modlogs):
 
 ![Modlog](https://i.imgur.com/Ogv3QnS.png)
 
-And after 60 seconds, the following modlog:
+And after 60 seconds, the following [modlog](Modlogs):
 
 ![Example](https://i.imgur.com/qE5aHhX.png)
 
