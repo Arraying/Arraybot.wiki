@@ -13,7 +13,7 @@ This command is used to temporarily mute a target user for a set amount of time.
 
 ### User & Duration
 
-The command requires both the user to punish and a time duration for the mute. The command supports a User Mention (@User#0000) or a user ID to select the user. The duration must be provided in seconds.
+To temp mute a user, provide a user mention or ID and a duration in seconds.
 
 Eg. <code>//tempmute <b>@Alec Alt</b> 60</code> would produce:
 
