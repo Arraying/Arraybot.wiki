@@ -42,7 +42,7 @@ For example, `//commands list 4` would produce:
 --- | ---
 `//commands info <command name>` | `commandinfo`, `wat`, `i`
 
-This is used to find information about a specific command, including it's Name, Aliases, Category, Permission, Description, Syntax and a Help link to the command's wiki page.
+This is used to find information about a specific command. Normal commands show their Name, Aliases, Category, Permission, Description, Syntax and a Help link to the command's wiki page. [Custom commands](custom) show their Name, Type, Permission, Description and Syntax.
 
 Doing `//commands info help` would produce:
 
