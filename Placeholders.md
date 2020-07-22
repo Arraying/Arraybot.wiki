@@ -39,6 +39,8 @@ Placeholder | Description | <abbr title="Works in Equals syntax custom commands"
 
 ## Prefix `{space}`
 
-The [Prefix](Prefix) command accepts the `{space}` placeholder to represent a space (` `) in a prefix, as shown
+The [Prefix](Prefix) command accepts the `{space}` placeholder to represent a space (` `) in a prefix, as shown:
 
-![Example](https://i.imgur.com/5jqt6n8.png)
+![Example](https://i.imgur.com/LMBjuUm.png)
+
+Note that without the `{space}` in the prefix, the command would be called with `arraybotping` rather than `arraybot ping`.
