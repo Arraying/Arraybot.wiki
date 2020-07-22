@@ -1,6 +1,6 @@
 # Overview
 
-This command is used to ban people from the guild. You can also optionally specify a reason.
+This command is used to ban people from the guild.
 
 When used, this moderation command produces a [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs) and is assigned a unique [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs).
 
