@@ -12,6 +12,8 @@ This command asks the magic 8-Ball a question (works best with yes/no questions)
 
 ### Question
 
-The 8ball commands requires one argument which can be as many words as you want: the question. Doing `//8ball Am I cool?` would produce the following:
+Ask the 8ball any question you want.
+
+Eg. `//8ball Am I cool?` could produce:
 
 ![Example](https://i.imgur.com/Ac0g8e2.png)
