@@ -1,6 +1,8 @@
 # Overview
 
-With this command, you can kick users. You can also optionally specify a reason. When used, this moderation command produces a [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs) and is assigned a unique [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs).
+With this command, you can kick users.
+
+When used, this moderation command produces a [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs) and is assigned a unique [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs).
 
 | Command Info | Kick |
 | --- | --- |
