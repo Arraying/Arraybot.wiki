@@ -25,7 +25,7 @@ With the following [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs):
 
 ### Reason
 
-You can also specify a reason for kicking people.
+You can also optionally specify a reason to be recorded in the modlog.
 
 Eg. <code>//kick <b>@Alec Alt</b> Test</code> would produce:
 
