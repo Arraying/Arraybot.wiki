@@ -1,6 +1,10 @@
 # Overview
 
-This command is used to temporarily mute a target user for a set amount of time. To learn more about how Arraybot's Mute works, see [Mute](https://github.com/Arraying/Arraybot/wiki/mute). When used, this moderation command produces a [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs) and is assigned a unique [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs).
+This command is used to temporarily mute a target user for a set amount of time.
+
+To learn more about how Arraybot's Mute works, see [Mute](https://github.com/Arraying/Arraybot/wiki/mute).
+
+When used, this moderation command produces a [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs) and is assigned a unique [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs).
 
 | Command Info | Tempmute |
 | --- | --- |
