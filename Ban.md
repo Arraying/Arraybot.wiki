@@ -1,6 +1,8 @@
 # Overview
 
-This command is used to ban people from the guild. You can also optionally specify a reason. This command generates a [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) when used.
+This command is used to ban people from the guild. You can also optionally specify a reason.
+
+When used, this moderation command produces a [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs) and is assigned a unique [Punishment ID](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs).
 
 | Command Info | Ban |
 | --- | --- |
@@ -13,12 +15,24 @@ This command is used to ban people from the guild. You can also optionally speci
 
 ### User
 
-This is the member whom to ban. This command supports a Discord mention (@User#0000). Doing `//ban @User` would produce the following:
+To ban a user, provide a user mention or ID.
 
-![Example](https://i.imgur.com/vNrTgJ0.png)
+Eg. <code>//ban <b>@Alec Alt</b></code> would produce:
+
+![Example](https://i.imgur.com/RzB8SZr.png)
+
+With the following [mod log](Modlogs):
+
+![Modlog](https://i.imgur.com/rGfTTnH.png)
 
 ### Reason
 
-You can also specify a reason for banning people. Doing `//ban @User Uninteresting name.` would produce produce the following:
+You can also optionally specify a reason to be recorded in the modlog.
 
-![Example](https://i.imgur.com/B97Hlvy.png)
+Eg. <code>//ban <b>@Alec Alt</b> Test</code> would produce:
+
+![Example](https://i.imgur.com/iWomwLI.png)
+
+With the following [mod log](Modlogs):
+
+![Modlog](https://i.imgur.com/1OTbPsu.png)
