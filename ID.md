@@ -1,6 +1,8 @@
 # Overview
 
-This command shows the ID of all the entities with the given name. These entities include text and voice channels, Users and Roles. This command does not find [Punishment IDs](https://github.com/Arraying/Arraybot/wiki/Punishment-IDs) or [Announcement](Announcements) IDs.
+This command shows the ID of all the entities with the given name. These entities include text and voice channels, Users and Roles.
+
+This command does not find Arraybot's special IDs, such as [Punishment IDs](Punishment-IDs), [Announcement](Announcements) IDs or Bypass IDs.
 
 | Command Info | ID |
 | --- | --- |
@@ -10,6 +12,8 @@ This command shows the ID of all the entities with the given name. These entitie
 
 # Usage
 
-The command requires an enitity name. The entity can be a user, a role or a channel. The ID is the long number shown after the name. Doing `//id Alecadabra` would produce the following: 
+The command requires an enitity name. The entity can be a user, a role or a channel. The ID is the long number shown after the name.
+
+Eg. `//id Alecadabra` would produce:
 
 ![Example](https://i.imgur.com/thuvKxb.png)
