@@ -61,6 +61,7 @@
 ## Other Pages
 
 * [Command List](Command-List)
+* [Discord Permissions List](Discord-Permissions-List)
 * [Placeholders](Placeholders)
 * [Punishment IDs](Punishment-IDs)
 * [Version History](Version-History)
