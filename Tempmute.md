@@ -33,7 +33,7 @@ And after 60 seconds, the following modlog:
 
 ### Reason
 
-A reason for the temp mute can optionally be included.
+You can also optionally specify a reason to be recorded in the modlog.
 
 Eg. <code>//tempmute <b>@Alec Alt</b> 60 Spam</code> would produce:
 
