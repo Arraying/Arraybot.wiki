@@ -59,7 +59,7 @@ This is used to control which users have access to the Mute command. A permissio
 
  * A role in your server. To set the role, provide a role mention, name or ID.
 
- * A Discord permission. To set the permission, give one of the permissions denoted in [this list](#Discord-Permissions-List), eg. `KICK_MEMBERS`.
+ * A Discord permission. To set the permission, give one of the permissions denoted in [this list](https://github.com/Arraying/Arraybot/wiki/Discord-Permissions-List), eg. `KICK_MEMBERS`.
 
 Eg. `//mutesettings permission KICK_MEMBERS` would produce:
 
@@ -88,44 +88,3 @@ Can't get Mute to work? Here are a few things to check.
 * Arraybot's highest role (in Server Settings > Roles) is higher than the role he is trying to give with Mute.
 
 If you are still stuck, [join the support server](http://guild.arraybot.xyz/) and have one of our staff help you.
-
----
-
-## Discord Permissions List
-
-These are the Discord permissions that can be set. This list is pulled from [JDA](https://github.com/DV8FromTheWorld/JDA)'s documentation and may become outdated, if you run in to problems feel free to [join the support server](http://guild.arraybot.xyz/) and have one of our staff help you.
-
- * `ADMINISTRATOR`
- * `BAN_MEMBERS`
- * `CREATE_INSTANT_INVITE`
- * `KICK_MEMBERS`
- * `MANAGE_CHANNEL`
- * `MANAGE_EMOTES`
- * `MANAGE_PERMISSIONS`
- * `MANAGE_ROLES`
- * `MANAGE_SERVER`
- * `MANAGE_WEBHOOKS`
- * `MESSAGE_ADD_REACTION` 
- * `MESSAGE_ATTACH_FILES`
- * `MESSAGE_EMBED_LINKS`
- * `MESSAGE_EXT_EMOJI`
- * `MESSAGE_HISTORY`
- * `MESSAGE_MANAGE` 
- * `MESSAGE_MENTION_EVERYONE`
- * `MESSAGE_READ`
- * `MESSAGE_TTS`
- * `MESSAGE_WRITE`
- * `NICKNAME_CHANGE`
- * `NICKNAME_MANAGE`
- * `PRIORITY_SPEAKER`
- * `UNKNOWN`
- * `VIEW_AUDIT_LOGS`
- * `VIEW_CHANNEL`
- * `VIEW_GUILD_INSIGHTS`
- * `VOICE_CONNECT`
- * `VOICE_DEAF_OTHERS`
- * `VOICE_MOVE_OTHERS`
- * `VOICE_MUTE_OTHERS` 
- * `VOICE_SPEAK`
- * `VOICE_STREAM`
- * `VOICE_USE_VAD`
