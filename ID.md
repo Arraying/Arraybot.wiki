@@ -12,8 +12,10 @@ This command does not find Arraybot's special IDs, such as [Punishment IDs](Puni
 
 # Usage
 
-The command requires an enitity name. The entity can be a user, a role or a channel. The ID is the long number shown after the name.
+The entity to search for can be the name of a user, a role or a channel.
 
-Eg. `//id Alecadabra` would produce:
+Eg. `//id Arraybot` would produce:
 
-![Example](https://i.imgur.com/thuvKxb.png)
+![Example](https://i.imgur.com/hRiSGPY.png)
+
+The ID is the long number shown after the name.
