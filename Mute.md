@@ -13,7 +13,7 @@ This command mutes a user by assigning them a role. This role and the permission
 
 ### User
 
-The command requires a user to give the role to. This command supports a user ID or a User Mention (@User#0000) to select the user.
+To mute a user, provide a user mention or ID.
 
 Eg. <code>//mute <b>@Alec Alt</b></code> would produce:
 
@@ -39,7 +39,7 @@ With the following [mod log](https://github.com/Arraying/Arraybot/wiki/Modlogs):
 
 Can't get Mute to work? Here are a few things to check.
 
-* The  mute role is set to a valid role ID. IDs can be found with the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
+* The mute role is set to a valid role ID. IDs can be found with the [ID](https://github.com/Arraying/Arraybot/wiki/ID) command.
 * Arraybot has the permission to give roles in your server.
 * Arraybot's highest role (in Server Settings > Roles) is higher than the role he is trying to give with Mute.
 
