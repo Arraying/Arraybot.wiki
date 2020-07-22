@@ -1,6 +1,6 @@
 ![Arraybot Wiki](https://i.imgur.com/U8quDDH.png)
 
-Welcome to the Arraybot wiki. Arraybot is an easy to use and flexible multipurpose Discord bot. With features ranging from one of the best [custom command systems](Custom) in Discord to admirable [punishment utils](Command-List#moderation) and [customizable languages](Language).
+Welcome to the Arraybot wiki. Arraybot is an easy to use and flexible multipurpose Discord bot.
 
 This wiki documents all of Arraybot's commands, each with a dedicated page detailing their usage, seen on the sidebar on the right.
 
