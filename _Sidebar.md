@@ -8,7 +8,7 @@
 
 ## Current Version
 
-### **[5.6.3](Version-History)**
+### **[5.6.5](Version-History)**
 
 ***
 
