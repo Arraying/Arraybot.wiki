@@ -4,6 +4,14 @@ Here is an archive of Arraybot's versions since v5.0.0. You can also find these 
 
 Very minor updates are not listed.
 
+## Arraybot 5.6.5
+01/11/20
+- Compatibility fixes.
+***
+## Arraybot 5.6.4
+31/10/2020
+- Compatibility fixes.
+***
 ## Arraybot 5.6.1
 14/09/2019
 - Added fix to togglerole not working as intended.
